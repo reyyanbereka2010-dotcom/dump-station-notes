@@ -1,0 +1,8 @@
+url: https://rv.campingworld.com/dealer/greenfield-indiana
+fetched: 2026-11-21 23:00 CST (headless Chrome; plain curl returns an empty JS shell)
+sha256_rendered_dom: 22cf2a3824d53d19
+--- excerpts (verbatim from rendered page text)
+  "Towing Guide RV Service Learning Center Hero Program Why Choose Camping World ClearPrice About Camping World Home / Locations / Camping World (Greenfield, IN) RV Dealership in Greenfield, IN 5935 West 225 North Greenfield, IN 46140-8267 (866) 463-8292 Closed until 11 AM (next day) ET View Hours RV Sales Closed until 11 AM (next day) ET RV Parts & Supplies Closed until 11 AM (next day) ET RV Service & Repair"
+  "il 9 AM (Monday) ET Location Amenities Appliance Service Leak Checks Oil & Lube Change On Site RV Detail Parts and Accessories Warranties and Recall Assistance Propane / LP Gas Dump Station Roof Repairs RV Sales RV Spa Tire Installation Winterization/De-Winterization Program Collision Center Special Order Parts Seal Tech © Radar © OpenStreetMap RVs for Sale at"
+--- also read: https://www.goodsam.com/club/benefits/camping-world/lp-gas-rv-dump (fetched 2026-11-21 22:59 CST): "Free dump service Enjoy free dump station privileges at select Camping World retail locations." The Indiana section lists Camping World of Indianapolis (Greenwood) with "Propane discount" only and Camping World of Richmond with "Propane discount RV dump service". Greenfield is not in that list, so the free-dump benefit is not confirmed here.
+--- note: no dump fee, access rule or dump hours on the dealer page (department hours are behind 'View Hours').

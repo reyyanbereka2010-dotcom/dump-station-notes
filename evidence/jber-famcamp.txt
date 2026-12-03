@@ -1,0 +1,15 @@
+url: https://jberlife.com/outdoor-recreation/
+fetched: 2026-11-20 23:01 CST
+--- excerpts (verbatim from page text)
+  "794 Davis Hwy, Joint Base Elmendorf-Richardson, AK 99506 907.552.2022"
+  "FAM CAMP Zeamer Avenue – by JBER Hospital RV sites: 63 spots Tent sites: 11 spots Pricing RV Site w/water & electric (per night) $30 Over Flow Parking (per night) $22 Tent Site (per night) $12"
+  "FAMCAMP has a centralized dump site for entire campground to share."
+  "Winter Camping Pricing • Per Day: $27 Sites 1 – 12 & 38-63 at FAMCAMP open during the winter. Electrical only, no water. Dump station and bath houses are unavailable."
+  "BLACK SPRUCE Otter Lake Road, north of Army Reserve Center ... Black Spruce is closed during t[he winter]"
+  (elsewhere on the same page) "Call 907.522.2022 or visit the JBER Outdoor Recreation Center at Bldg 794."
+--- additional source: https://jberlife.com/wp-content/uploads/2026/08/ODR-Fixed-Pages-REMADE-Cruise-Lite-20-Update.pdf (fetched 2026-11-20 22:59 CST; copy saved as evidence/jber-odr-booklet-aug2026.pdf; PDF created 2026-08-07, also uploaded under /2026/04/ with the same campground text)
+  "FAMCAMP has a centralized dump site for entire campground to share."
+  "Limited sites at FAMCAMP open during the winter. Electric only. Water, dump station and bath house unavailable."
+  "A JBER Recreation Permit (RecAccess Permit) is required of anyone 16 years or older who will be recreating on JBER."
+  "OUTDOOR RECREATION CENTER Bldg. 794 Davis Hwy. HOURS OF OPERATION Mon–Fri: 9 a.m. - 6 p.m. Sat, Sun & Holidays: Closed"
+--- note: the sources don't give winter start/end dates, a separate dump fee, potable water at the dump, or who is eligible to camp. The page shows two different phone numbers for the Outdoor Recreation Center (907.552.2022 at the top, 907.522.2022 further down). FAMCAMP is inside Joint Base Elmendorf-Richardson.

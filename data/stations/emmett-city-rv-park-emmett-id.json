@@ -1,0 +1,32 @@
+{
+  "id": "emmett-city-rv-park-emmett-id",
+  "name": "City of Emmett RV Park sewer dump (Hoppel Field & RV Park)",
+  "city_page": "emmett-id",
+  "locality": "Emmett (E 12th St, self-pay entrance on 10th St)",
+  "state": "ID",
+  "address": "400 E 12th St, Emmett, ID 83617",
+  "coords": null,
+  "phone": "(208) 365-6050 ext. 7 (City of Emmett Public Works)",
+  "fee": {
+    "status": "paid",
+    "text": "The city lists the sewer dump at $3 per visit"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "The city describes the RV park as year-round; dump hours are not posted",
+  "status": "listed_current",
+  "operator_type": "city RV park (City of Emmett Public Works)",
+  "notes": "The city-run RV park on 12th Street offers a sewer dump for $3 a visit alongside its $25-a-night hookup sites. The city's page doesn't say whether you have to be staying there to dump, but Gem County's RV park page sends its own campers to this dump, so drive-up use looks expected. Neither page says whether there is drinking water at the dump.",
+  "source_url": "https://www.cityofemmett.org/rvpark",
+  "additional_sources": [
+    {
+      "url": "https://www.gemcounty.org/residents/rv_park.php",
+      "confirms": "Gem County's RV park (now closed until further notice) has no dump on site and points to the 'Dumping Site located at Hoppel Field & RV park on 12th street'"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-11-28",
+  "evidence": [
+    "evidence/emmett-city-rv-park-emmett-id.txt"
+  ]
+}

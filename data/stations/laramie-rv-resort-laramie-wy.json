@@ -1,0 +1,31 @@
+{
+  "id": "laramie-rv-resort-laramie-wy",
+  "name": "Laramie RV Resort (RJourney, formerly Laramie KOA)",
+  "city_page": "laramie-wy",
+  "locality": "Laramie (off I-80 Exit 310)",
+  "state": "WY",
+  "address": "1271 W Baker St, Laramie, WY 82072",
+  "coords": {
+    "lat": 41.324172,
+    "lon": -105.613112,
+    "source": "RJourney park page structured data"
+  },
+  "phone": "(719) 623-1677",
+  "fee": {
+    "status": "paid",
+    "text": "$10 for the general public; free for registered guests"
+  },
+  "access": "public",
+  "potable_water": "unknown",
+  "season_hours": "Office Mon–Sat 9am–5pm, closed Sunday; season and dump hours not posted",
+  "status": "listed_current",
+  "operator_type": "private RV park",
+  "notes": "RJourney's FAQ for this park says non-guests can dump for $10 and registered guests dump free. Walk-in freshwater fills are a separate $10 charge, and the page calls it freshwater rather than drinking water. Arrive while the office is open, since it's closed Sundays.",
+  "source_url": "https://rjourney.com/park/wy/laramie/",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-11-25",
+  "evidence": [
+    "evidence/laramie-rv-resort.txt"
+  ]
+}

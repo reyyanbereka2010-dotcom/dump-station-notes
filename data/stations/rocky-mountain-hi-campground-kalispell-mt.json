@@ -1,0 +1,31 @@
+{
+  "id": "rocky-mountain-hi-campground-kalispell-mt",
+  "name": "Rocky Mountain Hi Campground",
+  "city_page": "kalispell-mt",
+  "locality": "Kalispell",
+  "state": "MT",
+  "address": "825 Helena Flats Road, Kalispell, MT 59901",
+  "coords": {
+    "lat": 48.25272,
+    "lon": -114.251,
+    "source": "campground website structured data"
+  },
+  "phone": "406-755-9573",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "unknown",
+  "status": "listed_current",
+  "operator_type": "private campground",
+  "notes": "The campground's site lists an RV dump station among its amenities but doesn't say whether non-guests can use it or what it costs. Call first.",
+  "source_url": "https://www.glaciercamping.com/",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-11-18",
+  "evidence": [
+    "evidence/rocky-mtn-hi.txt"
+  ]
+}

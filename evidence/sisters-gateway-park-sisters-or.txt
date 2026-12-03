@@ -1,0 +1,24 @@
+url: https://www.ci.sisters.or.us/publicworks/page/gateway-park-mobility-hub
+fetched: 2026-11-27 22:55 CST (WebFetch; curl and headless Chrome got a Cloudflare 403 / "Just a moment..." challenge from the box)
+--- excerpts (verbatim from page text)
+  "Gateway Park Mobility Hub is the City's newest upgrade! Formerly known as the "East Portal," this park now features a Cascades East Transit bus stop, RV dump station, restrooms, walking trails, off-leash dog park, and the community labyrinth. Yet to be developed on this site are EV chargers."
+  "Gateway Park & Mobility Hub 875 W Sisters Park Dr Sisters, OR 97759"
+  "520 East Cascade | PO Box 39 | Sisters, Oregon 97759 | Phone: (541) 549‑6022"
+
+url: https://www.ci.sisters.or.us/creekside-campground
+fetched: 2026-11-27 22:54 CST (WebFetch; same Cloudflare challenge for curl/Chrome)
+--- excerpts (verbatim)
+  "The campground has restrooms and coin operated showers as well as an automated sewer discharge site for campground guests. A new RV dump and water fill station is now open for general public use at the new Sisters Gateway Park & Mobility Hub located at 875 W. Sisters Park Dr."
+
+url: https://www.ci.sisters.or.us/media/32826
+document: "City Parks Advisory Board – Meeting Minutes Wednesday, November 12, 2025" (City of Sisters; dated document)
+fetched: 2026-11-27 22:56 CST (WebFetch; curl got 403)
+--- excerpts (verbatim)
+  "Sisters Gateway Park & Mobility Hub is currently open and hosts a variety of amenities for members of the community and visitors."
+  "Transit shelter, Restrooms, RV dump and fill stations, Multiuse paths, Informational kiosk, and Community labyrinth."
+  "Board Member Connolly asked how heavily the RV Dump Station is being used."
+  "Jackson Dumanch, PW Operations Manager stated increasing so and it is used year-round by a heating element. There is a charge to use it - $10 to dump and $7 to fill."
+  (Separate remark in the same minutes, about the planned dog-park water supply, not the RV station: "the water would be seasonal as with the water fountain around town.")
+--- note: no page states dump hours, coordinates, or that the fill water is potable/drinking water ("water fill" only) -> potable_water unknown, coords null.
+    Fee and year-round use come from the dated Nov 2025 minutes, not a posted price; the record says so.
+    Directories (DumpScout, CamperFAQs, Campendium) were used only as leads.

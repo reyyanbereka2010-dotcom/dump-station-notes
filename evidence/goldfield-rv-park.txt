@@ -1,0 +1,10 @@
+url: https://goldfieldrvpark.com/terms-rates/
+fetched: 2026-11-19 23:03 CST
+sha256_raw_html: 143912495ea02a7a
+--- excerpts (verbatim from page text)
+  "Dump station for public use year around."
+  "Sewer provided at all RV sites, and a dump station is also available. Non-residents can use the dump station for a fee of $15.00"
+  "Hours April 1 - September 30 Summer Season Office – 8:00am – 8:00pm"
+  "October 1 - March 31 Winter Season Office – 8:00am – 5:00pm* Sunday Office Hours – 10:00am – 5:00pm"
+  "Goldfield RV Park 411 South 26th Street Colorado Springs, CO 80904 1 (719) 471-0495"
+--- note: the page doesn't give separate dump-station hours or say whether water at the dump is potable. A directory (RVshare) lists a $10 fee and potable water; the operator's page says $15 and nothing about potable water, so the operator's figure is used.

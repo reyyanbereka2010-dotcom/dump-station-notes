@@ -1,0 +1,35 @@
+{
+  "slug": "rexburg-id",
+  "name": "Rexburg",
+  "state": "ID",
+  "state_slug": "idaho",
+  "title": "RV Dump Stations in Rexburg, ID – Verified Nov 2026",
+  "description": "RV dump stations in Rexburg, ID checked on operator pages in November 2026: the Sinclair on S Yellowstone Hwy and a renters-only storage dump, plus leads to call.",
+  "intro": [
+    "When we checked on November 26, 2026, only two dump stations in Rexburg were confirmed on an operator's own website. The Sinclair on South Yellowstone Highway lists an RV dump among its services, and Elite Storage, just off US-20, runs a free dump that only its storage renters can use.",
+    "Neither page posts a price for travelers, and the storage yard's dump was shut for the season when we looked. The Valley Wide country store on West Main and two nearby RV parks show up in directories, but their own pages don't mention a dump, so they're listed as leads below."
+  ],
+  "tips": [
+    "The Sinclair's station page lists hours of 6:30am to 7pm Monday through Saturday and shows it closed on Sunday, so plan your dump around those hours and ask the price inside.",
+    "Elite Storage's dump is free but reserved for people renting a space there, and it typically runs from April 1 to about November 15. Don't count on it as a drop-in stop.",
+    "Neither confirmed site calls its water potable, so fill your fresh tank somewhere that clearly says drinking water."
+  ],
+  "nearby": [],
+  "unverified_leads": [
+    {
+      "name": "Valley Wide Country Store (1175 W Main St)",
+      "why": "Directories list a paid dump with rinse water. Valley Wide's own locations page lists this store's services (fuel, propane, farm store, deli) but no RV dump.",
+      "official_url": "https://www.valleywidecoop.com/locations/"
+    },
+    {
+      "name": "Wakeside Lake RV Park (formerly Rainbow Lake, S Frontage Rd)",
+      "why": "Directories list a dump for registered guests. The park's own amenities and RV pages mention a dumpster but no dump station.",
+      "official_url": "https://wakesidelakerv.com/amenities/"
+    },
+    {
+      "name": "Sugar City RV Park (Sugar City, just north of Rexburg)",
+      "why": "Booking sites list a dump station. The park's homepage describes full hookups and year-round sites but doesn't mention a dump.",
+      "official_url": "https://sugarrvpark.com/"
+    }
+  ]
+}

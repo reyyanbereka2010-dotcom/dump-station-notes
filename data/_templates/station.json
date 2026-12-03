@@ -1,0 +1,27 @@
+{
+  "id": "slug-city-st",
+  "name": "",
+  "city_page": "city-st",
+  "locality": "",
+  "state": "XX",
+  "address": "unknown",
+  "coords": null,
+  "phone": "unknown",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "unknown",
+  "status": "listed_current",
+  "operator_type": "",
+  "notes": "",
+  "source_url": "",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "YYYY-MM-DD",
+  "evidence": [
+    "evidence/<id>.txt"
+  ]
+}

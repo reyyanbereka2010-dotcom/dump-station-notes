@@ -1,0 +1,31 @@
+{
+  "id": "flying-j-689-albuquerque-nm",
+  "name": "Flying J Travel Center #689",
+  "city_page": "albuquerque-nm",
+  "locality": "Albuquerque (west side)",
+  "state": "NM",
+  "address": "9911 Avalon Rd NW, Albuquerque, NM 87105 (I-40 Exit 153)",
+  "coords": {
+    "lat": 35.0799322,
+    "lon": -106.7459478,
+    "source": "Pilot Flying J location page"
+  },
+  "phone": "(505) 831-2001",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted on the Pilot Flying J location page"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Location listed as open 24 hours; dump-station hours not posted separately",
+  "status": "listed_current",
+  "operator_type": "travel center",
+  "notes": "Pilot Flying J's page for this store has 'RV Dump Station' in its amenity list (it sits behind the 'Show more' button). There's no price or access rule attached to it, so check inside before you pull up.",
+  "source_url": "https://locations.pilotflyingj.com/us/nm/albuquerque/9911-avalon-rd-nw",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-11-18",
+  "evidence": [
+    "evidence/flying-j-689.txt"
+  ]
+}

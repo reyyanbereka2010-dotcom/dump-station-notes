@@ -1,0 +1,27 @@
+{
+  "id": "creekside-campground-sisters-or",
+  "name": "Creekside Campground sewer discharge site (campers only)",
+  "city_page": "sisters-or",
+  "locality": "Sisters (S Locust St, by Whychus Creek)",
+  "state": "OR",
+  "address": "504 S Locust St, Sisters, OR 97759",
+  "coords": null,
+  "phone": "(541) 323-5218 (campground info line)",
+  "fee": {
+    "status": "paid",
+    "text": "The campground's rate table lists an RV dump fee of $10 per dump"
+  },
+  "access": "campers_only",
+  "potable_water": "unknown",
+  "season_hours": "Campground open April through October, weather permitting; the city's page said the campground was closed for the winter on November 27, 2026",
+  "status": "closed_for_season",
+  "operator_type": "municipal campground (City of Sisters)",
+  "notes": "The city-run campground has an automated sewer discharge site, but the city describes it as being for campground guests and sends the general public to the Gateway Park dump. The campground closes for the winter and reopens in April.",
+  "source_url": "https://www.ci.sisters.or.us/creekside-campground",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-11-27",
+  "evidence": [
+    "evidence/creekside-campground-sisters-or.txt"
+  ]
+}

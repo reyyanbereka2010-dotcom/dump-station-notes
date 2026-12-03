@@ -1,0 +1,9 @@
+url: https://www.threeriversparks.org/location/cleary-lake-campground
+fetched: 2026-12-02 22:56 CST (curl)
+sha256_raw_html: f3dfb4eba3833add
+--- excerpts (verbatim from page text)
+  "Main Number: 763-694-7777 18107 Texas Avenue Prior Lake, MN 55372 Closed for the season"
+  "Rates & Reservations Closed for the 2026 season."
+  "Campground Info Closed for the 2026 season."
+  Amenity list: "Fire ring and picnic tables / Centrally located bathroom and shower facility / Dump station available for registered guests"
+--- note: no fee, no 2027 opening date, no water-at-dump statement, no coordinates on this page. Closed for the season when read -> closed_for_season.

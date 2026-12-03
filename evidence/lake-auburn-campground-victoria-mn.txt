@@ -1,0 +1,9 @@
+url: https://www.threeriversparks.org/location/lake-auburn-campground
+fetched: 2026-12-02 22:56 CST (curl)
+sha256_raw_html: bfd658737c65a905
+--- excerpts (verbatim from page text)
+  "7290 Victoria Drive Victoria, MN 55386 Closed for the season 2027 Opening Day: April 23"
+  "*Gates close for the season at 3 PM on Sunday, October 18."
+  "Each site has a picnic table and fire ring. Pit latrines (wheelchair accessible) and drinking fountains are located nearby. There are no showers or electricity."
+  "Generators are permitted on sites #35-45. There is also an RV dump station free to registered campers."
+--- note: the page doesn't say whether non-campers may use the dump (only that it's free to registered campers) -> access campers_only as stated. Drinking fountains are near the campsites, not stated at the dump -> potable_water unknown. No coordinates. Phone not shown for this campground in the text read.

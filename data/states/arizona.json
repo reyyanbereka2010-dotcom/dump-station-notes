@@ -1,0 +1,14 @@
+{
+  "code": "AZ",
+  "slug": "arizona",
+  "name": "Arizona",
+  "intro": [
+    "Northern Arizona's high country (Flagstaff, Williams and the Grand Canyon's South Rim) sits around 7,000 feet, and several of its dump stations follow the camping season or water-restriction rules rather than staying open all year.",
+    "On this site, a station only shows a fee, access rule or season when we read it on the operator's own page or an official agency page. Anything we couldn't confirm is marked unknown."
+  ],
+  "cities": [
+    "flagstaff-az",
+    "williams-az",
+    "grand-canyon-village-az"
+  ]
+}

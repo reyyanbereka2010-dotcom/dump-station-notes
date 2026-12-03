@@ -1,0 +1,27 @@
+{
+  "id": "grand-canyon-railway-rv-park-williams-az",
+  "name": "Grand Canyon Railway RV Park",
+  "city_page": "williams-az",
+  "locality": "Williams",
+  "state": "AZ",
+  "address": "Williams, AZ 86046 (street entrance not confirmed; the railway's FAQ gives 233 N. Grand Canyon Blvd as the Hotel & RV Park shipping address)",
+  "coords": null,
+  "phone": "928-635-4010 (Hotel & RV Park)",
+  "fee": {
+    "status": "paid",
+    "text": "$25 for non-guests (covers water fill and dump), paid at the RV Park Store; free for RV Park guests"
+  },
+  "access": "public",
+  "potable_water": "unknown",
+  "season_hours": "unknown",
+  "status": "listed_current",
+  "operator_type": "private RV park",
+  "notes": "Non-guests pay once at the RV Park Store and the $25 covers both the water fill and the dump. The FAQ doesn't say whether the fill water is potable.",
+  "source_url": "https://www.thetrain.com/plan/faq/",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-11-18",
+  "evidence": [
+    "evidence/gcr-faq.txt"
+  ]
+}

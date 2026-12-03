@@ -1,0 +1,27 @@
+{
+  "id": "lakeville-water-treatment-lakeville-mn",
+  "name": "City of Lakeville RV dump site (Water Treatment Facility)",
+  "city_page": "minneapolis-mn",
+  "locality": "Lakeville (south metro, off Ipava Ave)",
+  "state": "MN",
+  "address": "18400 Ipava Ave, Lakeville, MN 55044 (northwest edge of the building/parking lot)",
+  "coords": null,
+  "phone": "952-985-2700 (City of Lakeville Utilities Division)",
+  "fee": {
+    "status": "free",
+    "text": "The city says the dump is free to use"
+  },
+  "access": "public",
+  "potable_water": "unknown",
+  "season_hours": "Open 24 hours a day, self-serve; rinse water only in season. The city posts no seasonal closure for the dump.",
+  "status": "listed_current",
+  "operator_type": "city utility (City of Lakeville Utilities Division)",
+  "notes": "The City of Lakeville runs a free, self-serve dump at its water treatment plant on Ipava Avenue. It is open around the clock to recreational vehicles; commercial vehicles are not allowed. The city only mentions rinse water, which is available seasonally, and doesn't say there is drinking water at the dump.",
+  "source_url": "https://www.lakevillemn.gov/280/Water",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-12-02",
+  "evidence": [
+    "evidence/lakeville-water-treatment-lakeville-mn.txt"
+  ]
+}

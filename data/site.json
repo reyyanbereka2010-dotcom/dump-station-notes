@@ -1,0 +1,28 @@
+{
+  "name": "Dump Station Notes",
+  "name_is_placeholder": true,
+  "tagline": "RV dump stations, checked against official and operator sources.",
+  "base_url": "https://reyyanbereka2010-dotcom.github.io/dump-station-notes/",
+  "base_url_is_placeholder": false,
+  "lang": "en-US",
+  "affiliates": [
+    {
+      "id": "harvesthosts",
+      "label": "Harvest Hosts",
+      "pitch": "Overnight RV stays at farms, wineries and attractions (membership).",
+      "href": "#affiliate-harvesthosts"
+    },
+    {
+      "id": "rvshare",
+      "label": "RVshare",
+      "pitch": "Rent an RV from private owners.",
+      "href": "#affiliate-rvshare"
+    },
+    {
+      "id": "outdoorsy",
+      "label": "Outdoorsy",
+      "pitch": "RV and camper van rentals.",
+      "href": "#affiliate-outdoorsy"
+    }
+  ]
+}

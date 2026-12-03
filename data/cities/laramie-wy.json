@@ -1,0 +1,31 @@
+{
+  "slug": "laramie-wy",
+  "name": "Laramie",
+  "state": "WY",
+  "state_slug": "wyoming",
+  "title": "RV Dump Stations in Laramie, WY – Verified Nov 2026",
+  "description": "RV dump stations in Laramie, WY checked on operator and Wyoming State Parks pages: Love's on I-80, Laramie RV Resort (ex-KOA) and the Territorial Prison historic site, plus leads.",
+  "intro": [
+    "When we checked on November 25, 2026, three dump stations in Laramie were confirmed on the operator's own website or a Wyoming State Parks page. All three sit close to I-80: Love's #723 at Exit 310, Laramie RV Resort (the former KOA) just off the same exit, and the Wyoming Territorial Prison State Historic Site at Exit 311.",
+    "Two of them post a price: both the RV resort and the historic site charge non-guests $10. The historic site's water is turned off for the season, and Petro and Maverik, which directories say have dumps, don't list one on their own pages, so they're leads below."
+  ],
+  "tips": [
+    "Late in the year, bring fresh water with you. The Territorial Prison dump's drinking-water hydrant is off for the season, and the RV resort sells walk-in freshwater fills for $10 without calling the water potable.",
+    "The Territorial Prison lists its dump season as May 1 through October, but its status note in late November said the dump was open. Call 307-745-6161 before counting on it in winter, and note it's shut during the annual Pumpkin Walk.",
+    "Love's #723 is listed as open 24 hours, which makes it the easiest late-night option, but it posts no dump price, so ask inside first.",
+    "If you're camping at Curt Gowdy State Park between Laramie and Cheyenne, plan ahead: Wyoming State Parks says the park has no dump station of its own."
+  ],
+  "nearby": [],
+  "unverified_leads": [
+    {
+      "name": "Petro Laramie #303 (1855 W Curtis St, I-80 Exit 310)",
+      "why": "Directories list a paid dump. TA-Petro's page for this stop lists its amenities but doesn't include an RV dump.",
+      "official_url": "https://www.ta-petro.com/location/wy/petro-laramie/"
+    },
+    {
+      "name": "Maverik #668 (1301 S 3rd St)",
+      "why": "Directories list an RV dump. Maverik's Wyoming store locator has no Laramie store page we could check.",
+      "official_url": "https://locations.maverik.com/wy"
+    }
+  ]
+}

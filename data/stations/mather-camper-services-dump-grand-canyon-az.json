@@ -1,0 +1,38 @@
+{
+  "id": "mather-camper-services-dump-grand-canyon-az",
+  "name": "Mather Campground dump & water station (next to Camper Services)",
+  "city_page": "grand-canyon-village-az",
+  "locality": "Grand Canyon Village (South Rim, inside Grand Canyon National Park)",
+  "state": "AZ",
+  "address": "Next to Camper Services near the Mather Campground entrance, Grand Canyon Village, AZ",
+  "coords": null,
+  "phone": "unknown",
+  "fee": {
+    "status": "free",
+    "text": "Free (National Park Service)"
+  },
+  "access": "public",
+  "potable_water": "yes",
+  "season_hours": "NPS said on Aug 13, 2026 that the dump and water station remain open under water restrictions. The Oct 2026 operations update closes Camper Services (laundry/showers) and doesn't mention the dump station.",
+  "status": "open_check_ahead",
+  "operator_type": "federal (National Park Service)",
+  "notes": "Under Stage 4 water restrictions, Camper Services (showers/laundry) is closed and Mather Campground is dry camping only, but the separate RV dump and potable-water station was reported open. Check the park's operations update before you count on it.",
+  "source_url": "https://www.nps.gov/places/000/camper-services-and-camp-store.htm",
+  "additional_sources": [
+    {
+      "url": "https://nps.gov/grca/learn/news/greater-water-conservation-measures-aug-13-2026.htm",
+      "confirms": "'RV dump and water station at Mather Campground: remain open' (Aug 13, 2026 restrictions)"
+    },
+    {
+      "url": "https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm",
+      "confirms": "Camper Services closed; Mather dry camping only; dump not mentioned"
+    }
+  ],
+  "source_published": "2026-08-31",
+  "last_verified": "2026-11-18",
+  "evidence": [
+    "evidence/nps-camper-services.txt",
+    "evidence/nps-water-aug2026.txt",
+    "evidence/nps-ops-update.txt"
+  ]
+}

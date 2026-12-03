@@ -1,0 +1,16 @@
+# Local-only / generated junk — do not publish
+screenshots/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+id_rsa
+id_rsa.*
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/

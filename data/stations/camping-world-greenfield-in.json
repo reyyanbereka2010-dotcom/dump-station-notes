@@ -1,0 +1,32 @@
+{
+  "id": "camping-world-greenfield-in",
+  "name": "Camping World (Greenfield)",
+  "city_page": "indianapolis-in",
+  "locality": "Greenfield (east of Indianapolis, near I-70)",
+  "state": "IN",
+  "address": "5935 W 225 N, Greenfield, IN 46140",
+  "coords": null,
+  "phone": "(866) 463-8292",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted on Camping World's location page"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "unknown",
+  "status": "listed_current",
+  "operator_type": "RV dealer",
+  "notes": "Camping World's page for this store lists 'Dump Station' among its location amenities. Good Sam's list of Camping World stores with free dumping doesn't include Greenfield, so don't assume it's free.",
+  "source_url": "https://rv.campingworld.com/dealer/greenfield-indiana",
+  "additional_sources": [
+    {
+      "url": "https://www.goodsam.com/club/benefits/camping-world/lp-gas-rv-dump",
+      "confirms": "Greenfield is not on the free-dump list (only Richmond in Indiana)"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-11-21",
+  "evidence": [
+    "evidence/camping-world-greenfield.txt"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "bunker-hills-campground-coon-rapids-mn",
+  "name": "Bunker Hills Campground dump station (Anoka County Parks)",
+  "city_page": "minneapolis-mn",
+  "locality": "Coon Rapids (north metro, Bunker Hills Regional Park)",
+  "state": "MN",
+  "address": "13101 County Parkway B, Coon Rapids, MN 55433 (campground visitor center)",
+  "coords": null,
+  "phone": "763-324-3330 (campground)",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "2026 campground season was May 8 to October 18; water stays on at the dump station until the campground closes",
+  "status": "closed_for_season",
+  "operator_type": "county park campground (Anoka County Parks)",
+  "notes": "Anoka County's camping page says water stays on at the Bunker Hills dump station until the campground closes, and the campground map marks the dump station beside the garbage and recycling dumpsters. The county lists the 2026 season as May 8 to October 18 and says it is closed for the 2026 season. It doesn't post a dump fee or say whether people who aren't camping can use it.",
+  "source_url": "https://www.anokacountyparks.com/camping",
+  "additional_sources": [
+    {
+      "url": "https://www.anokacountymn.gov/DocumentCenter/View/1077/Bunker-Hills-Campground-Map?bidId=",
+      "confirms": "Campground map and rules (PDF, January 2025) mark the dump station and say the recycling dumpsters are next to it"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-12-02",
+  "evidence": [
+    "evidence/bunker-hills-campground-coon-rapids-mn.txt"
+  ]
+}

@@ -1,0 +1,15 @@
+url: https://rjourney.com/park/wy/laramie/
+fetched: 2026-11-25 22:55 CST
+sha256_raw_html: a6c6d62868659437
+--- excerpts (verbatim from page text)
+  "Laramie RV Resort Formerly the Laramie KOA Laramie, WY"
+  "Laramie RV Resort, at 1271 W Baker St in Laramie, was formerly the Laramie KOA. The park left the KOA network and is now operated by RJourney."
+  "just off I-80 at exit 310 (turn at the RJourney sign by the Pilot)"
+  "It's big-rig friendly with a dump station on site."
+  "Is there a dump station onsite? Yes, there is a dump station onsite and is free for registered guests. $10 dumping fee for general public."
+  "Can I fill my freshwater tank onsite? Guests can fill their freshwater tank onsite for free. Walk-in customers can fill their freshwater tanks for a $10 charge."
+  "Office Hours Sun Closed Mon – Sat Today 9:00 am – 5:00 pm"
+  "Call to Book · (719) 623-1677"
+  "Contact & Location 1271 W Baker St., Laramie, WY 82072"
+--- page structured data: "geo":{"@type":"GeoCoordinates","latitude":"41.32417189999999","longitude":"-105.61311219206542"}
+--- note: the page says "freshwater", not potable/drinking water, and gives no season or separate dump hours. Directories (CamperFAQs) list "year-round" and "potable and non-potable" water; not on the operator page, so not used.

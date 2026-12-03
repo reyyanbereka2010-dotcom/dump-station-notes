@@ -1,0 +1,10 @@
+url: https://pilotcompany.com/locations/us/in/whiteland/82-white-st
+fetched: 2026-11-21 22:57 CST
+sha256_raw_html: 20747901f5c0e6e3
+--- excerpts (verbatim from page text)
+  "le Fuel & Factoring Customer Portal Login launch site icon Food & Drink Food & Drink Coffee Pizza Order Open Menu Login Open 24 Hours Flying J Travel Center #656 82 White St Whiteland, IN 46184 Directions Park Order Now Find A Different Location Fuel Parking EV Food Amenities Truc"
+  "ces Skip map Contact Flying J Travel Center #656 Whiteland, IN 46184 Directions Address 82 White St Whiteland, IN 46184 Interstate I-65, Exit 95 Coordinates 39.5500485, -86.0797079 Pilot Travel Centers, Flying J Travel Plazas, and the One9 Fuel Network provide common gas station and truck stop ameni"
+--- page data: this location's own record (locationId "656", address1 "82 White St", city "Whiteland") has an 'amenities' array that includes:
+  offeringCode:"317",description:"RV Dump Station"
+--- cross-check: on the #649 page (fetched 2026-11-21 22:56 CST) the 'Nearby Locations' card for Flying J Travel Center #656 82 White St Whiteland lists "RV Dump Station" among its services. The neighbouring Pilot Travel Center #37 (2962 E 500 N, Whiteland) does NOT list one.
+--- note: no phone number shown for the store itself; no fee, access, hours or water info attached to the dump entry. Visible "Coordinates" line used.

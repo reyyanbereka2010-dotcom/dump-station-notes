@@ -1,0 +1,14 @@
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1d2420;background:#fbfaf7}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}a{color:#1f5f8b}h1{font-size:1.75rem;line-height:1.25;margin:.6em 0 .4em}h2{font-size:1.2rem;margin-top:1.8em}
+.top{background:#24412f;color:#fff}.top .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:12px 16px}.top a{color:#fff;text-decoration:none;margin-left:12px}.brand{font-weight:700;margin-left:0!important}
+.crumbs{font-size:.9rem;margin:12px 0;color:#555}.lede{font-size:1.1rem}
+.disclosure{background:#fff7e0;border:1px solid #ecd79a;padding:8px 12px;border-radius:6px;font-size:.9rem}
+.tw{overflow-x:auto;margin:1em 0}table{border-collapse:collapse;width:100%;background:#fff;font-size:.93rem}caption{text-align:left;font-weight:600;padding:6px 0}
+th,td{border:1px solid #ddd;padding:8px;vertical-align:top;text-align:left}th{background:#eef2ee}small{color:#4a524d}
+.st{display:inline-block;padding:1px 6px;border-radius:4px;font-size:.8rem;background:#e6eef7}.st-closed_for_season{background:#f6dede}.st-unconfirmed_old_listing{background:#eee}.st-open_campers_only{background:#fbefd5}.st-seasonal{background:#fbefd5}
+.cards{list-style:none;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.cards>li{background:#fff;border:1px solid #ddd;border-radius:8px;padding:12px}
+.aff{margin:2em 0;padding:12px 16px;border:1px dashed #9bb;border-radius:8px;background:#f4f8f8}.aff h2{margin-top:0;font-size:1.05rem}.ph{color:#a33;font-size:.8rem}
+td[data-l="Checked"]{white-space:nowrap}
+.foot{border-top:1px solid #ddd;margin-top:3em;padding:16px;font-size:.88rem;color:#555}
+@media (max-width:720px){caption{display:block;width:100%}table,thead,tbody,tr,td{display:block}thead{display:none}tr{border:1px solid #ccc;margin-bottom:12px;background:#fff}td{border:none;border-bottom:1px solid #eee}td:before{content:attr(data-l);display:block;font-weight:600;font-size:.78rem;color:#666;text-transform:uppercase}}
+.cap{font-size:1rem;margin:1.2em 0 .3em}

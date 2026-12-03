@@ -1,0 +1,13 @@
+url: https://www.recreation.gov/camping/campgrounds/232147
+fetched: 2026-11-18 13:58 CST
+sha256_raw_html: d65641d5c53857d6
+--- excerpts matching: Dump station[^.]{0,120}
+  .. o For facility specific information, please call (928) 774-9671. Important Notices Two vehicles per campsite. A fee of $10 per night will be collected at the campground for the second vehicle. Discount cards are not accepted for second vehicle fees. Dump station use is free for campers and $14 for day visitors. ALERT: Dump station is closed for the remainder of the 2026 season. This is a high elevation facility; please use caution when traveling from lower elevations Check-in time is 2:00 p.m.; check-out time is 11:00 a.m. No hookups available Horses are 
+  .. tant Notices Two vehicles per campsite. A fee of $10 per night will be collected at the campground for the second vehicle. Discount cards are not accepted for second vehicle fees. Dump station use is free for campers and $14 for day visitors. ALERT: Dump station is closed for the remainder of the 2026 season. This is a high elevation facility; please use caution when traveling from lower elevations Check-in time is 2:00 p.m.; check-out time is 11:00 a.m. No hookups available Horses are not permitted Motorbikes may only be used for entering or leaving ca
+
+--- RE-CHECK 2026-11-19 23:04 CST (nightly re-check rule)
+url: https://www.recreation.gov/camping/campgrounds/232147
+sha256_raw_html: 895c350dc27b223a
+  "Dump station use is free for campers and $14 for day visitors."
+  "ALERT: Dump station is closed for the remainder of the 2026 season."
+note: Stated season (early May to mid-October, FS page) has passed. FS page still shows 'Closed for season'; Recreation.gov alert unchanged. Status closed_for_season kept.

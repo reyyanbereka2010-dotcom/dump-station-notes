@@ -1,0 +1,20 @@
+url: https://www.threeriversparks.org/location/baker-campground
+fetched: 2026-12-02 22:55 CST (curl)
+sha256_raw_html: 8af46303134dc7f0
+--- excerpts (verbatim from page text)
+  "2309 County Road 19 Maple Plain, MN 55359 Closed for the season"
+  "Rates & Reservations Closed for the 2026 season."
+  "Campsites Closed for the 2026 season. Baker has 203 campsites, including 103 with electricity."
+  "Each site also has a picnic table and fire ring, with wheelchair accessible showers and flush toilets nearby. There is an RV dump station available for registered campsite visitors. The RV dump station is also available to non-registered campsite visitors for a fee."
+  "We have campground host openings for three sessions during the 2027 camping season: Late April–May August–September September–October"
+  "Rental Availability During the camping season: the last Friday in April through the last Friday in October" (equipment rental section)
+  phone on page: 763-694-7662 (listed for Baker Campground in the 'Similar Areas' cards on the Lake Auburn / Cleary Lake pages)
+
+url: https://www.hennepincounty.gov/green-disposal-guide/items/rv-toilet-waste
+fetched: 2026-12-02 22:55 CST (curl)
+sha256_raw_html: e3bf482df58b3932
+--- excerpts
+  "RV toilet waste should be taken to an RV dumping station. Do not dump in garbage or storm drains."
+  "The following are some nearby RV dumping stations. Call first for fees and hours."
+  "Three Rivers Park District Baker Park Reserve, Maple Plain, 763-694-7662"
+--- note: the non-camper fee amount isn't posted (directories quote $8; not used). No coordinates, no water-at-dump statement. Campground closed for the 2026 season when read -> closed_for_season; 2027 opening date not posted on this page.

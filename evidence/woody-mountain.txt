@@ -1,0 +1,6 @@
+url: https://woody-mtn.com/amenities/
+fetched: 2026-11-18 (via WebFetch; direct curl returned HTTP 403)
+--- excerpts
+"On site dump and fresh water fill station available for Woody Mountain campers only. Off site dumping and filling is not permitted."
+"Reservations: +1 928 774 7727"
+"2727 W ROUTE 66 FLAGSTAFF, AZ"

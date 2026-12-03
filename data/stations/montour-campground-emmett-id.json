@@ -1,0 +1,32 @@
+{
+  "id": "montour-campground-emmett-id",
+  "name": "Montour Campground RV dump (Bureau of Reclamation)",
+  "city_page": "emmett-id",
+  "locality": "Montour Wildlife Management Area, off ID-52 east of Emmett (about 9 miles upstream of Black Canyon Dam)",
+  "state": "ID",
+  "address": "unknown",
+  "coords": null,
+  "phone": "986-256-4973 (Black Canyon Parks, bcparks@usbr.gov)",
+  "fee": {
+    "status": "paid",
+    "text": "Reclamation lists a $3 dump station fee"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Campground open April 30 to November 18, but park amenities, including the dump, are not available after November 1",
+  "status": "closed_for_season",
+  "operator_type": "federal campground (Bureau of Reclamation, Black Canyon Parks)",
+  "notes": "A small first-come campground run by the Bureau of Reclamation along the Payette River, with no hookups and an RV dump that costs $3. Amenities shut off after November 1 and the campground closes after November 18, so it is out of service until it reopens April 30. Reclamation lists potable water among the campground amenities but doesn't say it is at the dump, or whether non-campers may use the dump.",
+  "source_url": "https://www.usbr.gov/pn/snakeriver/landuse/blackcanyon/montour.html",
+  "additional_sources": [
+    {
+      "url": "https://www.usbr.gov/pn/snakeriver/landuse/blackcanyon/parks.html",
+      "confirms": "Montour Campground is one of the Black Canyon parks off State Highway 52, about 5 miles northeast of Emmett"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-11-28",
+  "evidence": [
+    "evidence/montour-campground-emmett-id.txt"
+  ]
+}

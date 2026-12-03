@@ -1,0 +1,8 @@
+url: https://www.lakevillemn.gov/280/Water
+fetched: 2026-12-02 22:56 CST (curl)
+sha256_raw_html: e9a01396ecd01952
+--- excerpts (verbatim from page text)
+  "RV Dump Site"
+  "The RV dump site is open to recreational vehicles (not commercial vehicles) and is free to use. It is open 24 hours a day and is self-serve. Rinsing water is available seasonally. It is located at the Water Treatment Facility, 18400 Ipava Avenue, on the northwest edge of the building/parking lot (just off Ipava Avenue)."
+  "Utilities Division Physical Address ... 18400 Ipava Avenue Lakeville, MN 55044" / "Phone: 952-985-2700" / "Hours Monday - Friday 7:30 a.m. - 3:30 p.m." (Utilities Division office hours, not dump hours)
+--- note: no coordinates published. The only water mentioned is rinsing water, available seasonally (not described as potable) -> potable_water unknown. The page doesn't say whether the dump is open in winter beyond "open 24 hours a day"; no seasonal closure is stated for the dump itself. Directory claims (two dump inlets, water off in March) not used.

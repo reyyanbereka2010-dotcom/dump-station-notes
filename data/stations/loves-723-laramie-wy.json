@@ -1,0 +1,31 @@
+{
+  "id": "loves-723-laramie-wy",
+  "name": "Love's Travel Stop #723",
+  "city_page": "laramie-wy",
+  "locality": "Laramie (I-80 Exit 310)",
+  "state": "WY",
+  "address": "1770 McCue St, Laramie, WY 82072 (I-80 Exit 310/W Curtis St)",
+  "coords": {
+    "lat": 41.329021,
+    "lon": -105.610322,
+    "source": "Love's store page structured data"
+  },
+  "phone": "(307) 742-2910",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted on Love's store page"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Store listed as open 24 hours; dump-station hours not posted separately",
+  "status": "listed_current",
+  "operator_type": "travel center",
+  "notes": "Love's lists 'RV Dump Service' among this store's amenities, next to propane and a dog park. There's no price or purchase rule on the page, so ask inside before you pull up.",
+  "source_url": "https://www.loves.com/locations/wy/laramie/loves-travel-stop-laramie-723",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-11-25",
+  "evidence": [
+    "evidence/loves-723.txt"
+  ]
+}

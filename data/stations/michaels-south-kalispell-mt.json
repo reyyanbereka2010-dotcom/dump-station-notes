@@ -1,0 +1,27 @@
+{
+  "id": "michaels-south-kalispell-mt",
+  "name": "Michael's South",
+  "city_page": "kalispell-mt",
+  "locality": "Kalispell",
+  "state": "MT",
+  "address": "Hwy 93, south of town, Kalispell, MT (as listed)",
+  "coords": null,
+  "phone": "(406) 755-4075",
+  "fee": {
+    "status": "unknown",
+    "text": "Current fee not confirmed; FWP's 2020 list showed $3 (2020)"
+  },
+  "access": "customers",
+  "potable_water": "unknown",
+  "season_hours": "unknown",
+  "status": "unconfirmed_old_listing",
+  "operator_type": "private business",
+  "notes": "FWP's 2020 list: Must be a paying guest or buy merchandise (2020 listing). Only source found is Montana FWP's dump-site list, last updated Aug 13, 2020. Not re-confirmed with the business. Call before going.",
+  "source_url": "https://fwp.mt.gov/binaries/content/assets/fwp/activities/list-of-rv-dump-sites.pdf",
+  "additional_sources": [],
+  "source_published": "2020-08-13",
+  "last_verified": "2026-11-18",
+  "evidence": [
+    "evidence/fwp-dump-list-2020-kalispell.txt"
+  ]
+}

@@ -1,0 +1,47 @@
+date,city_page,station_id,status,source_url,unknown_fields,evidence
+2026-11-18,kalispell-mt,glacier-pines-rv-park-kalispell-mt,unconfirmed_old_listing,https://fwp.mt.gov/binaries/content/assets/fwp/activities/list-of-rv-dump-sites.pdf,access;potable_water;season_hours;fee;coords,evidence/fwp-dump-list-2020-kalispell.txt
+2026-11-18,williams-az,grand-canyon-railway-rv-park-williams-az,listed_current,https://www.thetrain.com/plan/faq/,potable_water;season_hours;coords,evidence/gcr-faq.txt
+2026-11-18,kalispell-mt,greenwood-village-campground-kalispell-mt,unconfirmed_old_listing,https://fwp.mt.gov/binaries/content/assets/fwp/activities/list-of-rv-dump-sites.pdf,access;potable_water;season_hours;fee;coords,evidence/fwp-dump-list-2020-kalispell.txt
+2026-11-18,kalispell-mt,logan-state-park-mt,closed_for_season,https://fwp.mt.gov/logan,potable_water;fee;coords,evidence/fwp-logan.txt
+2026-11-18,williams-az,loves-553-williams-az,listed_current,https://www.loves.com/locations/az/williams/loves-travel-stop-williams-553,access;potable_water;fee,evidence/loves-553.txt
+2026-11-18,grand-canyon-village-az,mather-camper-services-dump-grand-canyon-az,open_check_ahead,https://www.nps.gov/places/000/camper-services-and-camp-store.htm,phone;coords,evidence/nps-camper-services.txt;evidence/nps-water-aug2026.txt;evidence/nps-ops-update.txt
+2026-11-18,kalispell-mt,michaels-exxon-kalispell-mt,unconfirmed_old_listing,https://fwp.mt.gov/binaries/content/assets/fwp/activities/list-of-rv-dump-sites.pdf,potable_water;season_hours;fee;coords,evidence/fwp-dump-list-2020-kalispell.txt
+2026-11-18,kalispell-mt,michaels-south-kalispell-mt,unconfirmed_old_listing,https://fwp.mt.gov/binaries/content/assets/fwp/activities/list-of-rv-dump-sites.pdf,potable_water;season_hours;fee;coords,evidence/fwp-dump-list-2020-kalispell.txt
+2026-11-18,flagstaff-az,pine-grove-campground-az,closed_for_season,https://www.fs.usda.gov/r03/coconino/recreation/pine-grove-campground,potable_water,evidence/pine-grove-fs.txt;evidence/pine-grove-recgov.txt
+2026-11-18,kalispell-mt,rocky-mountain-hi-campground-kalispell-mt,listed_current,https://www.glaciercamping.com/,access;potable_water;season_hours;fee,evidence/rocky-mtn-hi.txt
+2026-11-18,kalispell-mt,wayfarers-state-park-bigfork-mt,seasonal,https://fwp.mt.gov/wayfarers,access;potable_water;fee,evidence/fwp-wayfarers.txt;evidence/fwp-dump-list-2020-kalispell.txt
+2026-11-18,flagstaff-az,woody-mountain-campground-flagstaff-az,open_campers_only,https://woody-mtn.com/amenities/,potable_water;season_hours;fee;coords,evidence/woody-mountain.txt
+2026-11-18,albuquerque-nm,loves-614-albuquerque-nm,listed_current,https://www.loves.com/locations/nm/albuquerque/loves-travel-stop-albuquerque-614,access;potable_water;fee,evidence/loves-614.txt
+2026-11-18,albuquerque-nm,flying-j-689-albuquerque-nm,listed_current,https://locations.pilotflyingj.com/us/nm/albuquerque/9911-avalon-rd-nw,access;potable_water;fee,evidence/flying-j-689.txt
+2026-11-18,albuquerque-nm,coronado-campground-bernalillo-nm,open_check_ahead,https://www.tobnm.gov/departments/coronado_campground/index.php,potable_water;season_hours;coords,evidence/coronado-campground-bernalillo.txt;evidence/coronado-campground-brochure-2022.pdf
+2026-11-18,albuquerque-nm,abq-rv-boat-storage-albuquerque-nm,listed_current,https://abqrvandboatstorage.com/features/,potable_water;fee;coords,evidence/abq-rv-boat-storage.txt
+2026-11-19,kalispell-mt,logan-state-park-mt,closed_for_season,https://fwp.mt.gov/logan,potable_water;fee;coords,evidence/fwp-logan.txt (re-check: stated close date passed; unchanged)
+2026-11-19,kalispell-mt,wayfarers-state-park-bigfork-mt,seasonal,https://fwp.mt.gov/wayfarers,access;potable_water;fee,evidence/fwp-wayfarers.txt (re-check: campground season Apr-Oct passed; unchanged)
+2026-11-19,flagstaff-az,pine-grove-campground-az,closed_for_season,https://www.fs.usda.gov/r03/coconino/recreation/pine-grove-campground,potable_water,evidence/pine-grove-fs.txt;evidence/pine-grove-recgov.txt (re-check: season mid-Oct passed; unchanged)
+2026-11-19,colorado-springs-co,maverik-602-colorado-springs-co,listed_current,https://locations.maverik.com/co/colorado-springs/2291-hancock-expressway,access;potable_water;fee,evidence/maverik-602.txt
+2026-11-19,colorado-springs-co,goldfield-rv-park-colorado-springs-co,listed_current,https://goldfieldrvpark.com/terms-rates/,potable_water;coords,evidence/goldfield-rv-park.txt
+2026-11-19,colorado-springs-co,pikes-peak-rv-colorado-springs-co,open_check_ahead,https://pikespeakrv.com/,access;potable_water;coords,evidence/pikes-peak-rv.txt
+2026-11-20,anchorage-ak,mountain-view-car-wash-anchorage-ak,listed_current,https://www.mtviewcarwash.com/additional-features,potable_water;coords,evidence/mountain-view-car-wash.txt
+2026-11-20,anchorage-ak,jber-famcamp-anchorage-ak,seasonal,https://jberlife.com/outdoor-recreation/,fee;potable_water;coords,evidence/jber-famcamp.txt;evidence/jber-odr-booklet-aug2026.pdf
+2026-11-21,indianapolis-in,flying-j-649-indianapolis-in,listed_current,https://locations.pilotflyingj.com/us/in/indianapolis/1720-w-thompson-rd,fee;access;potable_water,evidence/flying-j-649.txt
+2026-11-21,indianapolis-in,flying-j-656-whiteland-in,listed_current,https://pilotcompany.com/locations/us/in/whiteland/82-white-st,fee;access;potable_water;phone,evidence/flying-j-656.txt
+2026-11-21,indianapolis-in,loves-319-pittsboro-in,listed_current,https://www.loves.com/locations/in/pittsboro/loves-travel-stop-pittsboro-319,fee;access;potable_water,evidence/loves-319.txt
+2026-11-21,indianapolis-in,indiana-state-fairgrounds-campground-indianapolis-in,closed_for_season,https://www.indianastatefair.com/p/fairgrounds/visit2/camping-information,fee;access;potable_water;coords,evidence/indiana-state-fairgrounds-campground.txt
+2026-11-21,indianapolis-in,brauns-fun-time-campers-indianapolis-in,listed_current,https://www.funtimecampers.com/local-rv-dealer-indianapolis/,fee;access;potable_water;coords,evidence/brauns-fun-time-campers.txt
+2026-11-21,indianapolis-in,camping-world-greenfield-in,listed_current,https://rv.campingworld.com/dealer/greenfield-indiana,fee;access;potable_water;season_hours;coords,evidence/camping-world-greenfield.txt
+2026-11-21,indianapolis-in,white-river-campground-cicero-in,listed_current,https://www.hamiltoncounty.in.gov/1942/White-River-Campground,access;potable_water;coords,evidence/white-river-campground-cicero.txt;evidence/hamilton-county-wrc-info-2026.pdf
+2026-11-25,laramie-wy,loves-723-laramie-wy,listed_current,https://www.loves.com/locations/wy/laramie/loves-travel-stop-laramie-723,fee;access;potable_water,evidence/loves-723.txt
+2026-11-25,laramie-wy,laramie-rv-resort-laramie-wy,listed_current,https://rjourney.com/park/wy/laramie/,potable_water;season_hours,evidence/laramie-rv-resort.txt
+2026-11-25,laramie-wy,wyoming-territorial-prison-laramie-wy,open_check_ahead,https://wyoparks.wyo.gov/index.php/activities-amenities-wyoming-territorial/dump-station-wyoming-territorial-prison,coords,evidence/wyoming-territorial-prison.txt
+2026-11-26,rexburg-id,sinclair-rexburg-id,listed_current,https://stations.sinclairoil.com/id/rexburg/499-s-yellowstone-hwy,fee;access;potable_water,evidence/sinclair-rexburg-id.txt
+2026-11-26,rexburg-id,elite-storage-rexburg-id,closed_for_season,https://www.elitestoragerexburg.com/pages/storage-amenities,potable_water,evidence/elite-storage-rexburg-id.txt
+2026-11-27,sisters-or,sisters-gateway-park-sisters-or,listed_current,https://www.ci.sisters.or.us/publicworks/page/gateway-park-mobility-hub,potable_water;coords,evidence/sisters-gateway-park-sisters-or.txt
+2026-11-27,sisters-or,creekside-campground-sisters-or,closed_for_season,https://www.ci.sisters.or.us/creekside-campground,potable_water;coords,evidence/creekside-campground-sisters-or.txt
+2026-11-28,emmett-id,emmett-city-rv-park-emmett-id,listed_current,https://www.cityofemmett.org/rvpark,access;potable_water;coords,evidence/emmett-city-rv-park-emmett-id.txt
+2026-11-28,emmett-id,montour-campground-emmett-id,closed_for_season,https://www.usbr.gov/pn/snakeriver/landuse/blackcanyon/montour.html,address;access;potable_water;coords,evidence/montour-campground-emmett-id.txt
+2026-12-02,minneapolis-mn,lakeville-water-treatment-lakeville-mn,listed_current,https://www.lakevillemn.gov/280/Water,potable_water;coords,evidence/lakeville-water-treatment-lakeville-mn.txt
+2026-12-02,minneapolis-mn,baker-campground-maple-plain-mn,closed_for_season,https://www.threeriversparks.org/location/baker-campground,fee_amount;potable_water;coords,evidence/baker-campground-maple-plain-mn.txt
+2026-12-02,minneapolis-mn,lebanon-hills-campground-apple-valley-mn,closed_for_season,https://dakotacountymn.gov/parks/parks-trails/lebanon-hills/lebanon-hills-campground,potable_water;coords,evidence/lebanon-hills-campground-apple-valley-mn.txt
+2026-12-02,minneapolis-mn,lake-auburn-campground-victoria-mn,closed_for_season,https://www.threeriversparks.org/location/lake-auburn-campground,phone;potable_water;coords,evidence/lake-auburn-campground-victoria-mn.txt
+2026-12-02,minneapolis-mn,cleary-lake-campground-prior-lake-mn,closed_for_season,https://www.threeriversparks.org/location/cleary-lake-campground,fee;potable_water;coords,evidence/cleary-lake-campground-prior-lake-mn.txt
+2026-12-02,minneapolis-mn,bunker-hills-campground-coon-rapids-mn,closed_for_season,https://www.anokacountyparks.com/camping,fee;access;potable_water;coords,evidence/bunker-hills-campground-coon-rapids-mn.txt

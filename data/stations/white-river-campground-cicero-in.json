@@ -1,0 +1,33 @@
+{
+  "id": "white-river-campground-cicero-in",
+  "name": "White River Campground (Hamilton County Parks)",
+  "city_page": "indianapolis-in",
+  "locality": "Cicero (northern Hamilton County, north of Indianapolis)",
+  "state": "IN",
+  "address": "11299 E 234th St, Cicero, IN 46034",
+  "coords": null,
+  "phone": "317-770-4430",
+  "fee": {
+    "status": "paid",
+    "text": "$10 dump station fee (same for county residents and non-residents)"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Campground open year-round: summer camping April 15–October 31, winter camping November 1–April 14. Winter office hours Mon/Wed/Fri 9am–4pm. Dump hours not posted.",
+  "status": "listed_current",
+  "operator_type": "county park campground",
+  "notes": "Hamilton County Parks lists a $10 dump station fee for residents and non-residents alike. The county doesn't say whether you need to be camping to use it, or whether the dump runs during winter camping; the campground is gated with a code for registered campers, so call the office first.",
+  "source_url": "https://www.hamiltoncounty.in.gov/1942/White-River-Campground",
+  "additional_sources": [
+    {
+      "url": "https://www.hamiltoncounty.in.gov/DocumentCenter/View/28901/White-River-Campground-Information",
+      "confirms": "$10 dump fee (resident and non-resident); winter office hours; address"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-11-21",
+  "evidence": [
+    "evidence/white-river-campground-cicero.txt",
+    "evidence/hamilton-county-wrc-info-2026.pdf"
+  ]
+}

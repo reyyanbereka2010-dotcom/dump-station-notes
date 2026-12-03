@@ -1,0 +1,31 @@
+{
+  "id": "loves-553-williams-az",
+  "name": "Love's Travel Stop #553",
+  "city_page": "williams-az",
+  "locality": "Williams",
+  "state": "AZ",
+  "address": "1055 N Grand Canyon Blvd, Williams, AZ 86046 (I-40 Exit 163)",
+  "coords": {
+    "lat": 35.262781,
+    "lon": -112.193587,
+    "source": "Love's store page structured data"
+  },
+  "phone": "(928) 635-9958",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted on Love's store page"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Store listed as open 24 hours; dump-station hours not posted separately",
+  "status": "listed_current",
+  "operator_type": "travel center",
+  "notes": "Love's lists 'RV Dump Service' among this store's amenities, along with RV-friendly parking and propane. The fee and any purchase requirement aren't posted, so ask inside.",
+  "source_url": "https://www.loves.com/locations/az/williams/loves-travel-stop-williams-553",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-11-18",
+  "evidence": [
+    "evidence/loves-553.txt"
+  ]
+}

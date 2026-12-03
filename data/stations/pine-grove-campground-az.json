@@ -1,0 +1,37 @@
+{
+  "id": "pine-grove-campground-az",
+  "name": "Pine Grove Campground (Coconino National Forest)",
+  "city_page": "flagstaff-az",
+  "locality": "Flagstaff area (17 mi south, off Lake Mary Road)",
+  "state": "AZ",
+  "address": "Forest Road 651 off Lake Mary Road, about 17 miles south of Flagstaff, AZ",
+  "coords": {
+    "lat": 35.0286,
+    "lon": -111.46224,
+    "source": "USDA Forest Service page"
+  },
+  "phone": "928-774-9671 (Coconino Hospitality, campground contact)",
+  "fee": {
+    "status": "paid",
+    "text": "$14 per use for non-registered visitors; no fee for registered campers"
+  },
+  "access": "public",
+  "potable_water": "unknown",
+  "season_hours": "Campground season: early May to mid-October. Dump station closed for the rest of the 2026 season (Recreation.gov alert).",
+  "status": "closed_for_season",
+  "operator_type": "federal (USDA Forest Service)",
+  "notes": "High-elevation (6,908 ft) Forest Service campground. Recreation.gov has an alert that the dump station is closed for the rest of the 2026 season. The Forest Service lists the campground season as early May to mid-October.",
+  "source_url": "https://www.fs.usda.gov/r03/coconino/recreation/pine-grove-campground",
+  "additional_sources": [
+    {
+      "url": "https://www.recreation.gov/camping/campgrounds/232147",
+      "confirms": "fee ($14 day visitors, free for campers) and the 'closed for the remainder of the 2026 season' alert"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-11-19",
+  "evidence": [
+    "evidence/pine-grove-fs.txt",
+    "evidence/pine-grove-recgov.txt"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "greenwood-village-campground-kalispell-mt",
+  "name": "Greenwood Village Campground",
+  "city_page": "kalispell-mt",
+  "locality": "Kalispell",
+  "state": "MT",
+  "address": "1100 East Oregon Street, Kalispell, MT (as listed)",
+  "coords": null,
+  "phone": "(406) 257-7719",
+  "fee": {
+    "status": "unknown",
+    "text": "Not listed"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "unknown",
+  "status": "unconfirmed_old_listing",
+  "operator_type": "private business",
+  "notes": "Only source found is Montana FWP's dump-site list, last updated Aug 13, 2020. Not re-confirmed with the business. Call before going.",
+  "source_url": "https://fwp.mt.gov/binaries/content/assets/fwp/activities/list-of-rv-dump-sites.pdf",
+  "additional_sources": [],
+  "source_published": "2020-08-13",
+  "last_verified": "2026-11-18",
+  "evidence": [
+    "evidence/fwp-dump-list-2020-kalispell.txt"
+  ]
+}

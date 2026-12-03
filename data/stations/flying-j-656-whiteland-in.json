@@ -1,0 +1,36 @@
+{
+  "id": "flying-j-656-whiteland-in",
+  "name": "Flying J Travel Center #656",
+  "city_page": "indianapolis-in",
+  "locality": "Whiteland (south of Indianapolis on I-65)",
+  "state": "IN",
+  "address": "82 White St, Whiteland, IN 46184 (I-65 Exit 95)",
+  "coords": {
+    "lat": 39.5500485,
+    "lon": -86.0797079,
+    "source": "Pilot Flying J location page"
+  },
+  "phone": "unknown",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted on the Pilot Flying J location page"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Location listed as open 24 hours; dump-station hours not posted separately",
+  "status": "listed_current",
+  "operator_type": "travel center",
+  "notes": "Pilot Flying J lists 'RV Dump Station' among this store's amenities. The Pilot Travel Center #37 across the same exit does not list one. No price or access rule is posted.",
+  "source_url": "https://pilotcompany.com/locations/us/in/whiteland/82-white-st",
+  "additional_sources": [
+    {
+      "url": "https://locations.pilotflyingj.com/us/in/indianapolis/1720-w-thompson-rd",
+      "confirms": "Nearby-locations card for #656 lists 'RV Dump Station'"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-11-21",
+  "evidence": [
+    "evidence/flying-j-656.txt"
+  ]
+}

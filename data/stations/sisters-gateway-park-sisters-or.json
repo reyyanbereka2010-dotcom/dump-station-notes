@@ -1,0 +1,36 @@
+{
+  "id": "sisters-gateway-park-sisters-or",
+  "name": "Sisters Gateway Park & Mobility Hub RV Dump (City of Sisters)",
+  "city_page": "sisters-or",
+  "locality": "Sisters (W Sisters Park Dr, former East Portal)",
+  "state": "OR",
+  "address": "875 W Sisters Park Dr, Sisters, OR 97759",
+  "coords": null,
+  "phone": "(541) 549-6022 (City Hall)",
+  "fee": {
+    "status": "paid",
+    "text": "$10 to dump and $7 to fill water, as stated by city public works staff at the November 12, 2025 parks board meeting; no price is posted on the park's own page"
+  },
+  "access": "public",
+  "potable_water": "unknown",
+  "season_hours": "City staff said in November 2025 that the dump is used year-round thanks to a heating element; hours are not posted",
+  "status": "listed_current",
+  "operator_type": "city park (City of Sisters Public Works)",
+  "notes": "The city's newest park, formerly called the East Portal, has a public RV dump and water fill station alongside a transit stop and restrooms. The city now points the general public here instead of the dump inside Creekside Campground. The fee and year-round operation come from city meeting minutes from November 2025, so check the pay station on arrival. The city doesn't say whether the fill water is drinking water.",
+  "source_url": "https://www.ci.sisters.or.us/publicworks/page/gateway-park-mobility-hub",
+  "additional_sources": [
+    {
+      "url": "https://www.ci.sisters.or.us/creekside-campground",
+      "confirms": "City campground page: 'A new RV dump and water fill station is now open for general public use at the new Sisters Gateway Park & Mobility Hub located at 875 W. Sisters Park Dr.'"
+    },
+    {
+      "url": "https://www.ci.sisters.or.us/media/32826",
+      "confirms": "City Parks Advisory Board minutes, November 12, 2025: RV dump and fill stations open at Gateway Park; used year-round by a heating element; $10 to dump and $7 to fill"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-11-27",
+  "evidence": [
+    "evidence/sisters-gateway-park-sisters-or.txt"
+  ]
+}

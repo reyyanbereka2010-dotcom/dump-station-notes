@@ -1,0 +1,27 @@
+{
+  "id": "brauns-fun-time-campers-indianapolis-in",
+  "name": "Braun's Fun Time Campers",
+  "city_page": "indianapolis-in",
+  "locality": "Indianapolis (northeast side, Pendleton Pike)",
+  "state": "IN",
+  "address": "9702 Pendleton Pike, Indianapolis, IN 46236",
+  "coords": null,
+  "phone": "317-890-0791",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted on the dealer's site"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Dealer parts/service hours Mon–Fri 9am–5pm, Sat 9am–1pm, closed Sunday; dump hours not posted separately",
+  "status": "listed_current",
+  "operator_type": "RV dealer",
+  "notes": "The dealer lists a dump station among its services in a February 2026 post on its own site. It doesn't say what it costs or whether you need to be a customer, so call first.",
+  "source_url": "https://www.funtimecampers.com/local-rv-dealer-indianapolis/",
+  "additional_sources": [],
+  "source_published": "2026-02-11",
+  "last_verified": "2026-11-21",
+  "evidence": [
+    "evidence/brauns-fun-time-campers.txt"
+  ]
+}

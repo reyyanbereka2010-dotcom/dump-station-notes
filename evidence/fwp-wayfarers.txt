@@ -1,0 +1,16 @@
+url: https://fwp.mt.gov/wayfarers
+fetched: 2026-11-18 13:58 CST
+sha256_raw_html: f8d4bd87d491374a
+--- excerpts matching: RV Dump Station|Campgound Open[^.]{0,80}|Water Available[^.]{0,40}|8600 Mt. Hwy 35 Bigfork, MT 59911 Latitude/Longitude: \([0-9. /-]+\)|Direct Park Line: [0-9-]+
+  .. ities are seasonal. Check with the park for availability. ADA Accessible Bear Resistant Storage Lockers Boat Launch Camp Host Dock Firewood for Sale Grills/Fire Rings Hike-Bike Campsites Parking Pets Allowed Picnic Shelter Playground Public Restroom RV Dump Station Shower Toilets (Flush) Toilets (Vault) Trash Removal Water Seasons & Hours Park Open Year-Round. Day-use open from 7 AM to 10 PM daily. Campgound Open April through October Water Available May through September. Shower House & Flush Restrooms Availa
+  .. lls/Fire Rings Hike-Bike Campsites Parking Pets Allowed Picnic Shelter Playground Public Restroom RV Dump Station Shower Toilets (Flush) Toilets (Vault) Trash Removal Water Seasons & Hours Park Open Year-Round. Day-use open from 7 AM to 10 PM daily. Campgound Open April through October Water Available May through September. Shower House & Flush Restrooms Available May through September. Dock Contact park for seasonal availability. Dock is unusable when lake level is low. Typically, lake level is high enough mid-June through early-September. Park Rules Visit the State 
+  .. nd forecast, check the National Weather Service Flathead Lake page. Contact Information Mailing Address: Wayfarers / Flathead Lake State Park Flathead Lake Ranger Station 8600 MT Hwy 35 Bigfork, MT 59911 Email: wayfarers@mt.gov Phone: May-September: Direct Park Line: 406-837-4196 Year-round: Flathead Lake Ranger Station: 406-837-3041 Camping Reservation Phone Number: 1-855-922-6768 Camping Reservation Website: https://montanastateparks.reserveamerica.com/ What About Bats? How Does FWP Monitor Bat Populations for White-nose S
+  ..  has begun to see declines in bat populations within the state. Tune in to witness the crucial steps being taken to safeguard our winged night mammals! Visit the Bat Conservation Page for More Information Flathead Lake State Park - Wayfarers Address 8600 Mt. Hwy 35 Bigfork, MT 59911 Latitude/Longitude: (48.0548 / -114.07543) Find A Park > Park map View the park map to learn more about amenities, parking and camping details View Park Map Park fees Learn about fees and regulations for all Montana State Parks View Fees > Meet The Park Manager Derrick Rathe Derrick Rathe be
+
+--- RE-CHECK 2026-11-19 23:04 CST (nightly re-check rule)
+url: https://fwp.mt.gov/wayfarers
+sha256_raw_html: f8d4bd87d491374a
+  "Some amenities are seasonal. Check with the park for availability."
+  "RV Dump Station"
+  "Campgound Open April through October Water Available May through September."
+note: Stated campground season (April through October) and water season (May through September) have passed; page unchanged (same raw-HTML hash as 2026-11-18). FWP still doesn't give separate dump-station dates, so status seasonal kept.

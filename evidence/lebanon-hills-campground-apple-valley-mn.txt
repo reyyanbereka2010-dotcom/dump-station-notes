@@ -1,0 +1,12 @@
+url: https://dakotacountymn.gov/parks/parks-trails/lebanon-hills/lebanon-hills-campground
+fetched: 2026-12-02 22:56 CST (curl; the older co.dakota.mn.us URL now lands on the Dakota County Parks home page)
+sha256_raw_html: 3739c6b1ea1dc939
+--- excerpts (verbatim from page text)
+  "Lebanon Hills Campground is closed for the 2026 season."
+  "Campground address 12100 Johnny Cake Ridge Road Apple Valley, MN 55124 Phone: 651-480-7773 (Campground Office)" / "Campground office closed."
+  "Lebanon Hills Campground reservations will open on Tuesday, March 9 at 9 a.m. CST."
+  "Dump station: $15 for non-guests only"
+  Amenities: "... Accessible restrooms with showers / Sanitary dump station / Playground ..."
+  "Water supply to applicable campsites (after Oct. 1, water will be shut off when temperatures are forecast to be below freezing)"
+  "Before May 1 Contact us at 952-891-7000, Monday–Friday, 8 a.m. to 4:30 p.m. On or after May 1 Contact the campground office: Lebanon Hills Campground: 651-480-7773"
+--- note: no coordinates; no statement about drinking water at the dump; 2027 opening date not posted (only the reservation opening date). Closed for the season when read -> closed_for_season.

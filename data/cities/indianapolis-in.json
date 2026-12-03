@@ -1,0 +1,41 @@
+{
+  "slug": "indianapolis-in",
+  "name": "Indianapolis",
+  "state": "IN",
+  "state_slug": "indiana",
+  "title": "RV Dump Stations in Indianapolis, IN – Verified Nov 2026",
+  "description": "RV dump stations in and around Indianapolis, IN checked on operator and county pages: Flying J on I-465 and I-65, Love's on I-74, two RV dealers, a county campground and the State Fairgrounds, plus leads.",
+  "intro": [
+    "When we checked on November 21, 2026, seven dump stations in and around Indianapolis were confirmed on the operator's own website or a county page. Inside the city, Flying J #649 at I-465 Exit 4 and Braun's Fun Time Campers on Pendleton Pike both list a dump. The others sit along the interstates outside town: Flying J #656 at Whiteland on I-65, Love's #319 at Pittsboro on I-74, Camping World in Greenfield, and Hamilton County's White River Campground in Cicero.",
+    "The Indiana State Fairgrounds campground also has a dump, but the fairgrounds closes it from November through March. Only White River Campground posts a price. Several RV parks that directories say have dumps, including Kamp Indy and Indy Lakes, don't mention one on their own sites, so they're listed as leads below."
+  ],
+  "tips": [
+    "In winter, start with the truck stops. Both Flying J stores and Love's #319 are listed as open 24 hours, but none of their pages give a dump price, so ask inside first.",
+    "The State Fairgrounds dump is closed November through March, while the campground offers electric-only sites. Full hookups and the dump return in April, weather permitting.",
+    "White River Campground charges $10 to dump, whether or not you live in Hamilton County. It's gated for registered campers and the winter office is open Monday, Wednesday and Friday only, so call 317-770-4430 before you drive up.",
+    "Braun's and Camping World Greenfield are dealers that keep business hours. Neither posts a fee, and Camping World's free-dump list for Good Sam members doesn't include Greenfield."
+  ],
+  "nearby": [],
+  "unverified_leads": [
+    {
+      "name": "Kamp Indy, formerly Lake Haven Retreat (1739 W Edgewood Ave)",
+      "why": "Directories list a dump that's free for registered guests. The park's own home, amenities, rules, FAQ and rates pages don't mention a dump station.",
+      "official_url": "https://www.kampindy.com/amenities/"
+    },
+    {
+      "name": "Indy Lakes Campground (4001 W Southport Rd)",
+      "why": "Directories say the dump is for registered guests only. The park's site and RV rules PDF describe full-hookup sites with sewer but don't mention a dump station.",
+      "official_url": "https://www.indylakes.com/rv-camping"
+    },
+    {
+      "name": "Indianapolis KOA Holiday, Greenfield (5896 W 200 N)",
+      "why": "Directories list a dump with a fee for non-campers. KOA's campground and amenities pages don't mention an RV dump and give the season as March 11 to October 31.",
+      "official_url": "https://koa.com/campgrounds/indianapolis/amenities/"
+    },
+    {
+      "name": "Camping World of Indianapolis, Greenwood (303 Sheek Rd)",
+      "why": "Directories list a dump. Camping World's page for this store doesn't include a dump station among its amenities, and Good Sam's list shows it with a propane discount only.",
+      "official_url": "https://rv.campingworld.com/dealer/greenwood-indiana"
+    }
+  ]
+}

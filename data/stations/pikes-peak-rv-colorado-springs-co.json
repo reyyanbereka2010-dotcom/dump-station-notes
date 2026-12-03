@@ -1,0 +1,27 @@
+{
+  "id": "pikes-peak-rv-colorado-springs-co",
+  "name": "Pikes Peak RV (sales & service)",
+  "city_page": "colorado-springs-co",
+  "locality": "Colorado Springs (east side)",
+  "state": "CO",
+  "address": "4815 E. Platte Ave., Colorado Springs, CO 80915",
+  "coords": null,
+  "phone": "(719) 596-2716",
+  "fee": {
+    "status": "paid",
+    "text": "$25 per dump, per the dealer's homepage; a rewards card gives a free dump after 10 paid ones"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Dump hours Tue–Fri 8am–6pm, Sat 9am–4pm; closed Sunday and Monday",
+  "status": "open_check_ahead",
+  "operator_type": "RV dealer",
+  "notes": "The dealer's homepage lists an on-site dump at $25 with set hours, and it's closed on Sundays and Mondays. We saw a different price and different hours quoted elsewhere, so call to confirm before you go.",
+  "source_url": "https://pikespeakrv.com/",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-11-19",
+  "evidence": [
+    "evidence/pikes-peak-rv.txt"
+  ]
+}

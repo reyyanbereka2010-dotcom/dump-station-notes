@@ -1,0 +1,37 @@
+{
+  "id": "wayfarers-state-park-bigfork-mt",
+  "name": "Wayfarers Unit, Flathead Lake State Park",
+  "city_page": "kalispell-mt",
+  "locality": "Bigfork",
+  "state": "MT",
+  "address": "8600 MT Hwy 35, Bigfork, MT 59911",
+  "coords": {
+    "lat": 48.0548,
+    "lon": -114.07543,
+    "source": "Montana FWP park page"
+  },
+  "phone": "406-837-4196 (May–Sept direct park line); 406-837-3041 (year-round ranger station)",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted on the park page (FWP's 2020 dump-site list showed $5)"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Park open year-round; campground April through October; water May through September",
+  "status": "seasonal",
+  "operator_type": "state park (Montana FWP)",
+  "notes": "FWP lists an RV dump station among the park's amenities and says amenities are seasonal. Water is only on May–September, so expect the dump to be unavailable in winter. Another FWP park in the region (Logan) made its dump campers-only in 2024, so confirm non-camper access.",
+  "source_url": "https://fwp.mt.gov/wayfarers",
+  "additional_sources": [
+    {
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/activities/list-of-rv-dump-sites.pdf",
+      "confirms": "listed with Fee: $5 (list last updated 8/13/2020)"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-11-19",
+  "evidence": [
+    "evidence/fwp-wayfarers.txt",
+    "evidence/fwp-dump-list-2020-kalispell.txt"
+  ]
+}

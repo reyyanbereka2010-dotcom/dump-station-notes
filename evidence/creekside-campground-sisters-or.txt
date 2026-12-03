@@ -1,0 +1,10 @@
+url: https://www.ci.sisters.or.us/creekside-campground
+fetched: 2026-11-27 22:54 CST (WebFetch; curl and headless Chrome got a Cloudflare 403 / "Just a moment..." challenge from the box)
+--- excerpts (verbatim from page text)
+  "The Campground is closed for the winter. On-Line reservations for the 2027 season will become available on Monday, January 4th, 2027 at 8:00am Pacific Time."
+  "Creekside Campground is a municipal park which offers a total of 60 camp sites including 28 full hook-up sites. ... The campground has restrooms and coin operated showers as well as an automated sewer discharge site for campground guests. A new RV dump and water fill station is now open for general public use at the new Sisters Gateway Park & Mobility Hub located at 875 W. Sisters Park Dr."
+  "The campground is open from April through October (weather permitting). Campground info line: 541-323-5218."
+  Rates table: "| RV Dump Fee | $10.00/dump |"
+  "Creekside Campground 504 S Locust St Sisters, OR 97759"
+--- note: page doesn't state potable water at the dump, coordinates, or dump hours. Access recorded as campers_only because the city says the sewer discharge site is "for campground guests".
+    The city's 2022 "Sisters Country Resource" guide (https://www.ci.sisters.or.us/media/17366, seen as a search snippet only) listed "Creekside Park: RV Dump Station ... Seasonal Apr-Oct Only"; superseded, not used.

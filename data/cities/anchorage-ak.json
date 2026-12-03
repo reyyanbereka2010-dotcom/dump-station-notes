@@ -1,0 +1,51 @@
+{
+  "slug": "anchorage-ak",
+  "name": "Anchorage",
+  "state": "AK",
+  "state_slug": "alaska",
+  "title": "RV Dump Stations in Anchorage, AK – Verified Nov 2026",
+  "description": "RV dump stations in Anchorage, AK checked on operator pages: Mountain View Car Wash's free dump for RV customers and the JBER FAMCAMP dump for base campers, plus leads still to confirm.",
+  "intro": [
+    "When we checked on November 20, 2026, only two Anchorage dump stations were confirmed on the operator's own website. Mountain View Car Wash on Commercial Drive offers a free dump to its RV customers and says it usually keeps it open all year. The other is the shared dump at FAMCAMP on Joint Base Elmendorf-Richardson, which is unavailable in winter and sits on a military base.",
+    "Directories list many more, including Denali Express Chevron stations, the former Holiday stores (now Circle K), Essential One on King Street and the city's Centennial Campground. Their own pages didn't confirm a dump at a specific location, so they appear below as leads rather than listings."
+  ],
+  "tips": [
+    "Mountain View Car Wash is open 24 hours, and its larger bays fit most Class C motorhomes. It calls the water at the dump \"fresh\" rather than potable, so ask before filling your drinking tank.",
+    "Denali Express Chevron says its stores offer an RV dump point but doesn't say which of its Anchorage locations have one. Call ahead; the operator's store page lists a phone number for each location.",
+    "Centennial Campground's season runs May 16 to September 15, and Anchorage Ship Creek RV Park's rates cover May 1 to September 30. Neither page mentions a dump, and both are outside their posted seasons in late fall and winter.",
+    "JBER's FAMCAMP dump is shared by the campground, unavailable in winter, and on the base. JBER's booklet says anyone 16 or older recreating on JBER needs a RecAccess permit."
+  ],
+  "nearby": [],
+  "unverified_leads": [
+    {
+      "name": "Denali Express Chevron stores (Airport Heights, Creekside, Dimond, Downtown, Fireweed, Hillside, Midtown, Muldoon, Southside; Eagle River)",
+      "why": "The operator's store page says its stores offer an RV dump point, but it doesn't say which locations have one. Directories name several of these stores, but we couldn't confirm a dump at any particular address.",
+      "official_url": "https://www.denaliexpress.com/stores/"
+    },
+    {
+      "name": "Centennial Campground (8400 Starview Dr)",
+      "why": "Directories list a dump that's free for campers and $10 for others. The Municipality of Anchorage's campground page doesn't mention a dump and gives the season as May 16 to September 15.",
+      "official_url": "https://www.muni.org/departments/parks_and_recreation/campgrounds.php"
+    },
+    {
+      "name": "Former Holiday stores, now Circle K (2025 W Dimond Blvd, 10630 Old Seward Hwy, 1500 E 5th Ave, 5497 E Northern Lights Blvd)",
+      "why": "Directories list free dumps at these stores. Holiday's store links now redirect to Circle K, and the Circle K station pages for these addresses don't list an RV dump among their services.",
+      "official_url": "https://www.circlek.com/station/2025-w-dimond-blvd-anchorage-us"
+    },
+    {
+      "name": "Essential One (9250 King St)",
+      "why": "Directories list a free dump with water. Shoreside Petroleum's page for this station shows \"Full RV Amenities\" but doesn't mention a dump station specifically.",
+      "official_url": "https://shoresidepetroleum.com/fuel-stations/essential-one-anchorage"
+    },
+    {
+      "name": "Golden Nugget RV Park (4100 DeBarr Rd)",
+      "why": "Directories list a dump, some saying it's for guests only. The park's amenities and policies pages don't mention one.",
+      "official_url": "https://goldennuggetrvpark.com/amenities/"
+    },
+    {
+      "name": "Anchorage Ship Creek RV Park (150 N Ingra St)",
+      "why": "Directories list a dump, and they disagree on whether non-guests can use it. The park's own page lists full hookups but no dump station, with rates for May 1 to September 30.",
+      "official_url": "https://www.alaskatraveladventures.com/rv-park/anchorage-ship-creek-rv-park"
+    }
+  ]
+}

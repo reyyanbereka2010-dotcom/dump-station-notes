@@ -1,0 +1,27 @@
+{
+  "id": "logan-state-park-mt",
+  "name": "Logan State Park",
+  "city_page": "kalispell-mt",
+  "locality": "45 miles west of Kalispell on US-2",
+  "state": "MT",
+  "address": "US Highway 2, about 45 miles west of Kalispell (street address not posted)",
+  "coords": null,
+  "phone": "406-293-7190 (Apr 15–Oct 15); 406-751-4590 (Oct 16–Apr 14)",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted for campers"
+  },
+  "access": "campers_only",
+  "potable_water": "unknown",
+  "season_hours": "The RV dump station closes at the beginning of October",
+  "status": "closed_for_season",
+  "operator_type": "state park (Montana FWP)",
+  "notes": "Since 2024, FWP has limited this dump station to registered campers at Logan State Park. It's not a drive-through option.",
+  "source_url": "https://fwp.mt.gov/logan",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-11-19",
+  "evidence": [
+    "evidence/fwp-logan.txt"
+  ]
+}

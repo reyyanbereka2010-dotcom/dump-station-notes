@@ -1,0 +1,15 @@
+url: https://locations.maverik.com/co/colorado-springs/2291-hancock-expressway
+fetched: 2026-11-19 23:03 CST
+sha256_raw_html: 428b9f3bd279829a
+--- excerpts (verbatim from page text)
+  "Colorado Springs, CO Maverik #602"
+  "Monday Open 24 Hours Tuesday Open 24 Hours Wednesday Open 24 Hours Thursday Open 24 Hours Friday Open 24 Hours Saturday Open 24 Hours Sunday Open 24 Hours"
+  "Maverik Store #602 Details 2291 Hancock Expressway Colorado Springs , CO 80910 US Main Number (719) 473-5965"
+  "Amenities Air Machine ATM Bonfire Grill Cinnabon Ethanol-Free Lottery Pizza Propane RV Dumps RV Lanes"
+
+url: https://locations.maverik.com/co/colorado-springs
+fetched: 2026-11-19 23:03 CST
+sha256_raw_html: 42b4c1311fe66c1d
+--- excerpts (verbatim from page text)
+  "2291 Hancock Expressway Colorado Springs , CO 80910 US phone (719) 473-5965 (719) 473-5965 Services RV Lanes, RV Dump, Ethanol-Free, Diesel Fuel, 24-Hour Restrooms, Regular Gas, Premium Gas"
+--- note: coords from the store page's schema.org GeoCoordinates / geo.position meta: 38.79741482990809;-104.77833090811842. The page states no dump fee, no purchase requirement, and nothing about potable water. On the city list page, #602 is the only Colorado Springs Maverik whose services include 'RV Dump'. Directory leads (rvdumpstationfinder, GasBuddy/ParkAdvisor user comments) claim the dump is free and the water isn't drinking water; not stated by Maverik, so not used.

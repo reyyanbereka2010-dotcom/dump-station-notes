@@ -1,0 +1,16 @@
+url: https://www.anokacountyparks.com/camping
+fetched: 2026-12-02 22:56 CST (curl)
+sha256_raw_html: 90e41f9388a23b7f
+--- excerpts (verbatim from page text)
+  "CLOSED FOR 2026 CAMPING SEASON - 2027 RESERVATIONS OPEN MARCH 1, 2027 AT 8AM"
+  "Bunker Hills Camping Information 2026 Campground Season Dates: May 8 - October 18"
+  "Bunker Hills Campground Visitor Center : 13101 County Parkway B, Coon Rapids, MN 55433" / "Campground Visitor Center Hours : 10 am - 8 pm" / "763-324-3330"
+  "Water service is not guaranteed to be available at individual campsites for October reservations. Water will remain available at the dump station and restroom/shower buildings until the campgrounds close."
+
+url: https://www.anokacountymn.gov/DocumentCenter/View/1077/Bunker-Hills-Campground-Map?bidId=
+fetched: 2026-12-02 22:56 CST (curl; PDF, created 2025-01-27 per its metadata)
+sha256_pdf: c4c02a45278bdac9
+--- excerpts (pdftotext)
+  "• Garbage and recyclable materials must be separated and placed in the appropriate dumpster (next to the dump station)."
+  map legend: "DUMPSTATION"
+--- note: neither page gives a dump fee or says whether non-campers may use it; water at the dump isn't described as potable. No coordinates. The 2026 season (May 8–October 18) has ended -> closed_for_season.

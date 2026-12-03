@@ -1,0 +1,36 @@
+{
+  "id": "wyoming-territorial-prison-laramie-wy",
+  "name": "Wyoming Territorial Prison State Historic Site RV Dump",
+  "city_page": "laramie-wy",
+  "locality": "Laramie (I-80 Exit 311)",
+  "state": "WY",
+  "address": "975 Snowy Range Rd, Laramie, WY 82070 (south end of the parking lot)",
+  "coords": null,
+  "phone": "307-745-6161",
+  "fee": {
+    "status": "paid",
+    "text": "$10, which the state historic site keeps to maintain the dump"
+  },
+  "access": "public",
+  "potable_water": "no",
+  "season_hours": "Posted availability May 1 through October; the site-status note read in late November says the dump is open but the water is off for the season. Closed during the annual Pumpkin Walk event.",
+  "status": "open_check_ahead",
+  "operator_type": "state historic site (Wyoming State Parks)",
+  "notes": "Wyoming State Parks says this dump has a flush hydrant and a separate drinking-water hydrant, but the site's status note says the water is off for the season, so arrive with fresh water on board. The posted season runs May 1 through October, yet the same page currently says the dump is open, so call before you go in winter. Commercial vendor discharge isn't allowed.",
+  "source_url": "https://wyoparks.wyo.gov/index.php/activities-amenities-wyoming-territorial/dump-station-wyoming-territorial-prison",
+  "additional_sources": [
+    {
+      "url": "https://wyoparks.wyo.gov/index.php/cat-list-sphst/223-historic-sites/wyoming-territorial-prison-state-historic-site/content-wyoming-territorial-prison",
+      "confirms": "'The Dump Station is open. The water is OFF for the season.' Phone 307-745-6161; site closed Thanksgiving, Christmas and New Year's Day"
+    },
+    {
+      "url": "https://wyoparks.wyo.gov/index.php/places-to-go/curt-gowdy",
+      "confirms": "Curt Gowdy SP has no dump; points to this one at Exit 311, $10, open May 1 until October"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-11-25",
+  "evidence": [
+    "evidence/wyoming-territorial-prison.txt"
+  ]
+}

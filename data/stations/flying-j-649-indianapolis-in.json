@@ -1,0 +1,36 @@
+{
+  "id": "flying-j-649-indianapolis-in",
+  "name": "Flying J Travel Center #649",
+  "city_page": "indianapolis-in",
+  "locality": "Indianapolis (south side)",
+  "state": "IN",
+  "address": "1720 W Thompson Rd, Indianapolis, IN 46217 (I-465 Exit 4)",
+  "coords": {
+    "lat": 39.692528,
+    "lon": -86.191428,
+    "source": "Pilot Flying J location page"
+  },
+  "phone": "(317) 783-5543 (listed as the Service Center number)",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted on the Pilot Flying J location page"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Location listed as open 24 hours; dump-station hours not posted separately",
+  "status": "listed_current",
+  "operator_type": "travel center",
+  "notes": "Pilot Flying J's page for this store includes 'RV Dump Station' in its amenity data, and the chain's Whiteland page lists it again for this store. No price or access rule is attached, so ask inside before you pull up.",
+  "source_url": "https://locations.pilotflyingj.com/us/in/indianapolis/1720-w-thompson-rd",
+  "additional_sources": [
+    {
+      "url": "https://pilotcompany.com/locations/us/in/whiteland/82-white-st",
+      "confirms": "Nearby-locations card for #649 lists 'RV Dump Station'"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-11-21",
+  "evidence": [
+    "evidence/flying-j-649.txt"
+  ]
+}

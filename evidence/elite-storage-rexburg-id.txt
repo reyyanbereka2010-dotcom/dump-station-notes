@@ -1,0 +1,14 @@
+url: https://www.elitestoragerexburg.com/pages/storage-amenities
+fetched: 2026-11-26 22:59 CST
+sha256_raw_html: c57b444e6bfd3c77
+--- excerpts (verbatim from page text)
+  "RV Dump Station Say goodbye to waiting in line at crowded dump stations after a long weekend. Our FREE RV dump station allows you to easily empty your wastewater and store your trailer or motorhome in one convenient location. The dump station is reserved for our renters and their stored vehicles, rather than open to the public. Available seasonally from April to November , our dump station provides top-notch service and saves you time. Currently: CLOSED"
+--- page structured data: "geo": {"@type": "GeoCoordinates", "latitude": 43.8473, "longitude": -111.7768}
+
+url: https://www.elitestoragerexburg.com/pages/faq
+fetched: 2026-11-26 22:58 CST
+sha256_raw_html: 808b37d39dc59b5d
+--- excerpts
+  "Do you have an RV dump station? Yes. We have a free RV dump station, plus a water station and a compressed air station for tires, available with our rentals. The dump station is reserved for our renters and their stored vehicles, rather than open to the public. The dump station is open seasonally, typically April 1 through November 15. Our amenities page shows whether it is currently open."
+  "Elite Storage is at 1044 N 2nd E in Rexburg, just off Highway 20 in Madison County" "(208) 656-5855" "Facility Access Hours 24/7"
+--- note: "water station" is not described as potable. A directory (RV Dump Station Finder) lists this as a free dump; the operator says renters only.

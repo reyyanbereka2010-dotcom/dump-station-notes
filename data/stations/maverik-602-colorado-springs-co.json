@@ -1,0 +1,36 @@
+{
+  "id": "maverik-602-colorado-springs-co",
+  "name": "Maverik #602",
+  "city_page": "colorado-springs-co",
+  "locality": "Colorado Springs",
+  "state": "CO",
+  "address": "2291 Hancock Expressway, Colorado Springs, CO 80910",
+  "coords": {
+    "lat": 38.79741482990809,
+    "lon": -104.77833090811842,
+    "source": "Maverik store page structured data"
+  },
+  "phone": "(719) 473-5965",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted on Maverik's store page"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Store listed as open 24 hours; dump-station hours not posted separately",
+  "status": "listed_current",
+  "operator_type": "fuel station / convenience store",
+  "notes": "Maverik's page for store #602 lists 'RV Dumps' and RV lanes among its amenities. It doesn't post a price or say whether you need to buy anything, so ask inside first.",
+  "source_url": "https://locations.maverik.com/co/colorado-springs/2291-hancock-expressway",
+  "additional_sources": [
+    {
+      "url": "https://locations.maverik.com/co/colorado-springs",
+      "confirms": "'RV Dump' in store #602's services on Maverik's Colorado Springs location list"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-11-19",
+  "evidence": [
+    "evidence/maverik-602.txt"
+  ]
+}

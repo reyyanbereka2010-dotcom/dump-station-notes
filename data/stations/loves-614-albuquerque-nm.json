@@ -1,0 +1,31 @@
+{
+  "id": "loves-614-albuquerque-nm",
+  "name": "Love's Travel Stop #614",
+  "city_page": "albuquerque-nm",
+  "locality": "Albuquerque (west side)",
+  "state": "NM",
+  "address": "12605 Central Ave NW, Albuquerque, NM 87121 (I-40 Exit 149)",
+  "coords": {
+    "lat": 35.063504,
+    "lon": -106.786034,
+    "source": "Love's store page structured data"
+  },
+  "phone": "(505) 831-5533",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted on Love's store page"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Store listed as open 24 hours; dump-station hours not posted separately",
+  "status": "listed_current",
+  "operator_type": "travel center",
+  "notes": "Love's includes 'RV Dump Service' in this store's amenity list. The page doesn't give a price or say whether you need to buy fuel first, so ask at the counter.",
+  "source_url": "https://www.loves.com/locations/nm/albuquerque/loves-travel-stop-albuquerque-614",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-11-18",
+  "evidence": [
+    "evidence/loves-614.txt"
+  ]
+}

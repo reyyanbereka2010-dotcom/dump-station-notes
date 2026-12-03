@@ -1,0 +1,13 @@
+{
+  "code": "ID",
+  "slug": "idaho",
+  "name": "Idaho",
+  "intro": [
+    "Rexburg sits on US-20 in eastern Idaho, on the way from Idaho Falls toward Island Park and the west entrance of Yellowstone. The dumps we could confirm there are at a gas station and a storage yard, and the storage yard's dump is seasonal and for renters only. Emmett, northwest of Boise on the Payette River, has a $3 city dump on 12th Street and a seasonal Bureau of Reclamation dump up the river.",
+    "On this site, a station only shows a fee, access rule or season when we read it on the operator's own page or an official agency page. Anything we couldn't confirm is marked unknown."
+  ],
+  "cities": [
+    "rexburg-id",
+    "emmett-id"
+  ]
+}

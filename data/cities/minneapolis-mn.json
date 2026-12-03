@@ -1,0 +1,62 @@
+{
+  "slug": "minneapolis-mn",
+  "name": "Minneapolis",
+  "state": "MN",
+  "state_slug": "minnesota",
+  "title": "RV Dump Stations in Minneapolis, MN – Verified Dec 2026",
+  "description": "RV dump stations around Minneapolis, MN checked on city, county and park district pages in December 2026: Lakeville's free 24-hour city dump plus five park campground dumps that are closed for winter.",
+  "intro": [
+    "We couldn't find a public RV dump inside Minneapolis itself, so this page covers the suburbs. When we checked on December 2, 2026, the only one we could confirm as open in winter was the City of Lakeville's free, self-serve dump at its water treatment plant on Ipava Avenue in the south metro.",
+    "The other five are at regional and county park campgrounds run by Three Rivers Park District, Dakota County and Anoka County. All five campgrounds were closed for the 2026 season, and two of the dumps are for registered campers only even in summer.",
+    "Minnesota's rest areas are no help here: MnDOT says its rest areas don't offer dump stations."
+  ],
+  "tips": [
+    "Outside the summer camping season, plan on Lakeville. It is the only dump on this page that the operator says is open 24 hours with no closing season, and it is free for recreational vehicles (not commercial ones).",
+    "Bring your own water for rinsing in winter. Lakeville only offers rinse water in season, and none of the operators say there is drinking water at the dump.",
+    "If you aren't camping, Baker Campground and Lebanon Hills will let you dump for a fee once they reopen: Dakota County charges non-guests $15 at Lebanon Hills, and Three Rivers doesn't post Baker's price. Lake Auburn and Cleary Lake only mention registered campers.",
+    "Check the park pages again in spring. Lake Auburn lists April 23, 2027 as its opening day, while Baker, Cleary Lake, Lebanon Hills and Bunker Hills hadn't posted 2027 opening dates when we looked."
+  ],
+  "nearby": [],
+  "unverified_leads": [
+    {
+      "name": "Hastings Public Works (1225 Progress Dr, Hastings)",
+      "why": "Directories list a free 24-hour city dump with rinse water here. The City of Hastings Public Works page gives the building's address and office hours but doesn't mention an RV dump.",
+      "official_url": "https://www.hastingsmn.gov/government-transparency/departments/public-works-and-engineering/"
+    },
+    {
+      "name": "City of Rosemount public works garage (old address 2875 145th St W)",
+      "why": "Directories list a free seasonal dump at the old public works building. The city's page says Public Works moved to a new campus at 14041 Biscayne Ave in December 2024 and doesn't mention an RV dump at either site.",
+      "official_url": "https://www.rosemountmn.gov/925/Police-Public-Works-Campus"
+    },
+    {
+      "name": "Rice Creek Campground (Anoka County, 7373 Main St, Centerville)",
+      "why": "The county's Rice Creek park map lists a dump station in its legend, but the county's camping page doesn't mention a dump for this campground, which closed for 2026 on September 27.",
+      "official_url": "https://www.anokacountyparks.com/camping"
+    },
+    {
+      "name": "Circle K, formerly Holiday (2732 County Hwy 10, Mounds View)",
+      "why": "Directories list a $10 dump that's free with a fill-up. Circle K's page for this store lists fuel, car wash, ATM and restrooms but no RV dump.",
+      "official_url": "https://www.circlek.com/station/2732-ne-hwy-10-mounds-view-us"
+    },
+    {
+      "name": "Minneapolis Northwest KOA Journey (10410 Brockton Ln N, Maple Grove)",
+      "why": "Hennepin County's disposal guide lists this KOA as a dump option. KOA's campground and amenities pages don't mention a dump station and give the season as April 15 to October 14.",
+      "official_url": "https://koa.com/campgrounds/minneapolis-northwest/amenities/"
+    },
+    {
+      "name": "Minneapolis Southwest KOA Holiday (3315 W 166th St, Jordan)",
+      "why": "Directories list a dump that's free for registered guests. KOA's campground and amenities pages don't mention a dump station and give the season as April 23 to October 18.",
+      "official_url": "https://koa.com/campgrounds/minneapolis-southwest/amenities/"
+    },
+    {
+      "name": "Krestwood MHP/Resort (Bloomington) and Roseville Estates MHP (Roseville)",
+      "why": "Hennepin County's disposal guide lists both as RV dumping stations and says to call first for fees and hours. We found no operator page for either, and the county page is undated.",
+      "official_url": "https://www.hennepincounty.gov/green-disposal-guide/items/rv-toilet-waste"
+    },
+    {
+      "name": "Wash-N-Fill (12880 Central Ave NE, Blaine)",
+      "why": "Directories list a 24-hour dump at this convenience store. The chain's website returned a server error when we tried it, so we couldn't confirm.",
+      "official_url": "http://www.washnfillstores.com/location.html"
+    }
+  ]
+}

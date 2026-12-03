@@ -1,0 +1,33 @@
+{
+  "id": "jber-famcamp-anchorage-ak",
+  "name": "JBER FAMCAMP (Joint Base Elmendorf-Richardson)",
+  "city_page": "anchorage-ak",
+  "locality": "Joint Base Elmendorf-Richardson, north Anchorage",
+  "state": "AK",
+  "address": "Zeamer Avenue, by the JBER hospital, Joint Base Elmendorf-Richardson, AK (street number not posted)",
+  "coords": null,
+  "phone": "907-552-2022 (JBER Outdoor Recreation Center; the same page also lists 907-522-2022)",
+  "fee": {
+    "status": "unknown",
+    "text": "No separate dump fee posted; RV sites with water and electric are $30 a night"
+  },
+  "access": "campers_only",
+  "potable_water": "unknown",
+  "season_hours": "Shared dump for the whole campground. In winter, some sites stay open with electric only, and the dump station and bath houses are unavailable (winter dates not given).",
+  "status": "seasonal",
+  "operator_type": "military campground (JBER Outdoor Recreation)",
+  "notes": "JBER's Outdoor Recreation page says FAMCAMP has one central dump that the whole campground shares, and that it's unavailable in winter. FAMCAMP is on the base, and JBER's rental booklet says anyone 16 or older recreating on JBER needs a RecAccess permit. Not a drive-up option for most travelers.",
+  "source_url": "https://jberlife.com/outdoor-recreation/",
+  "additional_sources": [
+    {
+      "url": "https://jberlife.com/wp-content/uploads/2026/08/ODR-Fixed-Pages-REMADE-Cruise-Lite-20-Update.pdf",
+      "confirms": "Central FAMCAMP dump; dump unavailable in winter; RecAccess permit needed to recreate on JBER (Aug 2026 booklet)"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-11-20",
+  "evidence": [
+    "evidence/jber-famcamp.txt",
+    "evidence/jber-odr-booklet-aug2026.pdf"
+  ]
+}

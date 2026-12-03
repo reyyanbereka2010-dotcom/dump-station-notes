@@ -1,0 +1,15 @@
+url: https://fwp.mt.gov/logan
+fetched: 2026-11-18 13:58 CST
+sha256_raw_html: d972f0cfee9a5a3c
+--- excerpts matching: RV Dump Station - [^.]*\.|The RV dump station closes[^.]*\.|45 Miles west|Oct 16 - April 14: [0-9-]+|April 15 - Oct 15: [0-9-]+
+  .. wimming, boating, camping, horseshoe pit, water skiing, and good fishing. This state park has an elevation of 3,333 feet, the park covers 17 acres. There are 37 total campsites, and no tent-only sites. The RV/trailer size limit is 40 feet in length. The RV dump station closes at the beginning of October. This is a heavily forested, scenic area. Season of operation depends upon weather conditions and access. Activities Bird Watching Boating Camping Canoeing Fishing Group Camping Hiking Ice Fishing Lake Fishing Motor Boating Photography Picnicking RV 
+  .. s are seasonal. Check with the park for availability. ADA Accessible Boat Launch Established Fire Pits Firewood for Sale Grills/Fire Rings Maps Parking Pets Allowed Picnic Shelter Reservable boat slips (Available third week in May through Labor Day) RV Dump Station - Starting in 2024, the RV dump station will only be available to registered campers at Logan State Park. RV Hookups Shower Toilets (Flush) Trash Removal Water Seasons & Hours Hours listed below are normal operating hours and may not apply when there is a special restriction or closure. Check Alerts and Closures in the tab below. Park Open all year, 7 a
+  .. es on State Parks and other FWP lands that may be affected by floods, fire, drought or major maintenance activities. Contact Information Mailing Address: Logan State Park c/o FWP Region 1 Headquarters 490 North Meridian Rd Kalispell, MT 59901 Phone: April 15 - Oct 15: 406-293-7190 Oct 16 - April 14: 406-751-4590 Email: dbennetts@mt.gov Reservation Phone Number: 1-855-922-6768 Camping Reservation Website: https://montanastateparks.reserveamerica.com/ Aquatic Invasive Species Help protect Montana's waters AIS can be easily spre
+  .. lands that may be affected by floods, fire, drought or major maintenance activities. Contact Information Mailing Address: Logan State Park c/o FWP Region 1 Headquarters 490 North Meridian Rd Kalispell, MT 59901 Phone: April 15 - Oct 15: 406-293-7190 Oct 16 - April 14: 406-751-4590 Email: dbennetts@mt.gov Reservation Phone Number: 1-855-922-6768 Camping Reservation Website: https://montanastateparks.reserveamerica.com/ Aquatic Invasive Species Help protect Montana's waters AIS can be easily spread from one waterbody to the oth
+
+--- RE-CHECK 2026-11-19 23:04 CST (nightly re-check rule)
+url: https://fwp.mt.gov/logan
+sha256_raw_html: d972f0cfee9a5a3c
+  "The RV dump station closes at the beginning of October."
+  "RV Dump Station - Starting in 2024, the RV dump station will only be available to registered campers at Logan State Park."
+note: Stated close date (beginning of October) has passed; page unchanged (same raw-HTML hash as 2026-11-18). Status closed_for_season kept.

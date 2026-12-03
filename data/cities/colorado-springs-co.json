@@ -1,0 +1,51 @@
+{
+  "slug": "colorado-springs-co",
+  "name": "Colorado Springs",
+  "state": "CO",
+  "state_slug": "colorado",
+  "title": "RV Dump Stations in Colorado Springs, CO – Verified Nov 2026",
+  "description": "RV dump stations in Colorado Springs, CO checked on operator pages: Goldfield RV Park's $15 public dump, Maverik #602 on Hancock Expressway, Pikes Peak RV's $25 dump, plus leads still to confirm.",
+  "intro": [
+    "Only three places in Colorado Springs confirmed a dump station on their own websites when we checked on November 19, 2026. Goldfield RV Park on the west side is the only one that clearly says it's open to the public all year, for a $15 fee. Maverik #602 on Hancock Expressway lists an RV dump with no price, and Pikes Peak RV on East Platte Avenue charges $25 during business hours.",
+    "Directories also list dumps at several local campgrounds and RV parks, including Cheyenne Mountain State Park and the Colorado Springs KOA in Fountain. Their own pages didn't confirm a dump for passing travelers, so they appear below as leads rather than listings."
+  ],
+  "tips": [
+    "For a drive-up dump with a posted price, Goldfield RV Park is the clearest choice. The dump isn't given separate hours, and in winter (October through March) the office closes at 5 pm, or 10 am to 5 pm on Sundays, so go while it's open.",
+    "Pikes Peak RV's dump is closed on Sundays and Mondays. Its homepage says $25, but we saw a different price quoted elsewhere, so call (719) 596-2716 first.",
+    "Under Colorado Parks and Wildlife regulations (version approved January 2022), you need a valid park pass and a camping permit or reservation to use a state park dump station. Don't plan on Cheyenne Mountain State Park as a quick dump stop unless you're camping there.",
+    "Garden of the Gods RV Resort's FAQ says it doesn't have a dump station, so cross it off your list."
+  ],
+  "nearby": [],
+  "unverified_leads": [
+    {
+      "name": "Cheyenne Mountain State Park (410 JL Ranch Heights Rd)",
+      "why": "Directories list a dump near the campground entrance, but CPW's park, camping and brochure pages don't mention one. CPW regulations (approved January 2022) also limit state park dump stations to visitors with a park pass and a camping permit or reservation.",
+      "official_url": "https://cpw.state.co.us/state-parks/cheyenne-mountain-state-park/cheyenne-mountain-state-park-camping-lodging"
+    },
+    {
+      "name": "Colorado Springs KOA Holiday (8100 Bandley Dr, Fountain)",
+      "why": "A directory lists a $20 dump-only fee, but KOA's campground and amenities pages don't mention a dump station.",
+      "official_url": "https://koa.com/campgrounds/colorado-springs/"
+    },
+    {
+      "name": "Mountaindale Campground & Cabins (2000 Barrett Rd)",
+      "why": "Directories list a dump station, but they disagree on whether non-guests can use it. The campground's own home and rules pages don't mention one.",
+      "official_url": "https://www.mountaindalecampground.com/"
+    },
+    {
+      "name": "Peak RV Resort (2015 Aerotech Dr)",
+      "why": "Another business's October 2026 post says it charges $25 per dump, but the resort's own home, amenities and FAQ pages don't mention a dump station.",
+      "official_url": "https://peakrvresort.com/amenities/"
+    },
+    {
+      "name": "Golden Eagle Campground (710 Rock Creek Canyon Rd)",
+      "why": "Directories list a dump that's free for guests. The campground's rates page doesn't mention one and gives its season as May to September.",
+      "official_url": "https://www.campingincoloradosprings.com/campsite-rates--reservations.html"
+    },
+    {
+      "name": "Dalby Drive RV Storage (6850 Dalby Dr)",
+      "why": "Directories still list this dump, but the operator posted in October 2026 that it's out of service while they look at alternatives.",
+      "official_url": "https://dalbydrive.com/index.php/2026/10/08/dump-station-3/"
+    }
+  ]
+}

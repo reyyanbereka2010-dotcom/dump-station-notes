@@ -1,0 +1,21 @@
+url: https://www.cityofemmett.org/rvpark
+fetched: 2026-11-28 23:00 CST (WebFetch; curl from the box got HTTP 403, sha256 of the 403 page 92a33f7a4af77f5d)
+--- excerpts (verbatim from page text)
+  "Located at 400 E 12th St, Emmett ID 83617 (208) 365-6050 EXT 7"
+  "Rules and Fees for RV PARK guests"
+  "Fee is $25.00 per day" "Maximum Stay - 10 days" "First Come First Serve Basis" "Self pay at the entrance of 10th Street"
+  "Campers are to be year 2000 or newer"
+  "Year round RV Park"
+  "Additional services are available at RV PARK:"
+  "Sewer dump available - $3.00 fee per visit"
+--- note: page doesn't say who may use the dump (guests only or anyone), dump hours, whether there is water at the dump or whether it is potable, or coordinates. Link label at top is "Email Public Works".
+
+url: https://www.gemcounty.org/residents/rv_park.php
+fetched: 2026-11-28 23:00 CST (curl)
+sha256_raw_html: 371e8687c23aa53b
+--- excerpts (verbatim from page text)
+  "* * * The Gem County RV park will be closed until further notice * * *"
+  "RV Park Southwest Corner of Highway 16 & St. John's Avenue (208) 365-6363 – County Extension Office"
+  Conditional Usage: "No Dump station facilities on site" / "Dumping Site located at Hoppel Field & RV park on 12th street"
+--- note: the county sends users of its own (now closed) RV park to the city park's dump on 12th Street, which suggests non-guests can dump there, but neither page states the access rule, so access stays unknown.
+    Directories (Campendium, iOverlander, RV Dump Station Finder) list the $3 dump; one Campendium review says the water on one side is non-potable. Not used.

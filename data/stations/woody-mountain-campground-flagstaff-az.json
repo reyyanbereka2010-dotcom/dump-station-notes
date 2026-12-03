@@ -1,0 +1,27 @@
+{
+  "id": "woody-mountain-campground-flagstaff-az",
+  "name": "Woody Mountain Campground",
+  "city_page": "flagstaff-az",
+  "locality": "Flagstaff",
+  "state": "AZ",
+  "address": "2727 W Route 66, Flagstaff, AZ",
+  "coords": null,
+  "phone": "928-774-7727",
+  "fee": {
+    "status": "unknown",
+    "text": "Not applicable to non-campers (campers only); camper fee not posted"
+  },
+  "access": "campers_only",
+  "potable_water": "unknown",
+  "season_hours": "unknown",
+  "status": "open_campers_only",
+  "operator_type": "private campground",
+  "notes": "The campground says its dump and fresh-water fill are for Woody Mountain campers only and that off-site dumping and filling is not permitted. Don't plan on it as a drive-up dump.",
+  "source_url": "https://woody-mtn.com/amenities/",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-11-18",
+  "evidence": [
+    "evidence/woody-mountain.txt"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "lebanon-hills-campground-apple-valley-mn",
+  "name": "Lebanon Hills Campground sanitary dump station (Dakota County Parks)",
+  "city_page": "minneapolis-mn",
+  "locality": "Apple Valley (south metro, Lebanon Hills Regional Park)",
+  "state": "MN",
+  "address": "12100 Johnny Cake Ridge Rd, Apple Valley, MN 55124 (campground address)",
+  "coords": null,
+  "phone": "651-480-7773 (campground office, from May 1); 952-891-7000 (Dakota County Parks, before May 1)",
+  "fee": {
+    "status": "paid",
+    "text": "Dakota County lists the dump at $15 for non-guests only"
+  },
+  "access": "public",
+  "potable_water": "unknown",
+  "season_hours": "Campground closed for the 2026 season; after October 1 campsite water is shut off on freezing nights. No 2027 opening date posted (reservations open March 9).",
+  "status": "closed_for_season",
+  "operator_type": "county park campground (Dakota County Parks)",
+  "notes": "Dakota County lists a sanitary dump station at Lebanon Hills Campground and charges $15 to people who aren't staying there; the fee list only charges non-guests. The campground was closed for the 2026 season when we looked. The county doesn't say whether there is drinking water at the dump.",
+  "source_url": "https://dakotacountymn.gov/parks/parks-trails/lebanon-hills/lebanon-hills-campground",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-12-02",
+  "evidence": [
+    "evidence/lebanon-hills-campground-apple-valley-mn.txt"
+  ]
+}

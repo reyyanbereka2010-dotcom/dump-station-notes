@@ -1,0 +1,45 @@
+{
+  "slug": "albuquerque-nm",
+  "name": "Albuquerque",
+  "state": "NM",
+  "state_slug": "new-mexico",
+  "title": "RV Dump Stations in Albuquerque, NM (I-40 & I-25) – Verified Nov 2026",
+  "description": "RV dump stations in and around Albuquerque, NM checked on operator and town pages: Love's #614 and Flying J #689 on I-40, Coronado Campground's $15 dump-only fee in Bernalillo, and leads still to confirm.",
+  "intro": [
+    "Both truck stops on Albuquerque's west side, Love's #614 at I-40 Exit 149 and Flying J #689 at Exit 153, list an RV dump on their own store pages. Neither posts a price, though. The only public dump we found with a posted fee is the Town of Bernalillo's Coronado Campground, about 15 miles north on US-550.",
+    "Directories also list free dumps at several Speedway stations and dumps at local RV parks. We couldn't confirm those on the operators' own pages on November 18, 2026, so they appear below as leads rather than listings."
+  ],
+  "tips": [
+    "If you're crossing town on I-40, the two west-side travel centers are the simplest stops. Ask inside about the fee before you pull up to the dump.",
+    "At Coronado Campground you don't need a campsite to dump. The town lists a dump-only fee of $15, but that table dates from 2022, so call ahead to confirm.",
+    "The dump at Albuquerque RV & Boat Storage is described as being for its customers, so don't treat it as a drive-up option unless you store there."
+  ],
+  "nearby": [],
+  "unverified_leads": [
+    {
+      "name": "Speedway stations (201 Coors Blvd NW, 6104 Academy Rd NE, 9690 Golf Course Rd NW, 3603 NM-528 NW)",
+      "why": "Directories list free dumps at these stores, but the Speedway store page we fetched on 2026-11-18 showed no amenity list we could read, so we couldn't confirm a dump on an operator page.",
+      "official_url": "https://www.speedway.com/locations/NM/Albuquerque/201-Coors-Blvd-NW"
+    },
+    {
+      "name": "American RV Resort (13500 Central Ave SW)",
+      "why": "Directories list a non-guest dump fee, but the park's own amenities and rules pages don't mention a dump station.",
+      "official_url": "https://americanrvpark.com/amenities/"
+    },
+    {
+      "name": "Route 66 RV Resort (I-40 Exit 140)",
+      "why": "The resort's amenities pages list full hookups but don't mention a dump station or non-guest use.",
+      "official_url": "https://www.rt66rvresort.com/amenities/"
+    },
+    {
+      "name": "Albuquerque KOA Journey (12400 Skyline Rd NE)",
+      "why": "KOA's campground and amenities pages don't mention a dump station.",
+      "official_url": "https://koa.com/campgrounds/albuquerque/"
+    },
+    {
+      "name": "Enchanted Trails RV Park (14305 Central Ave NW)",
+      "why": "The park's website is mostly images, and we couldn't find a dump station mentioned in its text.",
+      "official_url": "https://www.enchantedtrails.com/"
+    }
+  ]
+}

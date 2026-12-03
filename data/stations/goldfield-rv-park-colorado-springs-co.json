@@ -1,0 +1,27 @@
+{
+  "id": "goldfield-rv-park-colorado-springs-co",
+  "name": "Goldfield RV Park",
+  "city_page": "colorado-springs-co",
+  "locality": "Colorado Springs (west side, near Old Colorado City)",
+  "state": "CO",
+  "address": "411 South 26th Street, Colorado Springs, CO 80904",
+  "coords": null,
+  "phone": "(719) 471-0495",
+  "fee": {
+    "status": "paid",
+    "text": "$15 for non-residents (people not staying at the park)"
+  },
+  "access": "public",
+  "potable_water": "unknown",
+  "season_hours": "Dump open to the public year-round. Office: Apr 1–Sep 30 8am–8pm; Oct 1–Mar 31 8am–5pm, Sundays 10am–5pm. Dump hours not posted separately.",
+  "status": "listed_current",
+  "operator_type": "RV park",
+  "notes": "Goldfield's own rates page says its dump station is open to the public all year and that non-residents pay $15. It doesn't list separate dump hours, so plan to arrive while the office is open.",
+  "source_url": "https://goldfieldrvpark.com/terms-rates/",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-11-19",
+  "evidence": [
+    "evidence/goldfield-rv-park.txt"
+  ]
+}

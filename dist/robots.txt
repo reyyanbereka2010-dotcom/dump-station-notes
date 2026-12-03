@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://reyyanbereka2010-dotcom.github.io/dump-station-notes/sitemap.xml

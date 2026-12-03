@@ -1,0 +1,27 @@
+{
+  "id": "lake-auburn-campground-victoria-mn",
+  "name": "Lake Auburn Campground RV dump (Carver Park Reserve, Three Rivers Park District)",
+  "city_page": "minneapolis-mn",
+  "locality": "Victoria (southwest metro, Carver Park Reserve)",
+  "state": "MN",
+  "address": "7290 Victoria Dr, Victoria, MN 55386 (campground address)",
+  "coords": null,
+  "phone": "unknown",
+  "fee": {
+    "status": "free",
+    "text": "Free to registered campers"
+  },
+  "access": "campers_only",
+  "potable_water": "unknown",
+  "season_hours": "Gates closed for the season on October 18, 2026; the park district lists April 23 as the 2027 opening day",
+  "status": "closed_for_season",
+  "operator_type": "regional park campground (Three Rivers Park District)",
+  "notes": "Lake Auburn is a rustic campground with no showers or electricity, and Three Rivers says its RV dump is free to registered campers. The page doesn't mention use by non-campers. The campground closed for the season on October 18 and is due to reopen April 23, 2027.",
+  "source_url": "https://www.threeriversparks.org/location/lake-auburn-campground",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-12-02",
+  "evidence": [
+    "evidence/lake-auburn-campground-victoria-mn.txt"
+  ]
+}

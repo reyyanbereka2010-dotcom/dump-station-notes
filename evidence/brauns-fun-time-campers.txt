@@ -1,0 +1,10 @@
+url: https://www.funtimecampers.com/local-rv-dealer-indianapolis/
+fetched: 2026-11-21 22:55 CST
+sha256_raw_html: 55fd83cbce887eaf
+page dates (article:published_time / modified_time): 2026-02-11T20:06:47+00:00 / 2026-02-11T21:30:31+00:00
+--- excerpts (verbatim from page text)
+  "s ✅ Financing options ✅ Extended service contracts ✅ Full RV service department ✅ RV parts & accessories store ✅ On-site outdoor RV storage ✅ Dump station ✅ LP tank refilling With large multi-location chains, you’re often sent to different departments, different locations, or even different ci"
+  "n Calculator Send A PDF report to your email? Your Email $ Loan Amount Interest Rate (%) Down Payment (%) Years Months Term Calculate Reset CONTACT 9702 Pendleton Pike Indianapolis, IN 46236 Local (CALL OR TEXT): 317-890-0791 Toll-Free: 800-541-7908 Sales: Sales@FunTimeCampers.com Parts: PartsFTC@yahoo.com SALES HOURS Mon – Fri: 9:00 am – 5:00 pm Sat: 9:00 am – 3"
+  "-7908 Sales: Sales@FunTimeCampers.com Parts: PartsFTC@yahoo.com SALES HOURS Mon – Fri: 9:00 am – 5:00 pm Sat: 9:00 am – 3:00 pm Sun: Closed PARTS/SERVICE HOURS Mon – Fri: 9:00 am – 5:00 pm Sat: 9:00 am – 1:00 pm Sun: Closed © Braun's Fun Time Campers 2017. All rights reserved. | Website by The Aspire Group Go to Top"
+--- also read: https://www.funtimecampers.com/ (fetched 2026-11-21 22:56 CST): no dump mention; same address and hours.
+--- note: the dealer lists "Dump station" among what it offers but gives no fee, access rule or dump hours. Directories (CamperFAQs) quote $10; not used.

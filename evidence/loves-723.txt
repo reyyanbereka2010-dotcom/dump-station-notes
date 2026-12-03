@@ -1,0 +1,11 @@
+url: https://www.loves.com/locations/wy/laramie/loves-travel-stop-laramie-723
+fetched: 2026-11-25 22:55 CST
+sha256_raw_html: 307789d2f90bdcaf
+--- excerpts (verbatim from page text)
+  "Love's Travel Stop #723 Laramie, WY | Exit 310/W Curtis St on I-80"
+  "1770 McCue St , Laramie , WY 82072 Store # 723 Tel: (307) 742-2910"
+  "Hours of Operation Store Open 24-hours Truck Care Open 24-hours"
+  "It offers Unleaded, Auto Diesel, Midgrade, Premium, Diesel, Bulk DEF, and Propane, along with Dog Park, Commercial Truck Oil Change, Laundry Facility, Light Mechanical, Propane Tank Exchange, RV Dump Service, and Tire Services for customers"
+  "Amenities Private Showers CAT Scales Free Wi-Fi ATM Transflo Truck Parking RV Dump Service Bulk DEF ..."
+--- page structured data: "latitude":41.329021,"longitude":-105.610322
+--- note: no dump price, access rule or water info on the page.

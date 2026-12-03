@@ -1,0 +1,20 @@
+url: https://stations.sinclairoil.com/id/rexburg/499-s-yellowstone-hwy
+fetched: 2026-11-26 23:00 CST
+sha256_raw_html: a7ea65fd782a26f6
+--- excerpts (verbatim from page text)
+  "Sinclair Gas Station Rexburg Convenience Store 499 S Yellowstone Hwy Rexburg ID 83440"
+  "Phone (208) 356-3006"
+  "Available Services 24 Hour Fueling Air RV Dump Station Auto Service Oil Change Water"
+  "Location hours and services may vary."
+--- page structured data: "c_amenities":["24 Hour Fueling","Air","RV Dump Station","Auto Service","Oil Change","Water"]
+--- page structured data: hours Mon-Sat 06:30-19:00, "sunday":{"isClosed":true}
+--- page structured data: "yextDisplayCoordinate":{"latitude":43.81563080147415,"longitude":-111.7990149503145}
+
+url: https://callsinclair.co/
+fetched: 2026-11-26 23:00 CST
+sha256_raw_html: 89fae56069711e87
+--- excerpts
+  page title: "Call Oil Company - Rexburg Sinclair"
+  page structured data (description): "... Headlight Alignment Flat Tire Repair RV Dumping Station"
+  "Address: 499 S Yellowstone Hwy, Rexburg, ID 83440" "Phone: 208-356-3006"
+--- note: neither page gives a dump fee, access rule, dump hours/season, or says the water is potable ("Water" only). Directories don't add facts we use.

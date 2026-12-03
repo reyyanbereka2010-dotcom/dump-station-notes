@@ -1,0 +1,5 @@
+url: https://nps.gov/grca/learn/news/greater-water-conservation-measures-aug-13-2026.htm
+fetched: 2026-11-18 13:58 CST
+sha256_raw_html: 40587ddc310c93a7
+--- excerpts matching: RV dump and water station at Mather Campground: [a-z ]+
+  .. al changes include: Camper Services at Mather Campground: closed Water spigots at Mather and Desert View Campgrounds: turned off Fires within Mather and Desert View Campgrounds: prohibited Restrooms at Mather and Desert View Campgrounds: remain open RV dump and water station at Mather Campground: remain open Visitors, residents, and park staff are asked to practice strict water conservation, including: Limiting showers to five minutes or less Shutting off faucets while brushing teeth or shaving Washing only full loads of laundry and dishes Selectively flushing t

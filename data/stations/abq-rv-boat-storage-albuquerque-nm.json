@@ -1,0 +1,32 @@
+{
+  "id": "abq-rv-boat-storage-albuquerque-nm",
+  "name": "Albuquerque RV & Boat Storage",
+  "city_page": "albuquerque-nm",
+  "locality": "Albuquerque (west side)",
+  "state": "NM",
+  "address": "2210 Vista Oriente St NW, Albuquerque, NM 87120 (near I-40, Unser exit)",
+  "coords": null,
+  "phone": "(505) 492-2908",
+  "fee": {
+    "status": "unknown",
+    "text": "No dump fee posted; the site says the dump is for customer use"
+  },
+  "access": "customers",
+  "potable_water": "unknown",
+  "season_hours": "Office Mon–Sat 9am–5pm, after hours by appointment; dump hours not posted separately",
+  "status": "listed_current",
+  "operator_type": "RV storage facility",
+  "notes": "This storage facility's own site says its on-site dump station is for customer use, so it's mainly useful if you store your rig there. Travelers passing through should call first rather than assume drop-in access.",
+  "source_url": "https://abqrvandboatstorage.com/features/",
+  "additional_sources": [
+    {
+      "url": "https://abqrvandboatstorage.com/",
+      "confirms": "street address, phone, office hours, and Dump Station in the amenity list"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-11-18",
+  "evidence": [
+    "evidence/abq-rv-boat-storage.txt"
+  ]
+}

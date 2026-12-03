@@ -1,0 +1,25 @@
+url: https://wyoparks.wyo.gov/index.php/activities-amenities-wyoming-territorial/dump-station-wyoming-territorial-prison
+fetched: 2026-11-25 22:58 CST
+sha256_raw_html: ad8957215034b21d
+--- excerpts (verbatim from page text)
+  "RV Dump Station was modified to comply with EPA Regulations. Two hydrants - one (1) flexible hydrant for flushing your system - one (1) Potable Water (drinking water) hydrant located 50 feet away from the Sewer. NO commercial vendor discharge (grease, chemical, etc.) allowed !"
+  "Location 975 Snowy Range Rd, Laramie, WY. Exit 311 off I-80. Located at the South end of the parking lot."
+  "Availability May 1 - October RV Dump is open. Dump Station CLOSED during annual Pumpkin Walk event. Water may NOT be available before May 25 and after September 25 due to freezing temperatures."
+  "Fees $10.00 stays at Wyoming Territorial Prison State Historic Site to keep this RV Dump Station maintained and operational. The system is connected to the city of Laramie water and sewer and requires the payment of monthly fees. We appreciate your monetary support."
+  Site Status box (same page): "The Dump Station is open. The water is OFF for the season. Current Visitor Hours: Thursday, Friday and Saturday, 10AM-3PM."
+
+url: https://wyoparks.wyo.gov/index.php/cat-list-sphst/223-historic-sites/wyoming-territorial-prison-state-historic-site/content-wyoming-territorial-prison
+fetched: 2026-11-25 22:55 CST
+sha256_raw_html: e98aeb6d4cfd1df5
+--- excerpts
+  "Status - Wyoming Territorial Prison The Dump Station is open. The water is OFF for the season."
+  "May – September 9 a.m. - 4 p.m. Daily October – April 10 a.m. - 3 p.m. Thursday-Saturday"
+  "The Historic Site is CLOSED on the following days: Thanksgiving Day Christmas Day New Year's Day"
+  "PHONE 307-745-6161" "975 Snowy Range Road Laramie, WY 82070"
+
+url: https://wyoparks.wyo.gov/index.php/places-to-go/curt-gowdy
+fetched: 2026-11-25 22:58 CST
+sha256_raw_html: 6918afd0975e7931
+--- excerpt
+  "SPECIAL NOTE: Curt Gowdy State Park does NOT have a trailer dump station. ... The second is located west of the park at the Wyoming Territorial Prison 975 Snowy Range Rd, Laramie, WY. Exit 311 off I-80. Located at the South end of the parking lot, cost is $10, open May 1 until October."
+--- note: the posted season (May 1 - October) conflicts with the current Site Status ("The Dump Station is open"), read in late November. Whether the dump itself (not just the visitor center) is closed on Thanksgiving is not stated. Coordinates not published. A directory (CamperFAQs) lists "Donation; $10.00 minimum" and "Late May to mid September"; not used.

@@ -1,0 +1,27 @@
+{
+  "id": "indiana-state-fairgrounds-campground-indianapolis-in",
+  "name": "Indiana State Fairgrounds Campground",
+  "city_page": "indianapolis-in",
+  "locality": "Indianapolis (north side, State Fairgrounds)",
+  "state": "IN",
+  "address": "1202 E 38th St, Indianapolis, IN 46205 (campers enter at Gate 6 off Fall Creek Parkway)",
+  "coords": null,
+  "phone": "(317) 927-7503 (camping questions)",
+  "fee": {
+    "status": "unknown",
+    "text": "No dump fee posted on the fairgrounds camping page"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Full hook-up sites April through October; electric-only November through March, when the dump station is closed (both weather permitting).",
+  "status": "closed_for_season",
+  "operator_type": "state fairgrounds campground",
+  "notes": "The fairgrounds' camping page says the dump station is closed from November through March while only electric hookups are offered. It doesn't say whether people who aren't camping can use the dump or what it costs. Camping needs a reservation made before arrival.",
+  "source_url": "https://www.indianastatefair.com/p/fairgrounds/visit2/camping-information",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-11-21",
+  "evidence": [
+    "evidence/indiana-state-fairgrounds-campground.txt"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "baker-campground-maple-plain-mn",
+  "name": "Baker Campground RV dump (Baker Park Reserve, Three Rivers Park District)",
+  "city_page": "minneapolis-mn",
+  "locality": "Maple Plain (west metro, Baker Park Reserve)",
+  "state": "MN",
+  "address": "2309 County Road 19, Maple Plain, MN 55359 (campground address)",
+  "coords": null,
+  "phone": "763-694-7662",
+  "fee": {
+    "status": "paid",
+    "text": "Registered campers can use the dump; others pay a fee, but the amount isn't posted"
+  },
+  "access": "public",
+  "potable_water": "unknown",
+  "season_hours": "Campground closed for the 2026 season; the park district gives no 2027 opening date on the page",
+  "status": "closed_for_season",
+  "operator_type": "regional park campground (Three Rivers Park District)",
+  "notes": "Three Rivers Park District says Baker Campground's RV dump is available to registered campers, and to people not camping there for a fee it doesn't list. The campground was closed for the 2026 season when we checked. Hennepin County's disposal guide also lists Baker Park Reserve as a place to dump RV toilet waste and says to call first about fees and hours.",
+  "source_url": "https://www.threeriversparks.org/location/baker-campground",
+  "additional_sources": [
+    {
+      "url": "https://www.hennepincounty.gov/green-disposal-guide/items/rv-toilet-waste",
+      "confirms": "Hennepin County lists 'Three Rivers Park District Baker Park Reserve, Maple Plain, 763-694-7662' among nearby RV dumping stations and says to call first for fees and hours"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-12-02",
+  "evidence": [
+    "evidence/baker-campground-maple-plain-mn.txt"
+  ]
+}

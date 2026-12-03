@@ -1,0 +1,10 @@
+url: https://locations.pilotflyingj.com/us/in/indianapolis/1720-w-thompson-rd (redirects to https://pilotcompany.com/locations/us/in/indianapolis/1720-w-thompson-rd)
+fetched: 2026-11-21 22:56 CST
+sha256_raw_html: a605b02eca7c0bbb
+--- excerpts (verbatim from page text)
+  "le Fuel & Factoring Customer Portal Login launch site icon Food & Drink Food & Drink Coffee Pizza Order Open Menu Login Open 24 Hours Flying J Travel Center #649 1720 W Thompson Rd Indianapolis, IN 46217 Directions Park Order Now Find A Different Location Fuel Parking EV Food Amen"
+  "Contact Flying J Travel Center #649 Indianapolis, IN 46217 Directions Address 1720 W Thompson Rd Indianapolis, IN 46217 Interstate I-465, Exit 4 Coordinates 39.692528, -86.191428 Service Center (317) 783-5543 Pilot Travel Centers, Flying J Travel Plazas, and the One9 Fuel Network provide common gas station and truck stop ameni"
+--- page data: this location's own record (locationId "649", address1 "1720 W Thompson Rd") has an 'amenities' array that includes:
+  offeringCode:"317",description:"RV Dump Station"
+--- cross-check: on https://pilotcompany.com/locations/us/in/whiteland/82-white-st (fetched 2026-11-21 22:57 CST) the 'Nearby Locations' card for Flying J Travel Center #649 1720 W Thompson Rd lists "RV Dump Station" among its services.
+--- note: no fee, access rule, hours or water info is attached to the RV Dump Station entry. The only phone number on the page is labelled "Service Center". The page's visible "Coordinates" line is used (the embedded data has slightly different lat/lon). Directories (CamperFAQs, RV Dump Finder) quote $10; not used.

@@ -1,0 +1,8 @@
+url: https://pikespeakrv.com/
+fetched: 2026-11-19 23:03 CST
+sha256_raw_html: 9833fea3a688e113
+--- excerpts (verbatim from page text)
+  "On-Site Dump Station DUMP PRICING - $25 Dump Station Hours are 8am-6pm Tuesday - Friday and then Saturday 9am-4pm. Closed Sun and Mon."
+  "JOIN OUR DUMP REWARDS PROGRAM! Dump 10 times & your next dump is free"
+  "Location 4815 E. Platte Ave. Colorado Springs, CO 80915 Contact (719) 596-2716"
+--- note: the dealer's homepage doesn't say who may use the dump (no explicit public/non-customer statement) or anything about potable water. Conflict seen while collecting leads: a post by another business (Dalby Drive RV Storage, https://dalbydrive.com/index.php/2026/10/08/dump-station-3/, posted Oct 8 2026, updated Oct 23 2026) says Pikes Peak RV charges $40 per dump, Tue-Sat 9am-6pm. That is not the operator's page, so the record uses the operator's $25 and hours, with status open_check_ahead because of the conflict.

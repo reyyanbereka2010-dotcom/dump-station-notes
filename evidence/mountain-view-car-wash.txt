@@ -1,0 +1,10 @@
+url: https://www.mtviewcarwash.com/additional-features
+fetched: 2026-11-20 22:57 CST
+sha256_raw_html: 8f3ca098b7f322c2
+--- excerpts (verbatim from page text)
+  "FREE RV DUMP STATION We offer a FREE RV Dump station and fresh water supply for our RV customers. We are usually able to keep this service available year-round."
+--- also read: https://www.mtviewcarwash.com/ and https://www.mtviewcarwash.com/about-us (fetched 2026-11-20 22:57 CST)
+  "Mountain View Car Wash 3433 Commercial Dr Anchorage, AK 99501-3024 Phone (907) 279-4819"
+  "Hours of Operation Open 24 Hours, Every Day of the Year!"
+  "Our larger bays will handle most Class C motor homes and most mid-to-large commercial trucks."
+--- note: the page says "fresh water supply", not potable/drinking water, so potable_water stays unknown. It says the dump is for "our RV customers" without defining that (e.g. whether a wash purchase is required), so access = customers and the free status applies to those customers. Dump hours aren't posted separately from the 24-hour wash hours. Directories (Campendium) list it as free; the operator's own page is the source used.

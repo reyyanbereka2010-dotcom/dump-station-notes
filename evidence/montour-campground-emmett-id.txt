@@ -1,0 +1,15 @@
+url: https://www.usbr.gov/pn/snakeriver/landuse/blackcanyon/montour.html
+fetched: 2026-11-28 23:01 CST (curl)
+sha256_raw_html: 65cf1f0a33643a9f
+--- excerpts (verbatim from page text)
+  "Montour Campground is a 6-acre site approximately 9.2 miles upstream of Black Canyon Dam located in the Montour Wildlife Management Area. It consists of 16 individual sites each with a parking spur. The sites are available on a first-come, first-served basis for $8 per night. RV hookups are not provided. ... Dump station fee is $3."
+  "Montour campground is open from April 30th to November 18th, though park amenities are not available after November 1st."
+  "Park amenities include: Individual picnic tables. Fire rings with cooking grate. Pedestal barbeques. Group fire rings. Horseshoe pit. Potable water. Two vault toilets. RV dump station."
+  "Contact bcparks@usbr.gov 986-256-4973 Black Canyon Park 5555 E. Black Canyon Highway Emmett, Idaho 83617"
+
+url: https://www.usbr.gov/pn/snakeriver/landuse/blackcanyon/parks.html
+fetched: 2026-11-28 23:01 CST (curl)
+sha256_raw_html: 304b373f68a87a7f
+--- excerpts
+  "The four parks and campground are located near the Payette River, off State Highway 52, approximately 5 miles northeast of Emmett, Idaho. They are Black Canyon Park, Wild Rose Park, Cobblestone Park, Triangle Park, and Montour Campground."
+--- note: no street address or coordinates for the campground/dump; doesn't say whether non-campers may use the dump, or whether the potable water is at the dump. On 2026-11-28 both stated dates have passed: amenities (incl. the dump) unavailable after Nov 1, campground closed after Nov 18 -> closed_for_season.

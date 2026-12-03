@@ -1,0 +1,38 @@
+{
+  "slug": "flagstaff-az",
+  "name": "Flagstaff",
+  "state": "AZ",
+  "state_slug": "arizona",
+  "title": "RV Dump Stations in Flagstaff, AZ (Verified Nov 2026)",
+  "description": "Where to empty RV tanks in and around Flagstaff, AZ: which dumps are campers-only, which close for winter, and the nearest verified public options in Williams and at the Grand Canyon.",
+  "intro": [
+    "Short answer: as of November 18, 2026 we couldn't confirm a year-round dump station in Flagstaff that's open to non-campers. The two dumps we could verify on official pages are campers-only (Woody Mountain) or closed for the season (Pine Grove).",
+    "If you're passing through on I-40, the nearest public dumps we could verify are about 30 miles west in Williams (see the Williams page). On the South Rim, the National Park Service lists a free dump next to Camper Services."
+  ],
+  "tips": [
+    "Pine Grove Campground (17 miles south on Lake Mary Road) normally charges non-campers $14 to dump, but Recreation.gov says its dump is closed for the rest of the 2026 season.",
+    "Woody Mountain Campground on W Route 66 says its dump and fill are for its own campers only.",
+    "Directories also list Fort Tuthill County Park, Black Bart's RV Park and the Flagstaff KOA. We couldn't find a dump station mentioned on their official pages on Nov 18, 2026, so they're listed below as unverified leads. Call before driving over."
+  ],
+  "nearby": [
+    "williams-az",
+    "grand-canyon-village-az"
+  ],
+  "unverified_leads": [
+    {
+      "name": "Fort Tuthill County Park campground",
+      "why": "Coconino County's park and campground pages don't mention a dump station (as of 2026-11-18). Third-party sites disagree on whether non-campers can use it.",
+      "official_url": "https://www.coconino.az.gov/279/Fort-Tuthill-County-Park"
+    },
+    {
+      "name": "Black Bart's RV Park (2760 E. Butler Ave.)",
+      "why": "The park's own website lists rates and amenities but no dump station or dump fee.",
+      "official_url": "https://www.blackbartsrvpark.com/"
+    },
+    {
+      "name": "Flagstaff KOA Holiday (5803 N US Hwy 89)",
+      "why": "KOA's campground and amenities pages don't mention a dump station or non-guest dump fee.",
+      "official_url": "https://koa.com/campgrounds/flagstaff/"
+    }
+  ]
+}

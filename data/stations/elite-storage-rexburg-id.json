@@ -1,0 +1,36 @@
+{
+  "id": "elite-storage-rexburg-id",
+  "name": "Elite Storage RV Dump (renters only)",
+  "city_page": "rexburg-id",
+  "locality": "Rexburg (off US-20, N 2nd E)",
+  "state": "ID",
+  "address": "1044 N 2nd E, Rexburg, ID 83440",
+  "coords": {
+    "lat": 43.8473,
+    "lon": -111.7768,
+    "source": "Elite Storage website structured data"
+  },
+  "phone": "(208) 656-5855",
+  "fee": {
+    "status": "free",
+    "text": "Free, but only for Elite Storage renters and their stored vehicles"
+  },
+  "access": "customers",
+  "potable_water": "unknown",
+  "season_hours": "Seasonal, typically April 1 through November 15; the amenities page showed the dump as currently CLOSED on November 26, 2026. Gate access 24/7 for renters.",
+  "status": "closed_for_season",
+  "operator_type": "RV and boat storage facility",
+  "notes": "This storage yard's free dump and water station are reserved for people who rent space there, so it isn't a drop-in option for travelers. It runs roughly April to mid-November, and the operator's amenities page listed it as closed when we checked in late November.",
+  "source_url": "https://www.elitestoragerexburg.com/pages/storage-amenities",
+  "additional_sources": [
+    {
+      "url": "https://www.elitestoragerexburg.com/pages/faq",
+      "confirms": "Free RV dump reserved for renters and their stored vehicles, not open to the public; open seasonally, typically April 1 through November 15"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-11-26",
+  "evidence": [
+    "evidence/elite-storage-rexburg-id.txt"
+  ]
+}

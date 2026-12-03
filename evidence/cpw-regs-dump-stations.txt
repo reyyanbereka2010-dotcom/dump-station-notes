@@ -1,0 +1,18 @@
+url: https://cpw.state.co.us/sites/default/files/dam/epcnlzqihv/ch-p-1-as-approved.pdf
+fetched: 2026-11-19 23:04 CST
+sha256_pdf: c830fb8e0da9196b (copy saved as evidence/cpw-regulations-chapter-p1-2022.pdf)
+source_published: "AS APPROVED - 01/12/2022" (page header)
+--- excerpts (verbatim, pdftotext)
+  "FINAL REGULATIONS - CHAPTER P-1 - PARKS AND OUTDOOR RECREATION LANDS"
+  "# 100 - PARKS AND OUTDOOR RECREATION LANDS" ... "C. It shall be prohibited:"
+  "DUMP STATIONS/OTHER UTILITIES 20. To empty wastewater holding tanks, fill water holding tanks or otherwise use any parks and outdoor recreation dump station or utility without a valid park pass and valid camping permit or camping reservation."
+--- used for: Colorado Springs tip about state park dumps + Cheyenne Mountain State Park lead + Colorado state intro.
+
+url: https://cpw.state.co.us/state-parks/cheyenne-mountain-state-park
+fetched: 2026-11-19 23:02 CST | sha256_raw_html: 7a63b991d031412d | 'dump' search: 0 hits
+url: https://cpw.state.co.us/state-parks/cheyenne-mountain-state-park/cheyenne-mountain-state-park-camping-lodging
+fetched: 2026-11-19 23:02 CST | sha256_raw_html: e833521bd412ea37 | 'dump' search: 0 hits. Excerpt: "Full hook-up and tent campsites are available year-round"; "Our camper services building is closed from November to April each year."
+url: https://cpw.state.co.us/sites/default/files/dam/5kdmua7w7p/cheyenne-mountain-state-park-brochure.pdf
+fetched: 2026-11-19 23:02 CST | 'dump' search: 0 hits
+url: https://www.cpwshop.com/camping/cheyenne-mountain-state-park/r/campgroundDetails.page?parkID=50081
+fetched: 2026-11-19 23:02 CST | 'dump' search: 0 hits

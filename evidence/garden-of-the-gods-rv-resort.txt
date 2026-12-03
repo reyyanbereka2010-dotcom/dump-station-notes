@@ -1,0 +1,6 @@
+url: https://rvcoutdoors.com/garden-of-the-gods-rv-resort/faqs/
+fetched: 2026-11-19 23:04 CST
+sha256_raw_html: e614304f05df27bc
+--- excerpts (verbatim)
+  "Do you have a dump station? No, we do not."
+--- used for: Colorado Springs tip (no dump at this resort).

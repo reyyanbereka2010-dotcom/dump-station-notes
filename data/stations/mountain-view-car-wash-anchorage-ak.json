@@ -1,0 +1,27 @@
+{
+  "id": "mountain-view-car-wash-anchorage-ak",
+  "name": "Mountain View Car Wash",
+  "city_page": "anchorage-ak",
+  "locality": "Anchorage (Mountain View, northeast of downtown)",
+  "state": "AK",
+  "address": "3433 Commercial Dr, Anchorage, AK 99501",
+  "coords": null,
+  "phone": "(907) 279-4819",
+  "fee": {
+    "status": "free",
+    "text": "Free for the car wash's RV customers"
+  },
+  "access": "customers",
+  "potable_water": "unknown",
+  "season_hours": "Car wash open 24 hours every day. The operator says it can usually keep the dump available year-round; dump hours not posted separately.",
+  "status": "listed_current",
+  "operator_type": "self-service car wash",
+  "notes": "The car wash's own features page offers a free RV dump and a fresh-water supply to its RV customers. It doesn't spell out what counts as a customer, and it calls the water \"fresh\" rather than potable, so ask if you need drinking water.",
+  "source_url": "https://www.mtviewcarwash.com/additional-features",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-11-20",
+  "evidence": [
+    "evidence/mountain-view-car-wash.txt"
+  ]
+}

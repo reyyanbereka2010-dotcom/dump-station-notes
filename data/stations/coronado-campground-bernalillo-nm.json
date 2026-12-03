@@ -1,0 +1,33 @@
+{
+  "id": "coronado-campground-bernalillo-nm",
+  "name": "Coronado Campground (Town of Bernalillo)",
+  "city_page": "albuquerque-nm",
+  "locality": "Bernalillo, about 15 miles north of Albuquerque",
+  "state": "NM",
+  "address": "106 Kuaua Rd, Bernalillo, NM 87004 (off US-550)",
+  "coords": null,
+  "phone": "(505) 980-8256 (reservations, Mon–Fri 8am–5pm)",
+  "fee": {
+    "status": "paid",
+    "text": "The town's fee table lists $15 for using the dump station only (table marked effective April 1, 2022). Day-use fees don't cover the dump."
+  },
+  "access": "public",
+  "potable_water": "unknown",
+  "season_hours": "unknown",
+  "status": "open_check_ahead",
+  "operator_type": "municipal campground (Town of Bernalillo)",
+  "notes": "The Town of Bernalillo runs this campground and lists a dump-only fee, so you don't need to book a site to use it. The fee table dates from 2022 and the page hasn't been refreshed in a while, so call to confirm the price and hours.",
+  "source_url": "https://www.tobnm.gov/departments/coronado_campground/index.php",
+  "additional_sources": [
+    {
+      "url": "https://cms7files.revize.com/bernalillo/Departments/Campground/CCBrochure_2022.pdf",
+      "confirms": "Town's 2022 campground brochure: street address and phone, a dump station on site, and day use doesn't include the dump"
+    }
+  ],
+  "source_published": "2022-04-01",
+  "last_verified": "2026-11-18",
+  "evidence": [
+    "evidence/coronado-campground-bernalillo.txt",
+    "evidence/coronado-campground-brochure-2022.pdf"
+  ]
+}
