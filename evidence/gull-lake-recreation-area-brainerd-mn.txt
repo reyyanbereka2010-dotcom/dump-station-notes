@@ -1,0 +1,20 @@
+url: https://www.recreation.gov/camping/campgrounds/233648 (content read from Recreation.gov's own JSON for this page: https://www.recreation.gov/api/camps/campgrounds/233648)
+fetched: 2026-12-03 23:00 CST (curl)
+sha256_raw: 477afcd6e3018380
+--- excerpts (verbatim)
+  facility_name: "GULL LAKE RECREATION AREA"
+  Facilities: "A water fill and dump station is located near the entrance to the campground."
+  notice: "There are no sewer or water sites at this campground but potable water and a dump station are located at the campground entrance."
+  notice: "The shower building and drinking water are available May 14 - October 15."
+  notice: "There is no longer an entrance at the north side of the park. All users will need to access the park via the south entrance."
+  amenities: "Dump Station", "Water (Seasonal)"
+  address: "10867 E Gull Lake Dr Brainerd, MN 56401"; facility_phone: "(651)290-5772"
+  facility_latitude: 46.4108333; facility_longitude: -94.3513889
+  facility_use_fee_description: null
+
+url: https://www.mvp.usace.army.mil/Missions/Recreation/Gull-Lake/
+fetched: 2026-12-03 23:01 CST (WebFetch; curl got 403)
+--- excerpts
+  "The Gull Lake Recreation Area is situated on the Gull River at the outlet of Gull Lake. The recreation area is located 10 miles northwest of Brainerd, Minn."
+  "U.S. Army Corps of Engineers Resource Manager Gull Lake Recreation Area 10867 E. Gull Lake Drive Brainerd, MN 56401 (651) 290-5772"
+--- note: directories say $5 for non-campers and "mid April to October"; no official page states a fee or non-camper access -> fee unknown, access unknown. Potable water stated at the campground entrance with the dump -> yes (seasonal, May 14 - Oct 15). Status seasonal (no winter dump status posted). 2025 brochure PDF returned 403/404; not used.

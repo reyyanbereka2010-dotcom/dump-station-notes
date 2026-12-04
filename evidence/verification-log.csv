@@ -45,3 +45,6 @@ date,city_page,station_id,status,source_url,unknown_fields,evidence
 2026-12-02,minneapolis-mn,lake-auburn-campground-victoria-mn,closed_for_season,https://www.threeriversparks.org/location/lake-auburn-campground,phone;potable_water;coords,evidence/lake-auburn-campground-victoria-mn.txt
 2026-12-02,minneapolis-mn,cleary-lake-campground-prior-lake-mn,closed_for_season,https://www.threeriversparks.org/location/cleary-lake-campground,fee;potable_water;coords,evidence/cleary-lake-campground-prior-lake-mn.txt
 2026-12-02,minneapolis-mn,bunker-hills-campground-coon-rapids-mn,closed_for_season,https://www.anokacountyparks.com/camping,fee;access;potable_water;coords,evidence/bunker-hills-campground-coon-rapids-mn.txt
+2026-12-03,brainerd-mn,lum-park-campground-brainerd-mn,closed_for_season,https://www.brainerdmn.gov/Facilities/Facility/Details/Lum-Park-RV-Campground-15,potable_water;coords,evidence/lum-park-campground-brainerd-mn.txt
+2026-12-03,brainerd-mn,crow-wing-state-park-brainerd-mn,closed_for_season,https://www.dnr.state.mn.us/state-parks/park.html?id=spk00139,fee;access;potable_water;coords,evidence/crow-wing-state-park-brainerd-mn.txt
+2026-12-03,brainerd-mn,gull-lake-recreation-area-brainerd-mn,seasonal,https://www.recreation.gov/camping/campgrounds/233648,fee;access,evidence/gull-lake-recreation-area-brainerd-mn.txt

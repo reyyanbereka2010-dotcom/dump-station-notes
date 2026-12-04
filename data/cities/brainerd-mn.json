@@ -1,0 +1,39 @@
+{
+  "slug": "brainerd-mn",
+  "name": "Brainerd",
+  "state": "MN",
+  "state_slug": "minnesota",
+  "title": "RV Dump Stations in Brainerd, MN – Verified Dec 2026",
+  "description": "RV dump stations around Brainerd, MN checked on city, Minnesota DNR and Recreation.gov pages in December 2026: Lum Park, Crow Wing State Park and the Corps of Engineers' Gull Lake Recreation Area, all seasonal.",
+  "intro": [
+    "Brainerd's three confirmed RV dumps are all at campgrounds: the city's Lum Park on the northeast side, Crow Wing State Park to the southwest, and the Army Corps of Engineers' Gull Lake Recreation Area about 10 miles northwest of town.",
+    "All three are seasonal. When we checked on December 3, 2026, the City of Brainerd and Minnesota DNR both said their dumps were shut off for the winter, and Gull Lake only lists drinking water from mid-May to mid-October. We couldn't confirm any year-round dump in the Brainerd area."
+  ],
+  "tips": [
+    "Lum Park is the only one where the operator says the public can dump without camping. The city page charges $10 (free for campground guests), but its 2026 fee schedule says $5, so bring enough for either. If no host is around, there's a payment drop box by the dump.",
+    "Crow Wing State Park needs a state park vehicle permit to get in, and DNR doesn't post a dump fee. The park also closes completely December 5–9 for the muzzleloader deer season.",
+    "Gull Lake has potable water at the dump in season, May 14 to October 15. Come in from the south side of the park, because the north entrance is closed.",
+    "Winter travelers should dump before reaching Brainerd. Minneapolis has a free year-round city dump in Lakeville, which is on our Minneapolis page."
+  ],
+  "nearby": [
+    "minneapolis-mn"
+  ],
+  "unverified_leads": [
+    {
+      "name": "Pine Square BP (3325 Oak St, Brainerd)",
+      "why": "Directories list a gas station dump here, with prices from $5 to $10 and entries going back to 2004. We couldn't find a website for the station to confirm it.",
+      "official_url": "unknown"
+    },
+    {
+      "name": "Circle K, formerly Holiday (15052 Dellwood Dr N, Baxter)",
+      "why": "A directory lists this store as a possible dump. Circle K's page for the store doesn't mention an RV dump.",
+      "official_url": "https://www.circlek.com/store-locator/US/baxter/15052-dellwood-dr-n/2746051"
+    },
+    {
+      "name": "Fleet Farm Gas Mart (14086 Dellwood Dr N, Baxter)",
+      "why": "A directory lists this gas station as a possible dump. Fleet Farm's Brainerd store page sells RV sewer supplies but doesn't mention a dump station.",
+      "official_url": "https://www.fleetfarm.com/visit-stores/brainerd-mn"
+    }
+  ],
+  "leads_checked": "2026-12-03"
+}

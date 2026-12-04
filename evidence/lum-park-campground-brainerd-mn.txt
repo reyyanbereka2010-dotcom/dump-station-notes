@@ -1,0 +1,20 @@
+url: https://www.brainerdmn.gov/Facilities/Facility/Details/Lum-Park-RV-Campground-15
+fetched: 2026-12-03 23:00 CST (curl)
+sha256_raw_html: 0c9950522161f491
+--- excerpts (verbatim from page text)
+  "Lum Park RV Campground 1619 NE Washington Street Brainerd, MN 56401 Contact Parks & Recreation 218-828-2320"
+  "Dump station and water have been turned off for the season."
+  "Dump Station: $10 (no charge to our guests)"
+  "The campground is open May 1 to October 31."
+  "If the host is not available payment can be left in the drop box next to the dump station."
+  "The dump station is open to the public for a $10.00 fee. If the campground host is not available, please use the payment drop box for firewood and dump fees."
+  "Water/dump station/restrooms/showers will be shut down in October when freezing nighttime temperatures are a possibility. Electricity and Wi-Fi are on through October 31."
+
+url: https://www.brainerdmn.gov/DocumentCenter/View/7847/2026-Facility-Fee-Schedule (PDF, "Brainerd Parks and Recreation 2026 Fee Schedule")
+fetched: 2026-12-03 23:00 CST (curl)
+sha256_raw_pdf: a4cccd1bd54706a9
+--- excerpts (pdftotext)
+  "Camping (Lum Park Campground)"
+  "Off-Season (10/1 – 10/31)   No Water/Restrooms/ Showers/Dump Station   $25"
+  "Campground Firewood   $5   Dump Station   $5"
+--- note: fee conflict: facility page $10 vs 2026 fee schedule $5 -> fee.status paid, both figures shown. Water hook-ups at sites are listed, but no statement of potable/drinking water at the dump -> potable_water unknown. No coordinates published. Search-engine caches showed older page versions with $5; not used.

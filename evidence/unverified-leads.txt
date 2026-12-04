@@ -114,3 +114,9 @@ url: https://pilotcompany.com/locations/us/mn/inver-grove-heights/11650-courthou
 note: Pilot #344 Rogers (findrvdump.com claims $12 dump): no Pilot location page found (pilotcompany.com /mn/rogers paths 404; not in St. Cloud page's nearby list). Not listed. Camping World Rogers closed (moved to Monticello per directories); Monticello store not checked. Cabela's Rogers store URL guess 404; not checked further.
 url: https://www.dot.state.mn.us/restareas/about.html | fetched 2026-12-02 22:56 CST | "Dumpstations MnDOT rest areas do not offer dumpstation services." sha256 ca3d7ab5c802f705. Used for the intro/state sentence about rest areas.
 note: Lebanon Hills: the old co.dakota.mn.us campground URL now lands on the Dakota County Parks home page; the current page is on dakotacountymn.gov. Raw copies of everything fetched are in ../raw-minneapolis/.
+
+# 2026-12-03 Brainerd, MN (raw copies in ../raw-brainerd/)
+note: Pine Square BP / Conoco (3325 Oak St, Brainerd): CamperFAQs ($5), RVPath (paid, lists 14546 Dellwood Dr N Baxter), rvdumpstations.cc/DumpScout ("$10 or less", last updated 9/21/2004). No operator website found. Lead.
+url: https://www.circlek.com/store-locator/US/baxter/15052-dellwood-dr-n/2746051 | fetched 2026-12-03 23:01 CST | HTTP 200; 'dump' hits 0. rvdumpfinder.com lists as "Not yet confirmed". Lead.
+url: https://www.fleetfarm.com/visit-stores/brainerd-mn | fetched 2026-12-03 23:01 CST | HTTP 200; only "RV Sewer Supplies" product category, no dump station. rvdumpfinder.com lists the Gas Mart (14086 Dellwood Dr N) as "Not yet confirmed". Lead.
+url: https://www.baxtermn.gov/government/departments/public-works | (search extract 2026-12-03) lists sewer/water/parks services, no RV dump. Not a lead.

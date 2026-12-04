@@ -198,6 +198,8 @@ def build(site, states, cities, stations):
         rows = by_city.get(c["slug"], [])
         current = [s for s in rows if s["status"] != "unconfirmed_old_listing"]
         old = [s for s in rows if s["status"] == "unconfirmed_old_listing"]
+        # leads were checked when the city was researched, not on the latest sitewide check date
+        leads_checked = c.get("leads_checked") or (min(s["last_verified"] for s in rows) if rows else today)
         body = f"<h1>{E(c['title'].split(' (')[0].split(' – ')[0])}</h1>"
         body += "".join(f"<p>{E(p)}</p>" for p in c["intro"])
         if c.get("tips"):
@@ -209,7 +211,7 @@ def build(site, states, cities, stations):
             body += station_table(old, rel, f"Listed in 2020, unconfirmed ({len(old)})")
         if c.get("unverified_leads"):
             body += "<h2>Leads we couldn't verify</h2><p>Other directories list these, but on the date below we found no dump station on the operator's own page. They are not in the table.</p><ul>"
-            body += "".join(f'<li><strong>{E(l["name"])}</strong>: {E(l["why"])} (<a href="{E(l["official_url"])}" rel="nofollow noopener">official page</a>, checked {E(today)})</li>' for l in c["unverified_leads"])
+            body += "".join(f'<li><strong>{E(l["name"])}</strong>: {E(l["why"])} (' + (f'<a href="{E(l["official_url"])}" rel="nofollow noopener">official page</a>, ' if l["official_url"].startswith("http") else 'no official page found, ') + f'checked {E(leads_checked)})</li>' for l in c["unverified_leads"])
             body += "</ul>"
         if c.get("nearby"):
             body += "<h2>Nearby pages</h2><ul>" + "".join(

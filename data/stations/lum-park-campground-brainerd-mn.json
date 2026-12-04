@@ -1,0 +1,32 @@
+{
+  "id": "lum-park-campground-brainerd-mn",
+  "name": "Lum Park RV Campground dump station (City of Brainerd)",
+  "city_page": "brainerd-mn",
+  "locality": "Brainerd (Lum Park, northeast side)",
+  "state": "MN",
+  "address": "1619 NE Washington St, Brainerd, MN 56401 (campground address)",
+  "coords": null,
+  "phone": "218-828-2320 (Brainerd Parks & Recreation)",
+  "fee": {
+    "status": "paid",
+    "text": "$10 for non-campers per the city campground page; no charge for campground guests. The city's 2026 fee schedule PDF lists the dump at $5, so the price may differ on site."
+  },
+  "access": "public",
+  "potable_water": "unknown",
+  "season_hours": "Campground open May 1 to October 31; the city shuts off water and the dump station in October when freezing nights are possible. The page says the dump station and water have been turned off for the season.",
+  "status": "closed_for_season",
+  "operator_type": "city park campground (City of Brainerd Parks & Recreation)",
+  "notes": "The City of Brainerd says the Lum Park dump is open to the public for a fee, with a payment drop box by the dump station when the campground host isn't around. The city page lists $10 while its 2026 fee schedule lists $5, so check the price posted at the dump. When we checked, the page said the dump and water were off for the season.",
+  "source_url": "https://www.brainerdmn.gov/Facilities/Facility/Details/Lum-Park-RV-Campground-15",
+  "additional_sources": [
+    {
+      "url": "https://www.brainerdmn.gov/DocumentCenter/View/7847/2026-Facility-Fee-Schedule",
+      "confirms": "2026 fee schedule lists the Lum Park dump station at $5 and says the October off-season rate comes with no water, restrooms, showers or dump station"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-12-03",
+  "evidence": [
+    "evidence/lum-park-campground-brainerd-mn.txt"
+  ]
+}

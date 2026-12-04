@@ -1,0 +1,36 @@
+{
+  "id": "gull-lake-recreation-area-brainerd-mn",
+  "name": "Gull Lake Recreation Area dump station (U.S. Army Corps of Engineers)",
+  "city_page": "brainerd-mn",
+  "locality": "About 10 miles northwest of Brainerd (Gull Lake Dam)",
+  "state": "MN",
+  "address": "10867 E Gull Lake Dr, Brainerd, MN 56401",
+  "coords": {
+    "lat": 46.4108333,
+    "lon": -94.3513889,
+    "source": "Recreation.gov facility record"
+  },
+  "phone": "(651) 290-5772",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted on Recreation.gov or the Corps page"
+  },
+  "access": "unknown",
+  "potable_water": "yes",
+  "season_hours": "Drinking water and showers are listed for May 14 to October 15; no winter status is posted for the dump itself",
+  "status": "seasonal",
+  "operator_type": "federal recreation area campground (U.S. Army Corps of Engineers, St. Paul District)",
+  "notes": "Recreation.gov says a water fill and dump station sit near the campground entrance, and that the campsites have no sewer or water hookups but potable water is available at the entrance. Drinking water is listed only for May 14 to October 15, so expect no water in winter. The fee and whether non-campers can use the dump aren't posted. Enter from the south; the north entrance is closed.",
+  "source_url": "https://www.recreation.gov/camping/campgrounds/233648",
+  "additional_sources": [
+    {
+      "url": "https://www.mvp.usace.army.mil/Missions/Recreation/Gull-Lake/",
+      "confirms": "Corps of Engineers operates Gull Lake Recreation Area, 10 miles northwest of Brainerd; address and phone"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-12-03",
+  "evidence": [
+    "evidence/gull-lake-recreation-area-brainerd-mn.txt"
+  ]
+}

@@ -1,0 +1,22 @@
+url: https://www.dnr.state.mn.us/state-parks/park.html?id=spk00139
+fetched: 2026-12-03 23:00 CST (curl)
+sha256_raw_html: 32fe4ffb56a15e4b
+note: the park page renders its content from the DNR data feed below (page script: api = "https://maps.dnr.state.mn.us/cgi-bin/compass/feature_detail.cgi?callback=?" called with id=spk00139). Excerpts are from that feed.
+
+url: https://maps.dnr.state.mn.us/cgi-bin/compass/feature_detail.cgi?callback=foo&id=spk00139
+fetched: 2026-12-03 23:00 CST (curl)
+sha256_raw: fbde5b3bd2b02ea8
+--- excerpts (verbatim field values)
+  overnight_facilities.sanitation: type "Dump Station", qualifier "Seasonal"
+  seasonal_update.dump_station: "Dump station is CLOSED for use the water is OFF at this time."
+  seasonal_update.campgrounds: "Campground closes for the season on Sunday November 2nd. ..."
+  seasonal_update.drinking_water: "Water is OFF for the Season in the campground. Shower building is closed for season. Water is available at the ranger station."
+  seasonal_update.water: "Fill water is available year-round behind the ranger station for campers."
+  alert: "Crow Wing State Park will be CLOSED starting December 5 through the 9th for Muzzle Loader Deer Hunting. Water in the Campground and Picnic area is OFF for the Season. off Also, the Dump station is CLOSED for the season. Updated September 29, 2026"
+
+url: https://files.dnr.state.mn.us/maps/state_parks/spk00139.pdf (2023 map and guide)
+fetched: 2026-12-03 23:04 CST (curl); sha256_raw_pdf: 326727a129689a77
+--- excerpts
+  "MAP AND GUIDE: CROW WING STATE PARK 3124 STATE PARK ROAD BRAINERD, MN 56401 CROW WING COUNTY 218-825-3075"
+  "VEHICLE PERMITS Permits required; purchase at park office or entrance kiosk."
+--- note: no dump fee and no statement on non-camper use -> fee unknown, access unknown. No drinking water stated at the dump -> potable_water unknown. No coordinates used.
