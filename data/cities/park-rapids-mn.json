@@ -1,0 +1,54 @@
+{
+  "slug": "park-rapids-mn",
+  "name": "Park Rapids",
+  "state": "MN",
+  "state_slug": "minnesota",
+  "title": "RV Dump Stations in Park Rapids, MN – Verified Dec 2026",
+  "description": "RV dump stations near Park Rapids, MN checked on Minnesota DNR pages in December 2026: Itasca State Park's winter dump on the Pine Ridge access road and its seasonal Bear Paw station, both for registered campers.",
+  "intro": [
+    "Park Rapids is the southern gateway to Itasca State Park and the Mississippi headwaters, and the only RV dumps we could confirm on an operator's own page are inside the park, about 23 miles north of town on US 71.",
+    "Minnesota DNR lists two: a dump-and-fill station in Bear Paw Campground that runs roughly mid-May to mid-October, and a dump-only station on the winter access road into Pine Ridge Campground for the off-season. Both are for registered overnight guests. The private resorts around town that directories list with dumps don't mention one on their own websites, so we've put them under unverified leads."
+  ],
+  "tips": [
+    "In winter, use the Pine Ridge access-road dump; Bear Paw's station is outside its season. DNR said water for filling was available by campsite 141 only through November, so arrive with fresh water in your tank.",
+    "DNR doesn't post a dump fee, and it lists the stations as being for registered overnight guests, so plan to camp at Itasca (Pine Ridge keeps some electric sites open in winter) rather than drive in just to dump. Vehicle permits are sold at the Jacob V. Brower Visitor Center, which DNR lists as open daily 8 a.m. to 6 p.m.",
+    "Itasca's muzzleloader deer hunt runs November 28 through December 13. The park stays open, but wear blaze orange or other bright colors on the trails.",
+    "Itasca allows RVs up to 60 feet, measured from the front of the tow vehicle to the back of whatever it's towing."
+  ],
+  "nearby": [
+    "brainerd-mn"
+  ],
+  "unverified_leads": [
+    {
+      "name": "Bolton Bay (18080 Emerald Island Circle, Park Rapids)",
+      "why": "Contributor posts on a dump directory from 2022–2023 describe a $10 pull-through dump with fresh water, open May–October. Bolton Bay's own website talks about its RV sites but doesn't mention a dump station.",
+      "official_url": "https://boltonbay.com/"
+    },
+    {
+      "name": "Vagabond Village Campground (23801 Green Pines Rd, Potato Lake)",
+      "why": "Explore Minnesota and Good Sam list a sanitary dump station here. The campground's own website showed only a bot-check page when we tried to read it, so we couldn't confirm.",
+      "official_url": "https://www.vagabondvillage.com/"
+    },
+    {
+      "name": "Big Pines RV Resort (501 S Central Ave, Park Rapids)",
+      "why": "Booking sites list a dump station. The resort's own amenities and rates pages (May 1–October 15 season) don't mention one.",
+      "official_url": "https://www.sceniclodging.com/home/big-pines-resort/amenities/"
+    },
+    {
+      "name": "Breeze RV Resort (25824 County 89, Eagle Lake)",
+      "why": "Campendium lists dump stations. The resort's own amenities page doesn't mention one.",
+      "official_url": "https://www.sceniclodging.com/home/breeze-resort/amenities/"
+    },
+    {
+      "name": "Spruce Hill Campgrounds (17404 Driftwood Lane, Park Rapids)",
+      "why": "Directories and a 2018 camper review mention a dump station. We couldn't find a website for the campground.",
+      "official_url": "unknown"
+    },
+    {
+      "name": "City of Park Rapids \"municipal\" dump",
+      "why": "One booking site's guide says there's a municipal dump in town. We couldn't find any RV dump on the City of Park Rapids website, including its parks pages.",
+      "official_url": "https://www.ci.park-rapids.mn.us/departments/parks_recreation/index.php"
+    }
+  ],
+  "leads_checked": "2026-12-04"
+}

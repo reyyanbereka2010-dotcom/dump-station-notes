@@ -71,3 +71,8 @@
 - build.py: an unverified lead whose `official_url` isn't an http(s) URL now renders "no official page found" instead of a broken link.
 - build.py fix: the "checked" date next to unverified leads used the newest `last_verified` across the whole site, so every rebuild re-stamped older cities' leads with the latest date. It now uses the city's optional `leads_checked` field, or else the earliest `last_verified` among that city's stations (the date the city was researched). Older pages now show their real research dates again.
 - Minnesota state intro mentions Brainerd; Brainerd page links to Minneapolis as a nearby page.
+
+## 2026-12-04 (nightly, ~11 PM CST run)
+- Re-check: no station qualified. No record states an open/close date falling between 2026-12-03 and 2026-12-04 (Crow Wing State Park's December 5–9 closure hasn't started; other seasonal dates on file were already in effect when last read), and every record was verified 2026-11-18 to 2026-12-03, so none is near 6 months old. No records changed.
+- Added Park Rapids, MN: 2 stations (2 verified current, 0 old listing, 6 leads). Both are Minnesota DNR stations in Itasca State Park (23 mi north on US 71), for registered overnight guests, fee not posted: the winter dump-only station on the Pine Ridge Campground winter access road (open_campers_only) and the seasonal Bear Paw Campground dump-and-fill (typically mid-May to mid-October; closed_for_season). Leads: Bolton Bay, Vagabond Village (bot-check page), Big Pines RV Resort, Breeze RV Resort, Spruce Hill Campgrounds (no website), and a "municipal" dump that the City of Park Rapids site doesn't mention.
+- Minnesota state intro mentions Park Rapids/Itasca; Brainerd and Park Rapids link to each other as nearby pages.

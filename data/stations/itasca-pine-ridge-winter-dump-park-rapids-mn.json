@@ -1,0 +1,32 @@
+{
+  "id": "itasca-pine-ridge-winter-dump-park-rapids-mn",
+  "name": "Itasca State Park winter dump station, Pine Ridge Campground access road (Minnesota DNR)",
+  "city_page": "park-rapids-mn",
+  "locality": "Itasca State Park, about 23 miles north of Park Rapids",
+  "state": "MN",
+  "address": "36750 Main Park Drive, Park Rapids, MN 56470 (park address; south entrance is 23 miles north of Park Rapids on US 71)",
+  "coords": null,
+  "phone": "218-699-7251 (park, per DNR)",
+  "fee": {
+    "status": "unknown",
+    "text": "DNR doesn't post a dump fee; the station is for registered overnight guests"
+  },
+  "access": "campers_only",
+  "potable_water": "unknown",
+  "season_hours": "DNR describes this as a dump-only station for winter season use, on the winter access road into Pine Ridge Campground (the campground that stays open year-round with a limited number of electric sites). DNR says campers could fill water from a spigot on the green shed by campsite 141 through November; no water is listed for December. Hours not posted.",
+  "status": "open_campers_only",
+  "operator_type": "state park campground (Minnesota DNR)",
+  "notes": "Minnesota DNR says the park's dump stations are available to registered overnight guests. In the off-season, the dump-only station is on the winter access road into Pine Ridge Campground. DNR doesn't post a fee, and doesn't publish a live status for the dump; this is the station DNR lists for winter use.",
+  "source_url": "https://www.dnr.state.mn.us/state-parks/park.html?id=spk00181",
+  "additional_sources": [
+    {
+      "url": "https://maps.dnr.state.mn.us/cgi-bin/compass/feature_detail.cgi?id=spk00181",
+      "confirms": "DNR data feed behind the park page: dump station locations (Bear Paw seasonal, Pine Ridge winter access road), registered-overnight-guest rule, season wording, park address and phone"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-12-04",
+  "evidence": [
+    "evidence/itasca-pine-ridge-winter-dump-park-rapids-mn.txt"
+  ]
+}

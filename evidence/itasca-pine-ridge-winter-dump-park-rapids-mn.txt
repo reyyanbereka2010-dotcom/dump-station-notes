@@ -1,0 +1,22 @@
+url: https://www.dnr.state.mn.us/state-parks/park.html?id=spk00181
+fetched: 2026-12-04 23:00 CST (curl), HTTP 200
+sha256_raw_html: 83dd13e96ac2bc90
+note: the park page renders its content from the DNR data feed below (page script calls feature_detail.cgi?callback=? with id=spk00181). Excerpts are from that feed.
+
+url: https://maps.dnr.state.mn.us/cgi-bin/compass/feature_detail.cgi?callback=foo&id=spk00181
+fetched: 2026-12-04 22:59 CST (curl)
+sha256_raw: 76fd42ba06f16d9f
+--- excerpts (verbatim field values)
+  name: "Itasca State Park"
+  nearest_town: "Park Rapids"
+  overnight_facilities.sanitation: type "Dump Station", notes "Seasonal dump station is in the Bear Paw Campground. Off-season dump station is on the winter access road into Pine Ridge Campground."
+  seasonal_update.dump_station: "Available for registered overnight guests. A seasonal dump-and-fill station is located in Bear Paw Campground. It is open when weather conditions allow, typically early/mid-May to early/mid-October. A dump-only station is located along the winter access road to Pine Ridge Campground for winter season use. Water for filling is located on the side of the green shed next to campsite 141 through November."
+  seasonal_update.campgrounds: "Pine Ridge Campground is open year-round. It has 104 electric and 50 non-electric drive-in campsites that are open seasonally (May-November). A limited number of electric drive-in campsites remain open year-round."
+  overnight_facilities.camping: "Several electric sites are open for winter camping in the Pine Ridge Campground."
+  overnight_facilities.camping: type "RV Length Limit", qualifier "60 feet", notes "Length is measured from front of tow vehicle to rear of vehicle being towed."
+  seasonal_update.drinking_water: "Campgrounds. Seasonal water spigots are located throughout the campgrounds. *Through November, campers can get water from a spigot located on the green shed next to campsite 141."
+  contact.address: "36750 Main Park Drive<br /> Park Rapids, MN 56470"; contact.phone: "218-699-7251"; contact.hours: "Jacob V. Brower Visitor Center, 8 a.m. to 6 p.m."
+  directions: "South entrance to the park is 23 miles north of Park Rapids on U.S. Highway 71."
+  notes: "The visitor center is open and staffed year-round. Explore the nature store and exhibits, purchase a vehicle permit, and get information to help plan your day at the park." ... "Service desk, nature store, and exhibits: Open daily, 8 a.m. - 6 p.m."
+  alert (Updated November 20, 2026): "A deer management hunts will take place at the park November 28-December 13 (muzzleloader season). The park will remain open to non-hunters." ... "We recommend wearing blaze orange or other brightly colored clothing while hiking."
+--- notes: no dump fee posted -> fee unknown. Access stated: registered overnight guests -> campers_only. No statement that water at the dump is potable (winter station is dump-only; fill spigot listed through November only) -> potable_water unknown. No live open/closed status for the winter dump; status open_campers_only reflects DNR's "for winter season use" wording. GPS in directions is the park entrance, not the dump -> coords null.

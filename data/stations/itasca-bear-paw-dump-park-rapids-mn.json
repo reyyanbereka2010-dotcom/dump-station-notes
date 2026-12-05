@@ -1,0 +1,32 @@
+{
+  "id": "itasca-bear-paw-dump-park-rapids-mn",
+  "name": "Itasca State Park dump-and-fill station, Bear Paw Campground (Minnesota DNR)",
+  "city_page": "park-rapids-mn",
+  "locality": "Itasca State Park, about 23 miles north of Park Rapids",
+  "state": "MN",
+  "address": "36750 Main Park Drive, Park Rapids, MN 56470 (park address; south entrance is 23 miles north of Park Rapids on US 71)",
+  "coords": null,
+  "phone": "218-699-7251 (park, per DNR)",
+  "fee": {
+    "status": "unknown",
+    "text": "DNR doesn't post a dump fee; the station is for registered overnight guests"
+  },
+  "access": "campers_only",
+  "potable_water": "unknown",
+  "season_hours": "Seasonal: DNR says it opens when weather allows, typically early/mid-May to early/mid-October. Bear Paw Campground itself is open May–October.",
+  "status": "closed_for_season",
+  "operator_type": "state park campground (Minnesota DNR)",
+  "notes": "DNR lists a seasonal dump-and-fill station in Bear Paw Campground, for registered overnight guests. We marked it closed for the season because December is outside both the station's typical season and Bear Paw's May–October campground season. DNR doesn't say whether the fill water is drinking water, or what the dump costs.",
+  "source_url": "https://www.dnr.state.mn.us/state-parks/park.html?id=spk00181",
+  "additional_sources": [
+    {
+      "url": "https://maps.dnr.state.mn.us/cgi-bin/compass/feature_detail.cgi?id=spk00181",
+      "confirms": "DNR data feed behind the park page: dump station locations (Bear Paw seasonal, Pine Ridge winter access road), registered-overnight-guest rule, season wording, park address and phone"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-12-04",
+  "evidence": [
+    "evidence/itasca-bear-paw-dump-park-rapids-mn.txt"
+  ]
+}

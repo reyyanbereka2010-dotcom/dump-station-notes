@@ -3,11 +3,12 @@
   "slug": "minnesota",
   "name": "Minnesota",
   "intro": [
-    "Minneapolis is where I-94 and I-35W meet, and most of its RV dumps are at suburban park campgrounds that close for the winter. The one year-round option we could confirm is a free city dump in Lakeville on the south side of the metro. MnDOT says Minnesota rest areas don't have dump stations. Up north in the lakes country, Brainerd's dumps are all at seasonal campgrounds.",
+    "Minneapolis is where I-94 and I-35W meet, and most of its RV dumps are at suburban park campgrounds that close for the winter. The one year-round option we could confirm is a free city dump in Lakeville on the south side of the metro. MnDOT says Minnesota rest areas don't have dump stations. Up north in the lakes country, Brainerd's dumps are all at seasonal campgrounds, and near Park Rapids the confirmed dumps are inside Itasca State Park, where DNR lists a winter dump for registered campers.",
     "On this site, a station only shows a fee, access rule or season when we read it on the operator's own page or an official agency page. Anything we couldn't confirm is marked unknown."
   ],
   "cities": [
     "minneapolis-mn",
-    "brainerd-mn"
+    "brainerd-mn",
+    "park-rapids-mn"
   ]
 }
