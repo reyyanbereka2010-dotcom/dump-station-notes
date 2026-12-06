@@ -1,0 +1,38 @@
+{
+  "id": "moose-lake-city-campground-moose-lake-mn",
+  "name": "Moose Lake City Campground dump station (City of Moose Lake)",
+  "city_page": "moose-lake-mn",
+  "locality": "Moose Lake (city campground on Moosehead Lake)",
+  "state": "MN",
+  "address": "1 Coulliard Lane, Moose Lake, MN 55767 (campground, per the city's booking site)",
+  "coords": null,
+  "phone": "(218) 485-4761 (campground, per the city's booking site)",
+  "fee": {
+    "status": "paid",
+    "text": "$5 per dump on the city's 2025 fee schedule; the 2026 schedule no longer lists a dump fee, so the current price isn't posted"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Not posted for the dump. The campground's online bookings for 2027 open January 1, 2027.",
+  "status": "unconfirmed_old_listing",
+  "operator_type": "city campground (City of Moose Lake)",
+  "notes": "The only official mention we found is a \"sanitary dump\" fee on the City of Moose Lake's 2025 fee schedule. The city's 2026 fee schedule lists campsite rates but drops the dump line, and the city's campground booking page doesn't mention a dump, so we couldn't confirm it's still offered or what it costs. The city doesn't say whether non-campers may use it. Call the campground before relying on it.",
+  "source_url": "https://www.cityofmooselake.gov/DocumentCenter/View/1627/2025-Fee-Schedule-Final",
+  "additional_sources": [
+    {
+      "url": "https://www.cityofmooselake.gov/388/Fee-Schedule",
+      "confirms": "2026 fee schedule: campsite rates listed, no dump fee line"
+    },
+    {
+      "url": "https://www.campspot.com/book/moose-lake-park",
+      "confirms": "city's own campground booking site (linked from cityofmooselake.gov): address, phone, 2027 bookings open January 1, 2027"
+    }
+  ],
+  "source_published": "2025-01-10",
+  "last_verified": "2026-12-05",
+  "evidence": [
+    "evidence/moose-lake-city-campground-moose-lake-mn.txt",
+    "evidence/moose-lake-2025-fee-schedule.pdf",
+    "evidence/moose-lake-2026-fee-schedule.pdf"
+  ]
+}

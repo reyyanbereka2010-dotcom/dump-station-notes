@@ -1,0 +1,18 @@
+station: red-fox-campground-moose-lake-mn (Red Fox Campground & RV Park, private)
+
+url: https://www.redfoxcampgroundandrv.com/info.html
+fetched: 2026-12-05 22:56 CST (curl), HTTP 200; sha256: 62fd6c181455aba3
+--- excerpts
+  "Things we have to offer:"
+  "Sanitary dump station-Pumping service available"
+  "Next to State Park that offers swimming, boating, canoeing and fishing"
+  "Red Fox Campground & RV Park - 1000 Park Place Drive - Moose Lake, MN 55767 - 218 -485-0341 - redfoxcampground@gmail.com"
+
+url: https://www.redfoxcampgroundandrv.com/
+fetched: 2026-12-05 22:56 CST (curl), HTTP 200; sha256: 74401fd6d9f20eb2 (the plain http:// URL returned HTTP 500 at 22:54 CST)
+--- excerpts
+  "Operating season through October 16th, 2022!"
+  "2023 Seasonal Sites Available Now!"
+  "we have direct access from the campgrounds to miles of ATV, hiking and biking trails via the Soo Line and Willard Munger Trails!!"
+
+--- notes: the operator's own site lists a sanitary dump station, but its newest dated content is the 2022 season notice, so the site looks unmaintained since 2022 -> status unconfirmed_old_listing, source_published 2022 (season notice). No dump fee, no rule on non-camper use, no potable-water statement -> fee unknown, access unknown, potable_water unknown. Explore Minnesota (2019/2020 dates) and The Dyrt list a dump too; directories, not used. No coordinates used.

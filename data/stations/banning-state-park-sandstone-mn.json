@@ -1,0 +1,32 @@
+{
+  "id": "banning-state-park-sandstone-mn",
+  "name": "Banning State Park dump station (Minnesota DNR)",
+  "city_page": "moose-lake-mn",
+  "locality": "Sandstone (Banning State Park, off I-35 Exit 195)",
+  "state": "MN",
+  "address": "Off I-35 Exit 195 near Sandstone, MN (DNR lists P.O. Box 643, Sandstone, MN 55072)",
+  "coords": null,
+  "phone": "320-216-3910 (park)",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Closed for a park construction project: DNR says the dump stays closed through the 2027 camping season and is expected to reopen in May 2028.",
+  "status": "closed_for_season",
+  "operator_type": "state park campground (Minnesota DNR)",
+  "notes": "Minnesota DNR lists a dump station at Banning State Park, but the park is closed for an extensive construction project. DNR's park entry (updated November 9, 2026) says the dump and campground are expected to reopen in May 2028. Moose Lake State Park's page still says Banning's dump reopens in May 2027; we show the date from Banning's own entry.",
+  "source_url": "https://www.dnr.state.mn.us/state-parks/park.html?id=spk00103",
+  "additional_sources": [
+    {
+      "url": "https://maps.dnr.state.mn.us/cgi-bin/compass/feature_detail.cgi?id=spk00103",
+      "confirms": "DNR data feed behind the park page: dump station listed; closed through the 2027 season, expected to reopen May 2028; park closed for construction"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-12-05",
+  "evidence": [
+    "evidence/banning-state-park-sandstone-mn.txt"
+  ]
+}

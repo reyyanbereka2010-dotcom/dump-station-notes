@@ -1,0 +1,32 @@
+{
+  "id": "red-fox-campground-moose-lake-mn",
+  "name": "Red Fox Campground & RV Park",
+  "city_page": "moose-lake-mn",
+  "locality": "Moose Lake",
+  "state": "MN",
+  "address": "1000 Park Place Drive, Moose Lake, MN 55767",
+  "coords": null,
+  "phone": "218-485-0341",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Not posted for the dump. The newest season on the campground's homepage is 2022 (open through October 16, 2022).",
+  "status": "unconfirmed_old_listing",
+  "operator_type": "private campground",
+  "notes": "The campground's own website lists a sanitary dump station with pumping service available. The site's newest dated notice is for the 2022 season, so it may not be current. No fee or rule for non-campers is posted. Call ahead.",
+  "source_url": "https://www.redfoxcampgroundandrv.com/info.html",
+  "additional_sources": [
+    {
+      "url": "https://www.redfoxcampgroundandrv.com/",
+      "confirms": "homepage season notice: operating through October 16, 2022 (newest date on the site)"
+    }
+  ],
+  "source_published": "2022 (newest season date on the operator's site)",
+  "last_verified": "2026-12-05",
+  "evidence": [
+    "evidence/red-fox-campground-moose-lake-mn.txt"
+  ]
+}

@@ -1,0 +1,26 @@
+station: jay-cooke-state-park-carlton-mn (Jay Cooke State Park, Minnesota DNR)
+
+url: https://www.dnr.state.mn.us/state-parks/park.html?id=spk00187
+note: the park page renders its content from the DNR data feed below (same page script as other DNR park pages). Excerpts are from that feed.
+
+url: https://maps.dnr.state.mn.us/cgi-bin/compass/feature_detail.cgi?callback=foo&id=spk00187
+fetched: 2026-12-05 22:54 CST (curl); sha256_raw: 9264fe39e5cf9892
+--- excerpts (verbatim field values)
+  name: "Jay Cooke State Park"; nearest_town: "Carlton"
+  overnight_facilities.sanitation: type "Dump Station", qualifier "Seasonal"
+  seasonal_update.dump_station: "Trailer and RV dump station are closed until early May, 2027."
+  alert (Updated November 29, 2026): "Trailer/RV dump station/water fill-up station is open through November 8th. We will shut it off for the season on November 9th and open up in early May."
+  alert: "Jay Cooke State Park will be partially closed Dec. 5-9 for a muzzleloader hunt ... The swinging bridge, campground, office area, River Inn area and the Munger Trail will remain accessible to visitors. ... Hiking trails throughout the park will be closed."
+  alert: "The park office and gift store will be closed Tuesday December 8 and Wednesday December 9 for inventory. ... All needed vehicle permits or camping will need to be purchased online."
+  alert: "The nearest drinking water faucet is a frost-free faucet between the Shale, Gabbro and Agate cabins in the campground. There's also a frost-free faucet in front of the River Inn."
+  seasonal_update.campgrounds: "Camping is available year-round. The park has 81 campsites, including electric sites. ..."
+  seasonal_update.rvs: "Most sites will not accommodate very large rigs. ... Site 46 is the only pull through site in the campground."
+  directions: "From the town of Carlton go three miles east on State Highway 210 to use the west park entrance."
+  contact.address: "780 Highway 210<br /> Carlton, MN 55718"; contact.phone: "218-673-7000"
+
+url: https://maps.dnr.state.mn.us/cgi-bin/compass/feature_detail.cgi?callback=foo&id=spk00239 (Moose Lake State Park)
+fetched: 2026-12-05 22:54 CST (curl); sha256_raw: 1ec06ea10cd595dd
+--- excerpt
+  seasonal_update.dump_station: "NO DUMP STATION IN THE PARK. Jay Cooke and Banning State Parks have dumping stations. Banning State Park and Jay Cooke State Park dump stations but CLOSED for winter until May 2027."
+
+--- notes: no dump fee and no statement on non-camper use -> fee unknown, access unknown. The station is described as a dump/"water fill-up station" but never as potable/drinking water at the dump -> potable_water unknown. No coordinates used.

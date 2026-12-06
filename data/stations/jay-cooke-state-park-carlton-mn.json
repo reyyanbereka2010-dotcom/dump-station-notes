@@ -1,0 +1,36 @@
+{
+  "id": "jay-cooke-state-park-carlton-mn",
+  "name": "Jay Cooke State Park dump station (Minnesota DNR)",
+  "city_page": "moose-lake-mn",
+  "locality": "East of Carlton (Jay Cooke State Park campground)",
+  "state": "MN",
+  "address": "780 Highway 210, Carlton, MN 55718 (park address)",
+  "coords": null,
+  "phone": "218-673-7000 (park office)",
+  "fee": {
+    "status": "unknown",
+    "text": "DNR doesn't post a dump fee; a state park vehicle permit is required to enter the park"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Seasonal. DNR says the dump and water fill were shut off for the season on November 9, 2026 and are closed until early May 2027. The campground itself stays open year-round with some plowed winter sites.",
+  "status": "closed_for_season",
+  "operator_type": "state park campground (Minnesota DNR)",
+  "notes": "Minnesota DNR lists a seasonal trailer/RV dump and water fill station at Jay Cooke State Park, three miles east of Carlton on Highway 210. It's closed until early May 2027. DNR doesn't say whether non-campers may use it or what it costs. Moose Lake State Park's own page points RVers here because Moose Lake State Park has no dump.",
+  "source_url": "https://www.dnr.state.mn.us/state-parks/park.html?id=spk00187",
+  "additional_sources": [
+    {
+      "url": "https://maps.dnr.state.mn.us/cgi-bin/compass/feature_detail.cgi?id=spk00187",
+      "confirms": "DNR data feed behind the park page: dump listed as Seasonal; closed until early May 2027; shut off November 9"
+    },
+    {
+      "url": "https://maps.dnr.state.mn.us/cgi-bin/compass/feature_detail.cgi?id=spk00239",
+      "confirms": "Moose Lake State Park has no dump station and names Jay Cooke and Banning as the dump stations"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-12-05",
+  "evidence": [
+    "evidence/jay-cooke-state-park-carlton-mn.txt"
+  ]
+}

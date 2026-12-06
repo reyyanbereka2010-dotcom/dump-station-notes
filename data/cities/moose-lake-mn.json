@@ -1,0 +1,35 @@
+{
+  "slug": "moose-lake-mn",
+  "name": "Moose Lake",
+  "state": "MN",
+  "state_slug": "minnesota",
+  "title": "RV Dump Stations in Moose Lake, MN – Verified Dec 2026",
+  "description": "RV dump stations near Moose Lake, MN on I-35, checked on city, operator and Minnesota DNR pages in December 2026: two in-town campground dumps from older listings, plus Jay Cooke and Banning state parks (both closed).",
+  "intro": [
+    "Moose Lake sits at I-35 Exit 214, between the Twin Cities and Duluth, and none of its RV dumps is one we could confirm as open right now. Minnesota DNR says Moose Lake State Park, just east of the exit, has no dump station at all.",
+    "In town, the city campground and Red Fox Campground both list a dump, but only on older pages: the city's 2025 fee schedule and a Red Fox website last updated for the 2022 season. The state park dumps DNR points RVers to are closed: Jay Cooke, east of Carlton, until early May 2027, and Banning, at I-35 Exit 195 near Sandstone, until an expected May 2028 because of construction."
+  ],
+  "tips": [
+    "In winter, plan to dump before heading north from the Twin Cities. Our Minneapolis page has Lakeville's free year-round city dump, the only year-round option we've confirmed on this stretch of I-35.",
+    "The city campground's $5 dump fee comes from the 2025 fee schedule. The 2026 schedule doesn't list a dump fee at all, so call the campground at (218) 485-4761 before counting on it.",
+    "Jay Cooke's campground stays open in winter with some plowed sites, but its dump and fill station stay off until early May. Most of its sites suit smaller rigs; DNR says site 46 is the only pull-through.",
+    "Banning State Park is closed for construction, and DNR expects its dump to reopen in May 2028. Moose Lake State Park's page still gives May 2027, so trust Banning's own listing."
+  ],
+  "nearby": [
+    "minneapolis-mn",
+    "brainerd-mn"
+  ],
+  "unverified_leads": [
+    {
+      "name": "Kwik Trip #166 (4694 Opportunity Dr, I-35 Exit 214)",
+      "why": "A truck stop directory lists a dump station. Kwik Trip's own store page and its 2026 truck-friendly store list don't mention one.",
+      "official_url": "https://www.kwiktrip.com/locator/store?id=166"
+    },
+    {
+      "name": "Willow River Campground (General C.C. Andrews State Forest, Willow River)",
+      "why": "A camping directory lists a sewage dump. DNR's campground and state forest maps describe limited amenities, open May 1–October 31, and don't mention a dump.",
+      "official_url": "https://files.dnr.state.mn.us/maps/state_forests/cmp00018.pdf"
+    }
+  ],
+  "leads_checked": "2026-12-05"
+}

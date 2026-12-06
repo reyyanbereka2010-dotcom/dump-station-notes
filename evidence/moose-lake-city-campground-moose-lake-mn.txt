@@ -1,0 +1,37 @@
+station: moose-lake-city-campground-moose-lake-mn (Moose Lake City Campground, City of Moose Lake)
+
+url: https://www.cityofmooselake.gov/DocumentCenter/View/1627/2025-Fee-Schedule-Final
+(same document as the old https://www.cityofmooselake.net/DocumentCenter/View/1627/2025-Fee-Schedule-Final link; the city site moved from .net to .gov)
+fetched: 2026-12-05 22:56 CST (curl), HTTP 200, application/pdf; sha256_raw_pdf: e02c629c5e3f6271; PDF CreationDate 2025-01-10
+copy: evidence/moose-lake-2025-fee-schedule.pdf
+--- excerpts
+  "2025 City of Moose Lake Fee Schedule"
+  "Campground Fees   Water/Electric   Lakeside   w/Sewer"
+  "Daily   $ 40.00   $ 50.00   $ 50.00"
+  "Sanitary Dump per Occurance   $ 5.00"
+
+url: https://www.cityofmooselake.gov/388/Fee-Schedule  (302 -> /DocumentCenter/View/2154/2026-Fee-Schedule)
+fetched: 2026-12-05 22:55 CST (curl), HTTP 200, application/pdf; sha256_raw_pdf: 1dd383eb1949643c; PDF CreationDate 2025-12-01
+copy: evidence/moose-lake-2026-fee-schedule.pdf
+--- excerpts
+  "2026 City of Moose Lake Fee Schedule"
+  "RV Camping – Water & Electric per Night (Plus Tax)   $ 50.00"
+  "RV Camping – Lakeside per Night (Plus Tax)   $ 60.00"
+  "RV Camping – Water, Electric & Sewer per Night (Plus Tax)   $ 60.00"
+  "Boondocking per Night (Plus Tax)   $ 30.00"
+  -> the 2026 schedule has NO sanitary dump line ('dump' and 'sanit' hit 0 times in the text).
+
+url: https://www.cityofmooselake.gov/387/City-Campground (and /386/Make-a-Campground-Reservation) -> city's Campspot booking site https://www.campspot.com/book/moose-lake-park
+fetched: 2026-12-05 22:55 CST (curl), HTTP 200; sha256 e2f68288f3aca873
+--- excerpts
+  "Online Bookings for 2027 will begin at 12:00 a.m. on January 1, 2027."
+  "1 Coulliard Lane, Moose Lake, MN 55767 Email: mlcampground@ci.mooselake.mn.us Phone: (218) 485-4761"
+  "City of Moose Lake, a Minnesota Governmental Entity d/b/a Moose Lake City Campground"
+  'dump' hits 0 on this page.
+
+not used as a source (context only):
+  - Campground rules PDF "Updated 2.24.2021" (cityofmooselake.net/DocumentCenter/View/893/...) said: "Please use the provided dump station located across from the office." That document now returns HTTP 404 on both the .net and .gov domains (checked 2026-12-05 22:54-22:56 CST); text seen only in a search-engine snippet, so not relied on.
+  - Campspot's marketplace listing (campspot.com/park/moose-lake-city-campground, fetched 22:56 CST, sha256 378c24bcf6656314) shows "Dump Station" under Park Features. Third-party marketplace, not used as a source (same rule as prior runs).
+  - Explore Minnesota / Good Sam list a "Sanitary dump station". Directories, not used.
+
+--- notes: the only official statement of the dump found is the city's 2025 fee schedule ($5 per occurrence); the current 2026 schedule omits it, so status = unconfirmed_old_listing with source_published 2025-01-10. Fee status paid ($5 in 2025, current fee unknown). Whether non-campers may use it: not stated -> access unknown. Potable water not stated -> unknown. No season stated on city pages for the dump; the campground's 2027 online bookings open January 1, 2027. Address/phone from the city's booking site. No coordinates used.

@@ -1,0 +1,17 @@
+station: banning-state-park-sandstone-mn (Banning State Park, Minnesota DNR)
+
+url: https://www.dnr.state.mn.us/state-parks/park.html?id=spk00103
+note: the park page renders its content from the DNR data feed below. Excerpts are from that feed.
+
+url: https://maps.dnr.state.mn.us/cgi-bin/compass/feature_detail.cgi?callback=foo&id=spk00103
+fetched: 2026-12-05 22:54 CST (curl); sha256_raw: ddf6181763d80576
+--- excerpts (verbatim field values)
+  name: "Banning State Park"; nearest_town: "Sandstone"
+  overnight_facilities.sanitation: type "Dump Station"
+  seasonal_update.dump_station: "Closed through the 2027 camping season and expected to reopen in May 2028."
+  seasonal_update.campgrounds: "Campground is closed now through the 2027 camping season and is expected reopen in May 2028."
+  alert (Updated Nov. 9, 2026): "Banning State Park is closed for an extensive construction project. The park is planned to reopen in October 2027." ... "All park amenities will be closed except the following: ... Willow River state forest campground, located in General C.C. Andrews State Forest (open seasonally May 1-Oct. 31)"
+  directions: "The park is located is off I-35, Exit #195. Follow signs to the park."
+  contact.address: "P.O. Box 643<br /> Sandstone, MN 55072"; contact.phone: "320-216-3910"; contact.hours: "Closed during construction"
+
+--- notes: the dump is closed for a construction project until an expected May 2028 reopening; recorded as closed_for_season (closest status) with the dates in season_hours/notes. Moose Lake State Park's feed (spk00239, see jay-cooke evidence) still says Banning's dump is "CLOSED for winter until May 2027"; Banning's own entry, updated more recently, says May 2028, and that is what we show. No fee, access or potable-water statement -> unknown. No street address for the park in the feed (P.O. box only); no coordinates used.
