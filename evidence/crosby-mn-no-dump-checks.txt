@@ -1,0 +1,24 @@
+city: crosby-mn — official pages that say there is NO dump (used for intro/tips and leads)
+
+url: https://www.cityofcrosby.com/index.asp?SEC=A006F880-19E1-4EA5-8A60-07AA22B91DD2 (City of Crosby, Crosby Memorial Park - Camping)
+fetched: 2026-12-09 22:53 CST (curl), HTTP 200; sha256: bd63551bf0a52624
+--- excerpts
+  "The 2026 Camping Season will run from May 8th to October 11th."
+  "None of our campsites are pull-through."
+  "We do NOT provide RV dump services."
+
+url: https://www.cityofcrosby.com/
+fetched: 2026-12-09 22:53 CST (curl), HTTP 200; sha256: 8deadfda94b9e762
+--- excerpts
+  "CROSBY MEMORIAL CAMPGROUND" "The campground will be closed beginning October 12, 2026, until the 2027 season."
+  "Reservations open for the 2027 year on January 5th, 2027."
+
+url: https://maps.dnr.state.mn.us/cgi-bin/compass/feature_detail.cgi?callback=foo&id=sra00302 (data feed behind https://www.dnr.state.mn.us/state_parks/park.html?id=sra00302, Cuyuna Country State Recreation Area)
+fetched: 2026-12-09 22:53 CST (curl), HTTP 200
+--- excerpts (verbatim field values)
+  overnight_facilities.sanitation: type "Dump Station", qualifier "No dump or fill station at this park", notes "Portsmouth Campground does not have a dump station, water fill station, water hook-ups or sewer hook-ups for RVs. The nearest dump station is in Lum Park in Brainerd."
+  seasonal_update.campgrounds: "Portsmouth Campground will close for the season on October 31st, 2026. ..."
+  seasonal_update.water: "... Water fill-up for RVs is not available."
+  contact.address: "307 3rd Street<br /> Ironton, MN 56455"; contact.phone: "218-772-3690"
+
+--- notes: directories (rvdumpspots.com, rvdumpstationfinder.com, Good Sam) list a $25 dump at Crosby Memorial Park; the city says it provides no RV dump services. RVezy claims a free public dump at Cuyuna SRA; DNR says the park has none. Both kept as leads with the official denial.

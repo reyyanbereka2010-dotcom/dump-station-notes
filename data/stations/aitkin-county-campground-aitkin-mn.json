@@ -1,0 +1,36 @@
+{
+  "id": "aitkin-county-campground-aitkin-mn",
+  "name": "Aitkin Campground dump station (Aitkin County)",
+  "city_page": "crosby-mn",
+  "locality": "Aitkin (on the Mississippi River, east of Crosby)",
+  "state": "MN",
+  "address": "814 4th Ave NW, Aitkin, MN",
+  "coords": {
+    "lat": 46.5414,
+    "lon": -93.7119,
+    "source": "Aitkin County campground page (46°32'29\"N 93°42'43\"W)"
+  },
+  "phone": "218-927-7364 (Aitkin County Land Department, Mon–Fri 8am–4:30pm)",
+  "fee": {
+    "status": "paid",
+    "text": "$5 per the county's campground page"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Not posted. The county's reservation page showed the campground as closed to new reservations on December 9, 2026.",
+  "status": "listed_current",
+  "operator_type": "county campground (Aitkin County Land Department)",
+  "notes": "Aitkin County's page lists an RV dump station at its 9-site campground on the Mississippi River, walking distance from downtown Aitkin, and prices the dump at $5. It doesn't post a season or say whether non-campers may use it, and the county's reservation system wasn't taking new bookings when we checked, so call the Land Department in winter.",
+  "source_url": "https://www.co.aitkin.mn.us/departments/land/land-campground-aitkin.php",
+  "additional_sources": [
+    {
+      "url": "https://mn-co-aitkin-parks.onegov.rtvision.com/dashboard.php?permit=1",
+      "confirms": "county reservation system lists the RV dump station among the campground amenities; closed to new reservations on 2026-12-09"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-12-09",
+  "evidence": [
+    "evidence/aitkin-county-campground-aitkin-mn.txt"
+  ]
+}

@@ -1,0 +1,23 @@
+station: camp-holiday-resort-deerwood-mn (Camp Holiday Resort & Campground, private)
+
+url: https://campholiday.com/camping/
+fetched: 2026-12-09 22:54 CST (curl), HTTP 200; sha256: b43998e896fd800a
+--- excerpts
+  "Camp Holiday offers full hookups, water & electric, primitive tent sites and seasonal sites in a resort with beaches, docks, a game room, Wi-Fi, playgrounds and much more."
+  "2026 Rates" ... "High Season 6/8/26 – 9/3/26" ... "Low Season 5/1/26, 5/22/26 May 25 – 6/7/26 9/7/26 – 10/4/26"
+  "Per Additional Rates" ... "Dump Station No Charge"
+  "Please note: Prices are subject to change without notice."
+  "27406 Round Lake Road Deerwood, MN 56444" ... "Phone: 218-678-2495"
+
+url: https://campholiday.com/amenities/
+fetched: 2026-12-09 22:54 CST (curl), HTTP 200; sha256: cae7358f32b9742a
+--- excerpts
+  "The Grounds Amenities:" ... "Dump Station"
+
+url: https://campholiday.com/
+fetched: 2026-12-09 22:54 CST (curl), HTTP 200; sha256: a50a5ee11a985f4e
+--- excerpts
+  "Open and ready for adventure in Deerwood, Minnesota!"
+  "Camp Holiday is nestled on the shores of Turtle Lake, offering 12 Cabins, ... 40 Campsites with six sites right on the lake, ..."
+
+--- notes: operator's own site lists a dump station at no charge, in the campsite "Per Additional Rates" table; it doesn't say whether non-guests may use it -> fee free (as listed), access unknown. No potable/drinking water statement at the dump -> potable_water unknown. 2026 campsite rate seasons run May 1 to October 4, 2026; no dump season or winter status posted -> status seasonal. Directories (rvdumpstations.cc, Good Sam) list a dump too; not used. No coordinates used.

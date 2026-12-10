@@ -1,0 +1,15 @@
+station: cuyuna-mountain-bike-campground-cuyuna-mn (Cuyuna Mountain Bike Campground, City of Cuyuna)
+
+url: https://www.ci.cuyuna.mn.us/campground
+fetched: 2026-12-09 22:53 CST (curl), HTTP 200; sha256: 819825464b6254ec
+--- excerpts
+  "Cuyuna Mountain Bike Campground"
+  "We service the Brainerd Lakes area with nearby cities such as Crosby, Ironton, Brainerd, Aitkin, Deerwood, and more."
+  "campground reservations are open for the 2026 season (May 8–Oct 19)"
+  "Nestled just south of downtown Cuyuna, our campground and camping amenities are central to the world-class Cuyuna Lakes State Trail ."
+  "In addition to a pavilion, playground, and mountain bike pump track, we have six RV campsites and six tenting sites available. Each RV campsite has electrical hook ups while a restroom, shower, city water, and dump station are available in the park."
+  "Health Dept. regulations state that there will be no washing of dishes or clothing in the restrooms or at the dump station."
+  "State Law, there will be no dumping of Black Water or Grey Water except at a Legal compiling DUMP STATION."
+  footer: "City of Cuyuna, MN"
+
+--- notes: official city page confirms a dump station in the campground park. No dump fee, no statement on non-camper use -> fee unknown, access unknown. "city water" is not described as potable/drinking water at the dump -> potable_water unknown. The 2026 season stated is May 8–Oct 19 (ended before this check); no winter/off-season status for the dump is posted -> status seasonal. No street address or phone on this page (cuyuna.com, a tourism site, gives 24628 Tripp Ave; not used). No coordinates used.

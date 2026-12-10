@@ -1,0 +1,21 @@
+station: aitkin-county-campground-aitkin-mn (Aitkin Campground, Aitkin County Land Department)
+
+url: https://www.co.aitkin.mn.us/departments/land/land-campground-aitkin.php
+(page's canonical/self link: https://www.aitkincountymn.gov/departments/land/land-campground-aitkin.php)
+fetched: 2026-12-09 22:53 CST (curl), HTTP 200; sha256: 4e020c28a1a2079c
+--- excerpts
+  "Land Department" ... "Hours: M-F | 8:00 AM to 4:30 PM" ... "Phone: 218-927-7364"
+  "Aitkin Campground"
+  "Located on the Mississippi River within walking distance of downtown Aitkin. There are 9 campsites (2 drive through) with electrical hookups (50/30/20 amp service), flush toilets, showers, drinking water, picnic tables, boat access to the Mississippi River, and an RV dump station."
+  "Camping: $30.00 per night per site. RV dump station is $5.00."
+  "Address: 814 4th Ave NW, Aitkin, MN"
+  "GPS: 46°32'29\"N 93°42'43\"W"
+
+url: https://mn-co-aitkin-parks.onegov.rtvision.com/dashboard.php?permit=1 (Aitkin County Parks reservation system)
+fetched: 2026-12-09 22:53 CST (curl), HTTP 200; sha256: c014aa550b45afee
+--- excerpts
+  "Aitkin Campground in Aitkin, MN on the Mississippi River."
+  "Amenities; walking distance to Aitkin, walking path along the river, boat access, electric at each site, fire pits, picnic tables, RV dump station, shower house, flush toilets, drinking water."
+  "Closed to new reservations."
+
+--- notes: county page states a $5 RV dump station -> fee paid ($5). It doesn't say whether non-campers may use it -> access unknown. "drinking water" is listed as a campground amenity, not at the dump -> potable_water unknown. No season or winter status is posted for the campground or dump -> season_hours not posted; status listed_current (undated official page). Coordinates are published by the county page (46°32'29"N 93°42'43"W = 46.5414, -93.7119).

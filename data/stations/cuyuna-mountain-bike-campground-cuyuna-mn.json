@@ -1,0 +1,27 @@
+{
+  "id": "cuyuna-mountain-bike-campground-cuyuna-mn",
+  "name": "Cuyuna Mountain Bike Campground dump station (City of Cuyuna)",
+  "city_page": "crosby-mn",
+  "locality": "Cuyuna (just south of downtown Cuyuna, north of Crosby)",
+  "state": "MN",
+  "address": "Just south of downtown Cuyuna, MN (street address not posted on the city's campground page)",
+  "coords": null,
+  "phone": "unknown",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted on the city's campground page"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "The city lists the 2026 campground season as May 8 to October 19. No dump hours or off-season status are posted.",
+  "status": "seasonal",
+  "operator_type": "city campground (City of Cuyuna)",
+  "notes": "The City of Cuyuna says its mountain bike campground has six RV sites with electric hookups, and a restroom, shower, city water and a dump station in the park. The page doesn't give a fee, say whether people who aren't camping can use the dump, or say what happens to it after the season ends on October 19. Call the city before relying on it outside the camping season.",
+  "source_url": "https://www.ci.cuyuna.mn.us/campground",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-12-09",
+  "evidence": [
+    "evidence/cuyuna-mountain-bike-campground-cuyuna-mn.txt"
+  ]
+}

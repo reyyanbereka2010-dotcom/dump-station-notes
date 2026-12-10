@@ -13,7 +13,7 @@
   },
   "access": "unknown",
   "potable_water": "unknown",
-  "season_hours": "DNR lists the dump station as seasonal. Its alert says the dump station is closed for the season and the campground water is off; fill water for campers is available year-round behind the ranger station. DNR's alert says the whole park is closed December 5–9, 2026 for the muzzleloader deer hunt (in effect when re-read on December 5).",
+  "season_hours": "DNR lists the dump station as seasonal. Its alert says the dump station is closed for the season and the campground water is off; fill water for campers is available year-round behind the ranger station. DNR's alert says the whole park is closed December 5–9, 2026 for the muzzleloader deer hunt (still posted when re-read on December 9, the last day of the closure).",
   "status": "closed_for_season",
   "operator_type": "state park campground (Minnesota DNR)",
   "notes": "Minnesota DNR lists a seasonal dump station in the Crow Wing State Park campground. Its current alert and seasonal update say the dump is closed for the season with the water off, and the campground closed for the season in early November. DNR doesn't say whether non-campers may use the dump or what it costs.",
@@ -29,7 +29,7 @@
     }
   ],
   "source_published": null,
-  "last_verified": "2026-12-05",
+  "last_verified": "2026-12-09",
   "evidence": [
     "evidence/crow-wing-state-park-brainerd-mn.txt"
   ]

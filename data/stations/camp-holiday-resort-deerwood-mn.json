@@ -1,0 +1,32 @@
+{
+  "id": "camp-holiday-resort-deerwood-mn",
+  "name": "Camp Holiday Resort & Campground",
+  "city_page": "crosby-mn",
+  "locality": "Deerwood (Turtle Lake, east of Crosby)",
+  "state": "MN",
+  "address": "27406 Round Lake Road, Deerwood, MN 56444",
+  "coords": null,
+  "phone": "218-678-2495",
+  "fee": {
+    "status": "free",
+    "text": "Listed as no charge in the resort's 2026 campsite rate table; prices subject to change"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "The resort's 2026 campsite rates cover May 1 to October 4, 2026. No dump hours or winter status are posted.",
+  "status": "seasonal",
+  "operator_type": "private resort campground",
+  "notes": "Camp Holiday lists a dump station among its grounds amenities and shows it as no charge in its 2026 campsite rates. It doesn't say whether people who aren't staying there may use it, so treat it as a guest amenity unless the office says otherwise. The 2026 camping rates ended October 4.",
+  "source_url": "https://campholiday.com/camping/",
+  "additional_sources": [
+    {
+      "url": "https://campholiday.com/amenities/",
+      "confirms": "dump station listed among the grounds amenities"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-12-09",
+  "evidence": [
+    "evidence/camp-holiday-resort-deerwood-mn.txt"
+  ]
+}
