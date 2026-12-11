@@ -1,0 +1,33 @@
+{
+  "id": "collinwood-regional-park-cokato-mn",
+  "name": "Collinwood Regional Park & Campground sanitary dump station (Wright County)",
+  "city_page": "buffalo-mn",
+  "locality": "Cokato (Collinwood Lake, about three miles southwest of Cokato per the county map)",
+  "state": "MN",
+  "address": "17251 70th St SW, Cokato, MN 55321",
+  "coords": null,
+  "phone": "320-286-2801 (park); 763-682-7693 (Wright County Parks & Recreation)",
+  "fee": {
+    "status": "paid",
+    "text": "The county's campground map lists a non-camper fee of $5.00 per sanitary disposal; it doesn't list a separate dump fee for registered campers"
+  },
+  "access": "public",
+  "potable_water": "unknown",
+  "season_hours": "The county lists the 2026 camping season as May 1, 2026 through October 4, 2026. The park map says the park is closed to non-campers from 10:00 p.m. to 6:00 a.m. No winter status is posted for the dump itself.",
+  "status": "seasonal",
+  "operator_type": "county park campground (Wright County Parks & Recreation)",
+  "notes": "Wright County's facility page lists a sanitary dump station at this campground, and the county's campground map marks an RV dump station and charges non-campers $5.00 each time for sanitary disposal. The 2026 camping season has ended, and the county doesn't say whether the dump stays usable in winter.",
+  "source_url": "https://www.wrightcountymn.gov/facilities/facility/details/Collinwood-Regional-Park-Campground-53",
+  "additional_sources": [
+    {
+      "url": "https://www.wrightcountymn.gov/DocumentCenter/View/30550",
+      "confirms": "county campground map and information (PDF created Jan 30, 2026): sanitary disposal station in the campground, RV dump station on the map legend, non-camper sanitary disposal $5.00 each time, park closed to non-campers 10 p.m.–6 a.m."
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-12-10",
+  "evidence": [
+    "evidence/collinwood-regional-park-cokato-mn.txt",
+    "evidence/collinwood-campground-map-2026.pdf"
+  ]
+}

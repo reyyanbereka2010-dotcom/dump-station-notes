@@ -1,0 +1,32 @@
+{
+  "id": "lake-region-cenex-buffalo-mn",
+  "name": "Lake Region Co-op Cenex camper dumping station (Buffalo)",
+  "city_page": "buffalo-mn",
+  "locality": "Buffalo (512 7th St NE)",
+  "state": "MN",
+  "address": "512 7th St NE, Buffalo, MN 55313",
+  "coords": null,
+  "phone": "(763) 682-6512",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Dump hours and season not posted. The co-op lists gas station hours of Monday to Saturday 5:00am–10:00pm and Sunday 7:00am–9:00pm.",
+  "status": "listed_current",
+  "operator_type": "gas station / auto repair (Lake Region Co-op Cenex)",
+  "notes": "Lake Region Co-op Cenex's 'Services in Buffalo' page says its Buffalo location includes a camper dumping station. It doesn't post a fee, hours, season or who may use it, so call (763) 682-6512 before going, especially in winter.",
+  "source_url": "https://www.lakeregioncoop-cenex.com/Automotive-Services/Services-in-Buffalo",
+  "additional_sources": [
+    {
+      "url": "https://www.lakeregioncoop-cenex.com/Locations/Mode/2/512-7th-St-NE-Buffalo-MN-55313/details",
+      "confirms": "Buffalo location address 512 7th St NE, phone (763) 682-6512 and gas station hours"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-12-10",
+  "evidence": [
+    "evidence/lake-region-cenex-buffalo-mn.txt"
+  ]
+}

@@ -1,0 +1,23 @@
+Buffalo, MN: official pages checked that did not confirm a dump (2026-12-10)
+
+url: https://maps.dnr.state.mn.us/cgi-bin/compass/feature_detail.cgi?callback=foo&id=spk00217 (Lake Maria State Park, Monticello)
+fetched: 2026-12-10 23:03 CST (curl), HTTP 200; sha256: 5072a972c500c034
+  "There is no dump station at Lake Maria State Park."
+  Not a lead (official denial; used in tips).
+
+url: https://www.wrightcountyfair.org/p/about/camping (Wright County Fair, Howard Lake)
+fetched: 2026-12-10 23:03 CST (curl), HTTP 200; sha256: fe6c7c757d51fb40
+  "2027 CAMPING GUIDELINES" ... "There are NO electrical/water hookup sites available." No dump/sanitary mention.
+  Not a dump lead.
+
+url: https://www.ci.buffalo.mn.us/209/Parks (City of Buffalo parks) and https://www.ci.buffalo.mn.us/416/Tatanka-Crossings-Rest-Area
+fetched: 2026-12-10 ~22:59 CST (curl), HTTP 200
+  City parks list; no campground or RV dump mentioned.
+
+url: https://www.loves.com/location-and-fuel-price-search/all-locations
+fetched: 2026-12-10 ~23:00 CST (curl), HTTP 200
+  Love's Minnesota locations listed: Albert Lea, Columbus, Rockville, St. Charles. No Monticello location on Love's own list (a directory names a "Love's Travel Stop - Monticello").
+
+lead: River Terrace Park, 1335 W River St, Monticello. rvparking.com lists "Park Type: Private" and "Dumping: Yes". Monticello chamber listing returned 403; no operator website found. Lead (unverified).
+
+lead: Lake Region Co-op Cenex services pages for Cokato, Maple Lake and Annandale (https://www.lakeregioncoop-cenex.com/Automotive-Services/Services-in-Cokato etc.) fetched 2026-12-10 ~23:01 CST: no camper dump mention.

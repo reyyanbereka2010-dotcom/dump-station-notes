@@ -1,0 +1,38 @@
+{
+  "id": "bertram-chain-of-lakes-monticello-mn",
+  "name": "Bertram Chain of Lakes Regional Park campground dump station (Wright County)",
+  "city_page": "buffalo-mn",
+  "locality": "Monticello (Bertram Chain of Lakes Regional Park)",
+  "state": "MN",
+  "address": "9910 Briarwood Ave NE, Monticello, MN 55362",
+  "coords": null,
+  "phone": "763-295-0409 (park); 763-682-7693 (Wright County Parks & Recreation)",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted. The county's campground map lists non-camper fees for shelters and the amphitheater but none for sanitary disposal."
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "The county lists the 2026 RV camping season as May 1, 2026 through October 18, 2026; camper cabins are listed as available year-round. No winter status is posted for the dump.",
+  "status": "seasonal",
+  "operator_type": "county park campground (Wright County Parks & Recreation)",
+  "notes": "Wright County's Bertram campground map marks an RV dump station, and the county's camper cabin rental sheet refers to the dumpster near the campground dump station. The facility page itself describes the campground but doesn't mention the dump. No fee or non-camper rule is posted for it.",
+  "source_url": "https://www.wrightcountymn.gov/DocumentCenter/View/30514",
+  "additional_sources": [
+    {
+      "url": "https://www.wrightcountymn.gov/DocumentCenter/View/23379",
+      "confirms": "county camper cabin rental sheet refers to 'the dumpster near the campground dump station'"
+    },
+    {
+      "url": "https://www.wrightcountymn.gov/Facilities/Facility/Details/x-52",
+      "confirms": "park address and phone, 2026 camping season May 1–October 18, 2026, cabins year-round; page doesn't mention the dump"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-12-10",
+  "evidence": [
+    "evidence/bertram-chain-of-lakes-monticello-mn.txt",
+    "evidence/bertram-campground-map-2026.pdf",
+    "evidence/bertram-camper-cabin-rental.pdf"
+  ]
+}

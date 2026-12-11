@@ -1,0 +1,17 @@
+station: lake-region-cenex-buffalo-mn (Lake Region Co-op Cenex, Buffalo)
+
+url: https://www.lakeregioncoop-cenex.com/Automotive-Services/Services-in-Buffalo
+fetched: 2026-12-10 23:03 CST (curl), HTTP 200; sha256: 95bd0e61d6c33ba7
+--- excerpts
+  "Camper Dumping Station in Buffalo, MN Our location in Buffalo, MN includes a camper dumping station. Contact us today!"
+  "Lake Region Co-op Cenex proudly serves the local Buffalo, Maple Lake, Cokato, and Annandale, MN area."
+
+url: https://www.lakeregioncoop-cenex.com/Locations/Mode/2/512-7th-St-NE-Buffalo-MN-55313/details
+fetched: 2026-12-10 23:03 CST (curl), HTTP 200; sha256: f44773cfe95f01ec
+--- excerpts
+  "Lake Region Co-op Cenex 512 7th St NE Buffalo, MN 55313 (763) 682-6512"
+  "Gas Station Hours: Monday to Saturday 5:00am -10:00pm, Sunday 7:00am to 9:00pm"
+
+lead only (not a source): https://rvdumpstationfinder.com/rv-dump-station/cenex-4/ lists "Cenex (7th St NE)" at 512 7th St NE, Buffalo, with an RV dump station.
+
+--- notes: operator states a camper dumping station at its Buffalo location -> listed_current. No fee, access rule, dump hours or season posted -> fee unknown, access unknown, season_hours = not posted (store hours noted). No drinking water stated -> potable_water unknown. Operator's location page publishes store map coordinates, but they describe the store, not the dump, so coords left null.

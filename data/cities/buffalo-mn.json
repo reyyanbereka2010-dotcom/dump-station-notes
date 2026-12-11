@@ -1,0 +1,30 @@
+{
+  "slug": "buffalo-mn",
+  "name": "Buffalo",
+  "state": "MN",
+  "state_slug": "minnesota",
+  "title": "RV Dump Stations in Buffalo, MN – Verified Dec 2026",
+  "description": "RV dump stations in and near Buffalo, MN, checked on operator and Wright County pages in December 2026: the Lake Region Co-op Cenex in Buffalo plus county campground dumps at Collinwood, Schroeder and Bertram.",
+  "intro": [
+    "Buffalo is in Wright County, west of the Twin Cities, and the one dump we could confirm inside town is at the Lake Region Co-op Cenex on 7th St NE, whose services page says the location includes a camper dumping station. The co-op doesn't post a fee, hours or winter availability for it.",
+    "The other confirmed dumps are at Wright County's three campgrounds in nearby towns: Collinwood near Cokato, Schroeder near Annandale and Bertram Chain of Lakes near Monticello. Collinwood and Schroeder charge non-campers $5 per sanitary disposal. All three list 2026 camping seasons that ended in October, and none says whether its dump stays open in winter."
+  ],
+  "tips": [
+    "Call the Cenex at (763) 682-6512 before you go. Its page confirms the camper dumping station but says nothing about cost, hours or cold-weather use.",
+    "If you aren't camping at Collinwood or Schroeder, the county's campground maps list a $5 non-camper fee for sanitary disposal, and both parks are closed to non-campers from 10 p.m. to 6 a.m.",
+    "Lake Maria State Park, near Monticello off I-94, is not an option: Minnesota DNR says there is no dump station there.",
+    "For a winter dump, see our Minneapolis page, which lists Lakeville's free city dump on the south side of the metro as a year-round option."
+  ],
+  "nearby": [
+    "minneapolis-mn",
+    "crosby-mn"
+  ],
+  "unverified_leads": [
+    {
+      "name": "River Terrace Park (1335 W River St, Monticello)",
+      "why": "RV directories list a private RV park with dumping. The Monticello chamber listing was blocked (403) and we found no operator website that confirms a dump.",
+      "official_url": ""
+    }
+  ],
+  "leads_checked": "2026-12-10"
+}

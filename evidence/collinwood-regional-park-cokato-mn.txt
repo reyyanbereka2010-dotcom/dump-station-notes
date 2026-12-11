@@ -1,0 +1,19 @@
+station: collinwood-regional-park-cokato-mn (Collinwood Regional Park & Campground, Wright County)
+
+url: https://www.wrightcountymn.gov/facilities/facility/details/Collinwood-Regional-Park-Campground-53
+fetched: 2026-12-10 23:03 CST (curl), HTTP 200; sha256: 230be7d1aea10594
+--- excerpts
+  "Collinwood Regional Park & Campground 17251 70th St. SW Cokato, MN 55321 Contact parksandrecreation@wrightcountymn.gov 320-286-2801 763-682-7693 Hours 6:00 a.m. to 10 p.m."
+  "Park features include group camp facilities, picnic area, reservable shelters , swimming beach, fishing pier, playground, hike/ski trails, winter sledding hill, water access, sanitary dump station, outdoor basketball court, sand volleyball, and a fish cleaning facility."
+  "Camping Season: May 1, 2026 through October 4, 2026"
+
+url: https://www.wrightcountymn.gov/DocumentCenter/View/30550 ("Collinwood Campground Map and Information", linked from the facility page; PDF CreationDate Fri Jan 30 2026; saved as evidence/collinwood-campground-map-2026.pdf)
+fetched: 2026-12-10 23:03 CST (curl), HTTP 200; sha256: 5cd3f6da0702727a
+--- excerpts
+  "Collinwood Regional Park is located on the shores of Collinwood Lake in Wright County, Minnesota, three miles southwest of Cokato, MN, off CSAH 31."
+  "There is a sanitary disposal station located in the campground."
+  map legend: "RV Dump Station"
+  "Non-Camper Fees: Sanitary Disposal $5.00/each time"
+  "15. The park is closed to non-campers from 10:00 p.m. to 6:00 a.m. These are also quiet hours."
+
+--- notes: county lists a sanitary dump station -> confirmed. Non-camper fee for sanitary disposal -> fee paid ($5 non-campers), access public (non-campers charged a fee, so not campers-only). No drinking/potable water stated at the dump -> potable_water unknown. 2026 camping season ended October 4; no winter status for the dump -> status seasonal. No coordinates published -> coords null.

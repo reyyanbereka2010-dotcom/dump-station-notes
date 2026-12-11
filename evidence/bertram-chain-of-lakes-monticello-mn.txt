@@ -1,0 +1,24 @@
+station: bertram-chain-of-lakes-monticello-mn (Bertram Chain of Lakes Regional Park campground, Wright County)
+
+url: https://www.wrightcountymn.gov/DocumentCenter/View/30514 ("Bertram Campground Map and Information", linked from the Bertram facility page; PDF CreationDate Fri Jan 30 2026; saved as evidence/bertram-campground-map-2026.pdf)
+fetched: 2026-12-10 23:03 CST (curl), HTTP 200; sha256: 97f8a33cdbc7703e
+--- excerpts
+  "Bertram Chain of Lakes REGIONAL PARK 9910 Briarwood Ave NE Monticello, MN 55362"
+  "It is home to one of three campgrounds managed by Wright County Parks & Recreation."
+  map legend: "RV Dump Station"
+  "Non-Camper Fees: Lakeside Shelter $85/day (Friday - Sunday) $35/day (Monday - Thursday) Amphitheater ..." (no sanitary disposal line)
+
+url: https://www.wrightcountymn.gov/DocumentCenter/View/23379 (Bertram Chain of Lakes "Camper Cabin Rental" sheet, linked from the facility page; PDF CreationDate Mon Dec 15 2025; saved as evidence/bertram-camper-cabin-rental.pdf)
+fetched: 2026-12-10 23:03 CST (curl), HTTP 200; sha256: b64bea1967d97d0f
+--- excerpts
+  "a. Making sure that all trash is picked up, bagged, and placed in the dumpster near the campground dump station."
+
+url: https://www.wrightcountymn.gov/Facilities/Facility/Details/x-52 (Bertram Chain of Lakes Regional Park)
+fetched: 2026-12-10 23:03 CST (curl), HTTP 200; sha256: ccb61440c2ed1a29
+--- excerpts
+  "Bertram Chain of Lakes Regional Park 9910 Briarwood Ave NE Monticello, MN 55362 Contact parksandrecreation@wrightcountymn.gov 763-295-0409 763-682-7693 Hours 6 a.m. - 10 p.m."
+  "The camper cabins are available year round ..."
+  "Camping Season: May 1, 2026 through October 18, 2026"
+  (the word "dump" does not appear on this page)
+
+--- notes: county map legend and cabin sheet both refer to a dump station at the campground -> confirmed on county documents. No dump fee and no statement on non-camper use -> fee unknown, access unknown. No potable water stated at the dump -> potable_water unknown. 2026 RV season ended October 18; no winter status for the dump -> status seasonal. No coordinates -> coords null.

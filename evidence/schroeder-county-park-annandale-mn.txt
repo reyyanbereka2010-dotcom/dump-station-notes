@@ -1,0 +1,19 @@
+station: schroeder-county-park-annandale-mn (Schroeder County Park & Campground, Wright County)
+
+url: https://www.wrightcountymn.gov/facilities/facility/details/Schroeder-County-Park-Campground-11
+fetched: 2026-12-10 23:03 CST (curl), HTTP 200; sha256: 27b963b09be99af4
+--- excerpts
+  "Schroeder County Park & Campground 9201 Ireland Ave NW Annandale, MN 55302 Contact parksandrecreation@wrightcountymn.gov 320-274-8870 763-682-7693 Hours 6:00 a.m. to 10 p.m."
+  "This lakeside park features a 50-unit overnight campground with electric hookups and showers, an attractive swimming beach on 837-acre Cedar Lake, a playground, a hiking trail, picnic grounds with a reservable shelter and sand volleyball courts, a boat launch with dock, a fishing pier, fish cleaning facilities, a sanitary dump station, and modern restrooms with showers."
+  "Camping Season: May 1, 2026 through October 18, 2026"
+
+url: https://www.wrightcountymn.gov/DocumentCenter/View/30515 ("Schroeder Campground Map and Information", linked from the facility page; PDF CreationDate Fri Jan 30 2026; saved as evidence/schroeder-campground-map-2026.pdf)
+fetched: 2026-12-10 23:03 CST (curl), HTTP 200; sha256: d2e99991721a2a93
+--- excerpts
+  "Schroeder Park is located on the shores of beautiful Cedar Lake in Wright County, Minne- sota, two miles northeast of Annandale, off CSAH 39."
+  "There is a sanitary disposal station located in the campground."
+  map legend: "RV Dump Station"
+  "Non-Camper Fees: Sanitary Disposal $5.00/each time"
+  "15. The park is closed to non-campers from 10:00 p.m. to 6:00 a.m."
+
+--- notes: county lists a sanitary dump station -> confirmed. Non-camper fee for sanitary disposal -> fee paid ($5 non-campers), access public. No drinking/potable water stated at the dump -> potable_water unknown. 2026 camping season ended October 18; no winter status for the dump -> status seasonal. No coordinates published -> coords null.

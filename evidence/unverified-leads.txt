@@ -140,3 +140,7 @@ url: https://www.cityofmooselake.gov/330/Public-Works-Facilities | fetched 2026-
 url: https://www.cityofcrosby.com/index.asp?SEC=A006F880-19E1-4EA5-8A60-07AA22B91DD2 | fetched 2026-12-09 22:53 CST | Crosby Memorial Park: "We do NOT provide RV dump services." sha256 bd63551bf0a52624. rvdumpspots.com / rvdumpstationfinder.com / Good Sam list a $25 dump. Not a lead (official denial; used in tips).
 url: https://maps.dnr.state.mn.us/cgi-bin/compass/feature_detail.cgi?id=sra00302 | fetched 2026-12-09 22:53 CST | Cuyuna Country SRA: "Portsmouth Campground does not have a dump station, water fill station, water hook-ups or sewer hook-ups for RVs. The nearest dump station is in Lum Park in Brainerd." RVezy claims a free public dump at the SRA. Not a lead (official denial; used in intro/tips).
 url: https://cuyunalakes.com/cuyuna-range-campground/ (chamber listing; curl returned no response, read via WebFetch 2026-12-09 ~22:55 CST) | Cuyuna Range Campground (Deerwood): full water, septic and electric hookups on every site; no dump mentioned. Not a dump lead.
+
+# 2026-12-10 Buffalo, MN (details in buffalo-mn-no-dump-checks.txt)
+lead: River Terrace Park, 1335 W River St, Monticello. rvparking.com lists a private RV park with "Dumping: Yes". Monticello chamber listing returned 403; no operator website found. Unverified lead.
+url: https://maps.dnr.state.mn.us/cgi-bin/compass/feature_detail.cgi?id=spk00217 | Lake Maria State Park: "There is no dump station at Lake Maria State Park." Not a lead (official denial; used in tips).
