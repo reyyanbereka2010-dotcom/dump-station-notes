@@ -1,0 +1,27 @@
+{
+  "id": "timber-trails-resort-remer-mn",
+  "name": "Timber Trails Resort dump station (Big Boy Lake)",
+  "city_page": "remer-mn",
+  "locality": "Big Boy Lake, near Remer",
+  "state": "MN",
+  "address": "3014 S Boy Lake Drive NE, Remer, MN 56672",
+  "coords": null,
+  "phone": "218-888-7676",
+  "fee": {
+    "status": "paid",
+    "text": "$15 per the resort's 2026 campground page"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Campground open May 7 to October 3 (2026 rates page). No winter status is posted for the dump.",
+  "status": "seasonal",
+  "operator_type": "private resort campground",
+  "notes": "The resort's campground page lists a dump station for $15. All visitors must register at the office, and the page doesn't say whether people who aren't camping there can use the dump. The campground season listed for 2026 ended October 3.",
+  "source_url": "https://www.timbertrailsresort.com/campground.cfm",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-12-11",
+  "evidence": [
+    "evidence/timber-trails-resort-remer-mn.txt"
+  ]
+}

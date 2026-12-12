@@ -1,0 +1,13 @@
+url: https://www.recreation.gov/camping/campgrounds/233535 (also read Recreation.gov's own JSON for this page: https://www.recreation.gov/api/camps/campgrounds/233535; record updated_date 2026-07-15)
+fetched: 2026-12-11 22:53 CST (WebFetch + httpFetch)
+--- excerpts (verbatim)
+  facility_name: "LEECH LAKE REC AREA"
+  Overview: "Leech Lake Recreation Area is located in the heart of the Chippewa National Forest in Federal Dam, Minnesota on the Leech Lake River."
+  Facilities: "Amenities include flush toilets, showers, drinking water, laundry facilities, a dump station, boat ramps and overnight boat mooring."
+  amenities: "Dump Station", "Drinking Water", "Showers (Seasonal)"
+  notice: "Visitors with reservations are to go directly to their campsite. You do not need to check in at the office."
+  directions: "From Walker, Minnesota, take Highway 200 east for 20 miles to County Road 8. Turn north onto County Road 8 and proceed 14 miles to Federal Dam."
+  address: "01217 FEDERAL DAM DR. NE FEDERAL DAM MN 56641"; facility_phone: "218-654-3145"
+  facility_latitude: 47.2447222; facility_longitude: -94.2308333
+  facility_use_fee_description: "" (empty)
+--- note: no season dates, dump fee or non-camper rule posted. Explore Minnesota lists a $5 dump fee - tourism listing, not used. USACE St. Paul District page (mvp.usace.army.mil/Missions/Recreation/Leech-Lake/) returned 403 to WebFetch; not used. Drinking water is listed for the campground, not specifically at the dump -> potable_water unknown. Status open_check_ahead (no season posted).

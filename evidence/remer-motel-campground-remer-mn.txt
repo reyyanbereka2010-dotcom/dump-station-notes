@@ -1,0 +1,11 @@
+url: https://theremermotel.com/
+fetched: 2026-12-11 22:53 CST (WebFetch)
+--- excerpts (verbatim)
+  "We have 8 RV sites at the motel in total. 6 of those RV sites have Water, Sewer, along with 50/30/20 amp electric hook ups."
+  "We also have a separate RV dump station in the back if you choose not to hook up during your stay."
+  "We offer 50/30/20 amp electrical hook ups as well as water hook ups along with the use of the RV Dump at the Motel for when you depart."
+  "This Campground is located within a half mile from town."
+  "Campground 20/30/50 amp and water. Dump Station at the Motel which is included in the price."
+  "The Remer Motel 209 Main St East, Remer, Minnesota 56672" ; "(218) 566-2555"
+  Front desk hours: "07:00 am – 11:00 pm"
+--- note: page doesn't post a non-guest dump fee, non-guest access, potable water at the dump, or a winter status for the dump -> fee unknown (included for campground guests), access unknown, potable_water unknown. Motel rates are posted for December–April, so the motel operates in winter, but the dump's winter use isn't stated. Directory leads (rvdumpstations.cc etc.) used only to find the name.

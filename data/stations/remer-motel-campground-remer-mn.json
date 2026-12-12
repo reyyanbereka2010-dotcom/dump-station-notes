@@ -1,0 +1,27 @@
+{
+  "id": "remer-motel-campground-remer-mn",
+  "name": "Remer Motel & Campground RV dump",
+  "city_page": "remer-mn",
+  "locality": "Remer (behind the motel, in town)",
+  "state": "MN",
+  "address": "209 Main St E, Remer, MN 56672",
+  "coords": null,
+  "phone": "(218) 566-2555",
+  "fee": {
+    "status": "unknown",
+    "text": "Included in the price for campground guests; no price posted for anyone else"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Front desk hours posted as 7 a.m. to 11 p.m. No season or winter status is posted for the dump.",
+  "status": "listed_current",
+  "operator_type": "private motel and RV campground",
+  "notes": "The motel's own site says there's a separate RV dump station behind the motel, and that guests at its 114-acre campground about half a mile from town use that dump when they leave, at no extra charge. It doesn't say whether travelers who aren't staying can dump or what that would cost.",
+  "source_url": "https://theremermotel.com/",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-12-11",
+  "evidence": [
+    "evidence/remer-motel-campground-remer-mn.txt"
+  ]
+}

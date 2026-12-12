@@ -64,3 +64,6 @@ date,city_page,station_id,status,source_url,unknown_fields,evidence
 2026-12-10,buffalo-mn,collinwood-regional-park-cokato-mn,seasonal,https://www.wrightcountymn.gov/facilities/facility/details/Collinwood-Regional-Park-Campground-53,potable_water;coords,evidence/collinwood-regional-park-cokato-mn.txt
 2026-12-10,buffalo-mn,schroeder-county-park-annandale-mn,seasonal,https://www.wrightcountymn.gov/facilities/facility/details/Schroeder-County-Park-Campground-11,potable_water;coords,evidence/schroeder-county-park-annandale-mn.txt
 2026-12-10,buffalo-mn,bertram-chain-of-lakes-monticello-mn,seasonal,https://www.wrightcountymn.gov/DocumentCenter/View/30514,fee;access;potable_water;coords,evidence/bertram-chain-of-lakes-monticello-mn.txt
+2026-12-11,remer-mn,remer-motel-campground-remer-mn,listed_current,https://theremermotel.com/,fee;access;potable_water;coords,evidence/remer-motel-campground-remer-mn.txt
+2026-12-11,remer-mn,timber-trails-resort-remer-mn,seasonal,https://www.timbertrailsresort.com/campground.cfm,access;potable_water;coords,evidence/timber-trails-resort-remer-mn.txt
+2026-12-11,remer-mn,leech-lake-recreation-area-federal-dam-mn,open_check_ahead,https://www.recreation.gov/camping/campgrounds/233535,fee;access;potable_water;season,evidence/leech-lake-recreation-area-federal-dam-mn.txt

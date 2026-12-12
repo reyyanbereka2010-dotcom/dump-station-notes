@@ -144,3 +144,7 @@ url: https://cuyunalakes.com/cuyuna-range-campground/ (chamber listing; curl ret
 # 2026-12-10 Buffalo, MN (details in buffalo-mn-no-dump-checks.txt)
 lead: River Terrace Park, 1335 W River St, Monticello. rvparking.com lists a private RV park with "Dumping: Yes". Monticello chamber listing returned 403; no operator website found. Unverified lead.
 url: https://maps.dnr.state.mn.us/cgi-bin/compass/feature_detail.cgi?id=spk00217 | Lake Maria State Park: "There is no dump station at Lake Maria State Park." Not a lead (official denial; used in tips).
+
+# 2026-12-11 Remer, MN (details in remer-mn-no-dump-checks.txt)
+lead: Longville Campground, 1367 County Rd 5, Longville. Explore Minnesota listing says "Sanitary dump station"; no operator website found. Unverified lead.
+lead: City of Deer River dump station, 105 4th Ave NW, Deer River. Directory listing only (rvdumps.com); city page not checked. Unverified lead.

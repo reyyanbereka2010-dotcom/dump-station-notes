@@ -1,0 +1,9 @@
+url: https://www.timbertrailsresort.com/campground.cfm
+fetched: 2026-12-11 22:53 CST (WebFetch)
+--- excerpts (verbatim)
+  "2026 Rates"
+  "All visitors must register at office, $16/person"
+  "Campground open May 7th - Oct 3rd."
+  "Dump station available $15."
+  "218-888-7676 (1-218-566-2376) • 3014 S Boy Lake Drive NE Remer, MN 56672"
+--- note: page doesn't say whether non-campers may use the dump or whether there's potable water at it -> access unknown, potable_water unknown. Campground season May 7 - Oct 3 (2026 rates page), so status seasonal; no winter dump status posted.

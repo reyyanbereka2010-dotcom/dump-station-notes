@@ -1,0 +1,31 @@
+{
+  "id": "leech-lake-recreation-area-federal-dam-mn",
+  "name": "Leech Lake Recreation Area dump station (U.S. Army Corps of Engineers)",
+  "city_page": "remer-mn",
+  "locality": "Federal Dam, on the Leech Lake River",
+  "state": "MN",
+  "address": "01217 Federal Dam Dr NE, Federal Dam, MN 56641",
+  "coords": {
+    "lat": 47.2447222,
+    "lon": -94.2308333,
+    "source": "Recreation.gov facility record"
+  },
+  "phone": "218-654-3145",
+  "fee": {
+    "status": "unknown",
+    "text": "Not posted on Recreation.gov"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "No season or hours posted on Recreation.gov; showers are marked seasonal.",
+  "status": "open_check_ahead",
+  "operator_type": "federal recreation area campground (U.S. Army Corps of Engineers)",
+  "notes": "Recreation.gov lists a dump station among the campground's amenities, along with drinking water, showers and laundry. It doesn't post a dump fee, a season, or whether non-campers may use it, so call the office before driving out, especially in winter.",
+  "source_url": "https://www.recreation.gov/camping/campgrounds/233535",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-12-11",
+  "evidence": [
+    "evidence/leech-lake-recreation-area-federal-dam-mn.txt"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "remer-mn",
+  "name": "Remer",
+  "state": "MN",
+  "state_slug": "minnesota",
+  "title": "RV Dump Stations in Remer, MN – Verified Dec 2026",
+  "description": "RV dump stations in and near Remer, MN, checked on operator and Recreation.gov pages in December 2026: Remer Motel & Campground, Timber Trails Resort on Big Boy Lake and the Corps of Engineers campground at Federal Dam.",
+  "intro": [
+    "Remer is a small town on Highway 200 in the Chippewa National Forest, and the only dump we could confirm in town is behind the Remer Motel, which says it's included for its campground guests but posts nothing for drive-up visitors.",
+    "Nearby, Timber Trails Resort on Big Boy Lake lists a $15 dump at its campground, and Recreation.gov lists a dump station at the Corps of Engineers' Leech Lake Recreation Area in Federal Dam. Neither posts winter dump service, and Timber Trails' 2026 camping season ended October 3."
+  ],
+  "tips": [
+    "If you aren't staying at the Remer Motel, call (218) 566-2555 first; its site only describes the dump as part of a stay.",
+    "Mabel Lake, the Chippewa National Forest campground on Highway 200, isn't an option: the Forest Service lists vault toilets and no potable water there.",
+    "From Walker, Recreation.gov's directions to Federal Dam are Highway 200 east to County Road 8, then north on County Road 8. Call 218-654-3145 to check whether the dump is open before making the trip.",
+    "Further afield, our Brainerd and Park Rapids pages list more dumps, though most of those are seasonal too."
+  ],
+  "nearby": [
+    "brainerd-mn",
+    "park-rapids-mn"
+  ],
+  "unverified_leads": [
+    {
+      "name": "Longville Campground (1367 County Rd 5, Longville)",
+      "why": "Explore Minnesota's listing says it has a sanitary dump station, but we found no operator website to confirm it.",
+      "official_url": ""
+    },
+    {
+      "name": "City of Deer River dump station (105 4th Ave NW, Deer River)",
+      "why": "Listed by an RV dump directory; we haven't confirmed it on a City of Deer River page yet.",
+      "official_url": ""
+    }
+  ],
+  "leads_checked": "2026-12-11"
+}
