@@ -1,0 +1,19 @@
+station: spirit-mountain-campground-duluth-mn (Spirit Mountain Campground, Spirit Mountain Recreation Area)
+
+url: https://spiritmt.com/summer/camping/
+fetched: 2026-12-16 22:57 CST (curl, HTTP 200); sha256_raw: 410cee29def33bba
+--- excerpts (verbatim)
+  "Phone: 218-624-8500 (for off season questions)"
+  "The campground is open 7 days a week from May 20, 2026 through October 25, 2026."
+  "Notes: We sell wood and ice and have a camp store with essentials, snacks, souvenirs and clothing. Washer and dryer are not available on site.  Dump station located on site. Pets are welcome."
+  "Thirty-nine sites also offer water hookups, and two shower buildings are available 24 hours a day."
+  footer: "9500 Spirit Mountain Pl / Duluth, mn 55810 / 218-628-2891"
+
+url: https://spiritmt.com/wp-content/uploads/2026/08/Campground-Policies.pdf (copy: evidence/spirit-mountain-campground-policies-2026.pdf)
+fetched: 2026-12-16 22:57 CST (curl, HTTP 200); sha256_raw: 98e8252f10c73d6a
+--- excerpts (verbatim)
+  "DUMP STATION & WASTE"
+  "Discharging gray water or sewage onto the ground is prohibited by Minnesota law."
+  "A dump station is available near the campground entrance."
+
+--- notes: no dump fee, no non-camper rule, no potable water statement at the dump -> fee/access/potable_water unknown. 2026 season ended October 25 -> closed_for_season. Address in the footer is Spirit Mountain's main address. Directory claims ($5, potable water) NOT used. No coordinates used.

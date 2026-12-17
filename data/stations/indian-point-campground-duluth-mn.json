@@ -1,0 +1,32 @@
+{
+  "id": "indian-point-campground-duluth-mn",
+  "name": "Indian Point Campground dump station",
+  "city_page": "duluth-mn",
+  "locality": "West Duluth (Indian Point, on the St. Louis River)",
+  "state": "MN",
+  "address": "7000 Pulaski St, Duluth, MN 55807",
+  "coords": null,
+  "phone": "218-628-4977 or 855-777-0652 (campground)",
+  "fee": {
+    "status": "unknown",
+    "text": "No dump fee posted by the campground or the city"
+  },
+  "access": "campers_only",
+  "potable_water": "unknown",
+  "season_hours": "The city's April 2025 operator RFP sets the season as the second weekend in May through the third Sunday in October; after that the campground is closed, gated and winterized. The campground's own site lists no dates.",
+  "status": "closed_for_season",
+  "operator_type": "city-owned campground run by a contract operator (City of Duluth)",
+  "notes": "The campground's own site lists a dump station among its amenities. The City of Duluth's 2025 request for proposals describes it as a holding tank disposal station for campground users, so we list it as campers only. Neither page posts a fee or says whether the water is drinkable.",
+  "source_url": "https://www.duluthindianpointcampground.com/",
+  "additional_sources": [
+    {
+      "url": "https://duluthmn.gov/media/ifqiyqjj/25-aa14-rfp-for-indian-point-campground.pdf",
+      "confirms": "City of Duluth RFP (April 2025): holding tank disposal station on site for campground users; season second weekend in May to third Sunday in October, then closed, gated and winterized"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-12-16",
+  "evidence": [
+    "evidence/indian-point-campground-duluth-mn.txt"
+  ]
+}

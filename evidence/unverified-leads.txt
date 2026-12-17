@@ -148,3 +148,8 @@ url: https://maps.dnr.state.mn.us/cgi-bin/compass/feature_detail.cgi?id=spk00217
 # 2026-12-11 Remer, MN (details in remer-mn-no-dump-checks.txt)
 lead: Longville Campground, 1367 County Rd 5, Longville. Explore Minnesota listing says "Sanitary dump station"; no operator website found. Unverified lead.
 lead: City of Deer River dump station, 105 4th Ave NW, Deer River. Directory listing only (rvdumps.com); city page not checked. Unverified lead.
+
+# 2026-12-16 Duluth, MN (details in duluth-mn-no-dump-checks.txt)
+lead: Buffalo Valley Campground, 2590 Guss Rd, Duluth. Directories list a dump; operator's RV park page doesn't mention one. Unverified lead.
+lead: Fond du Lac Campground, 13404 Hwy 23, Duluth. Directories list a dump ($7 in a 2010 listing); operator pages read don't mention one. Unverified lead.
+lead: Circle K (ex-Holiday), 9314 W Skyline Pkwy, Proctor. Campendium lists a free dump; Circle K store page services list none. Unverified lead.

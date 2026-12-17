@@ -1,0 +1,40 @@
+{
+  "slug": "duluth-mn",
+  "name": "Duluth",
+  "state": "MN",
+  "state_slug": "minnesota",
+  "title": "RV Dump Stations in Duluth, MN – Verified Dec 2026",
+  "description": "RV dump stations in Duluth, MN, checked on operator and City of Duluth pages in December 2026: Indian Point Campground and Spirit Mountain Campground, both closed for the winter.",
+  "intro": [
+    "Duluth sits at the north end of I-35, and the two dumps we could confirm on their own pages are both at campgrounds on the city's west side: Indian Point Campground on the St. Louis River and Spirit Mountain Campground up the hill off Skyline Parkway.",
+    "Neither is a winter option. Spirit Mountain's 2026 campground season ran May 20 to October 25, and the City of Duluth's 2025 operator request for proposals has Indian Point gated and winterized from late October until the second weekend in May. Neither campground posts a dump fee."
+  ],
+  "tips": [
+    "Indian Point's dump is described by the city as being for campground users, so plan on booking a site there (218-628-4977) rather than stopping by just to dump.",
+    "At Spirit Mountain, the campground policies say the dump is near the campground entrance. For off-season questions the campground lists 218-624-8500.",
+    "Jay Cooke State Park, just southwest of Duluth on Highway 210, also has a dump, but DNR has it closed until early May 2027; see our Moose Lake page.",
+    "A few nearby spots show up in RV directories but not on their own pages; they're listed below as unverified leads, so call before you count on them."
+  ],
+  "nearby": [
+    "moose-lake-mn",
+    "minneapolis-mn"
+  ],
+  "unverified_leads": [
+    {
+      "name": "Buffalo Valley Campground (2590 Guss Rd, Duluth)",
+      "why": "RV directories list a dump, but the campground's own RV park page only mentions water, electric and sewer hookups.",
+      "official_url": "https://buffalohouseduluth.com/rv-park-and-campground/"
+    },
+    {
+      "name": "Fond du Lac Campground (13404 Hwy 23, Duluth)",
+      "why": "Directories list a dump, but the campground's own pages we could read don't mention one.",
+      "official_url": "http://www.fonddulaccampground.com/"
+    },
+    {
+      "name": "Circle K, formerly Holiday (9314 W Skyline Pkwy, Proctor)",
+      "why": "A directory lists a free dump here, but Circle K's store page doesn't list one among its services.",
+      "official_url": "https://www.circlek.com/station/9314-w-skyline-pkwy-proctor-us"
+    }
+  ],
+  "leads_checked": "2026-12-16"
+}

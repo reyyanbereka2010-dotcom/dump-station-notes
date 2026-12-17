@@ -67,3 +67,5 @@ date,city_page,station_id,status,source_url,unknown_fields,evidence
 2026-12-11,remer-mn,remer-motel-campground-remer-mn,listed_current,https://theremermotel.com/,fee;access;potable_water;coords,evidence/remer-motel-campground-remer-mn.txt
 2026-12-11,remer-mn,timber-trails-resort-remer-mn,seasonal,https://www.timbertrailsresort.com/campground.cfm,access;potable_water;coords,evidence/timber-trails-resort-remer-mn.txt
 2026-12-11,remer-mn,leech-lake-recreation-area-federal-dam-mn,open_check_ahead,https://www.recreation.gov/camping/campgrounds/233535,fee;access;potable_water;season,evidence/leech-lake-recreation-area-federal-dam-mn.txt
+2026-12-16,duluth-mn,indian-point-campground-duluth-mn,closed_for_season,https://www.duluthindianpointcampground.com/,fee;potable_water;coords,evidence/indian-point-campground-duluth-mn.txt
+2026-12-16,duluth-mn,spirit-mountain-campground-duluth-mn,closed_for_season,https://spiritmt.com/summer/camping/,fee;access;potable_water;coords,evidence/spirit-mountain-campground-duluth-mn.txt

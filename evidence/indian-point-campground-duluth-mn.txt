@@ -1,0 +1,22 @@
+station: indian-point-campground-duluth-mn (Indian Point Campground, City of Duluth-owned, operator-run)
+
+url: https://www.duluthindianpointcampground.com/
+fetched: 2026-12-16 22:56 CST (curl, HTTP 200); sha256_raw: 47c021c053212040
+--- excerpts (verbatim)
+  amenities list: "Dump Station" / "and trash bins"
+  "To reserve your site or learn more... Call: 218-628-4977 or 855-777-0652"
+  "Full Hookup ... Water, electric, and sewer. Pull through sites available."
+  contact: "Indian Point Campground / 7000 Pulaski St. / Duluth, MN 55807 / 218-628-4977"
+  footer: "Copyright © 2026 Indian Point Campground"
+  (no dump fee, no season dates, no non-guest rule on the page)
+
+url: https://duluthmn.gov/media/ifqiyqjj/25-aa14-rfp-for-indian-point-campground.pdf
+(City of Duluth RFP 25-AA14, "Proposals due Thursday, May 15, 2025"; PDF created 2025-04-17)
+fetched: 2026-12-16 22:56 CST (curl, HTTP 200, 7.4 MB, not copied into evidence/); sha256_raw: ddaaf9f8c82c1c03
+--- excerpts (verbatim, pages 6-7)
+  "Indian Point Campground is located at 7000 Pulaski Street, Duluth, Minnesota 55807."
+  "A holding tank disposal station is on site for campground users."
+  "Indian Point Campground is shall be operated for the “Summer Season,” which runs from the second weekend in May through the third Sunday in October, unless otherwise directed by the Parks and Recreation Manager. The campground is then closed, gated (Winter Season), and winterized until the start of the next Summer Season."
+  "The operation and management agreement shall take effect on January 1, 2026 and shall not exceed five (5) years."
+
+--- notes: operator page confirms the dump; the city RFP (April 2025) says it is for campground users and gives the season. No fee posted -> fee unknown. Potable water not stated -> unknown. In mid-December the campground is in its closed/gated winter season per the city -> closed_for_season. Directory/review claims of a $5 non-guest fee and potable water were NOT used. No coordinates used.

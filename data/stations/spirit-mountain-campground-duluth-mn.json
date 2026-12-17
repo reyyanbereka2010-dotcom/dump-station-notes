@@ -1,0 +1,33 @@
+{
+  "id": "spirit-mountain-campground-duluth-mn",
+  "name": "Spirit Mountain Campground dump station",
+  "city_page": "duluth-mn",
+  "locality": "Spirit Mountain Recreation Area, off Skyline Parkway (west Duluth)",
+  "state": "MN",
+  "address": "9500 Spirit Mountain Pl, Duluth, MN 55810 (Spirit Mountain main address; dump near the campground entrance)",
+  "coords": null,
+  "phone": "218-624-8500 (campground, off-season questions)",
+  "fee": {
+    "status": "unknown",
+    "text": "No dump fee posted"
+  },
+  "access": "unknown",
+  "potable_water": "unknown",
+  "season_hours": "Campground open 7 days a week from May 20 to October 25, 2026. No winter status is posted for the dump.",
+  "status": "closed_for_season",
+  "operator_type": "recreation area campground (Spirit Mountain)",
+  "notes": "Spirit Mountain's camping page says there is a dump station on site, and its 2026 campground policies put it near the campground entrance. Neither says what it costs, whether non-campers may use it, or whether there's drinking water at the dump. We marked it closed for the season because the 2026 campground season ended October 25.",
+  "source_url": "https://spiritmt.com/summer/camping/",
+  "additional_sources": [
+    {
+      "url": "https://spiritmt.com/wp-content/uploads/2026/08/Campground-Policies.pdf",
+      "confirms": "2026 campground policies: a dump station is available near the campground entrance; no dumping gray water or sewage on the ground"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-12-16",
+  "evidence": [
+    "evidence/spirit-mountain-campground-duluth-mn.txt",
+    "evidence/spirit-mountain-campground-policies-2026.pdf"
+  ]
+}
