@@ -1,0 +1,12 @@
+station: deer-creek-speedway-campground-spring-valley-mn (Deer Creek Speedway campground)
+
+url: https://www.deercreekspeedway.com/camping/
+fetched: 2026-12-17 23:01 CST (curl, HTTP 200); sha256_raw: 6771c538aeb67e7f
+--- excerpts (verbatim)
+  "Reservations/Questions:  507-346-2342 or email bill@deercreekspeedway.com"
+  "Location – 1/2 Mile North of the intersection of State Highway 16 and US Highway 63.   (next to the race track)"
+  "Dump Fee?  There is a \$5.00 per dump fee for any guests staying on the grounds.  There is a \$5.00 fee for all drive-by dumps"
+  contact block: "Deer Creek Speedway / 25262 Hwy 63 South / Spring Valley MN 55975 / (507) 754-6107"
+  (no season, hours or water info for the dump on the page)
+
+--- notes: operator page confirms the dump and a \$5 drive-by fee -> fee paid, access public. No season posted -> season_hours unknown, status listed_current (winter status not stated; call ahead). Potable water not stated -> unknown. No coordinates used.

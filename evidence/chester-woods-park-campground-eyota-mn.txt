@@ -1,0 +1,21 @@
+station: chester-woods-park-campground-eyota-mn (Chester Woods Park campground, Olmsted County)
+
+url: https://www.olmstedcounty.gov/residents/parks-recreation/recreation/camping (Olmsted County "Camping" page)
+fetched: 2026-12-17 23:00 CST (curl, HTTP 200); sha256_raw: 536f3b6d78b5af92
+--- excerpts (verbatim)
+  "Oxbow Park's NEW campground has select campsites and camper cabins available year-round, with the exception of April for annual maintenance. Chester Woods campground also has select sites for winter camping from January 2 to March 31, 2027. Our regular camping season at Chester Woods Park runs the first weekend in May through the third weekend in October."
+  "Wash dishes at your campsite. Do not use the restroom building to wash your dishes. Dispose of rinse water at the Dump Station."
+  "The Dump Station is for use by registered campers only. Unregistered campers may use the dump station for a $15 fee."
+  "Failure to comply with these rules is a misdemeanor ... If you observe a violation, please call Park staff at 507-328-7070."
+  "Chester Woods is located at 8378 Highway 14 East Eyota, MN 55934" / "Call 507-328-7350"
+  Chester Woods winter camping: "Available January 2 - March 31" ... "The shower/restroom facility will NOT be open." ... "The dump station is not available"
+  "Oxbow Park is located at 5731 County Road 105 NW in Byron, MN 55920" / "call 507-328-7340"
+  Oxbow amenities: "42 electric sites and four camper cabins, water hookup, dump station, large playground and green space, large restroom facility and two vault toilets, wifi, two host sites."
+  Oxbow non-regular season: "Campsites 10,11,13,15 and 16 and all 4 camper cabins will be available year-round except for the month of April for spring repairs and water line start-up." ... "The dump station will also not be available"
+
+url: https://www.olmstedcounty.gov/residents/parks-recreation/parks/chester-woods-park and /oxbow-park-zollman-zoo
+fetched: 2026-12-17 23:02 CST (curl, HTTP 200)
+--- excerpt (verbatim)
+  "Our regular camping season at both parks runs the first weekend in May through the third weekend in October."
+
+--- notes: county page confirms the dump. Unregistered campers may use it for $15 -> access public, fee paid. Winter camping text says the dump station is not available -> closed_for_season. Whether water at the dump is drinkable is not stated -> potable_water unknown. No coordinates used.

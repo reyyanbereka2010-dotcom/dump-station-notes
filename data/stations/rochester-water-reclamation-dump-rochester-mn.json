@@ -1,0 +1,32 @@
+{
+  "id": "rochester-water-reclamation-dump-rochester-mn",
+  "name": "City of Rochester RV dump (Water Reclamation Plant)",
+  "city_page": "rochester-mn",
+  "locality": "Northwest Rochester (Water Reclamation Plant, along 37th St NW)",
+  "state": "MN",
+  "address": "Far southern end of the Water Reclamation Plant property, along 37th Street NW (the plant is at 37th Street NW and West River Parkway)",
+  "coords": null,
+  "phone": "unknown",
+  "fee": {
+    "status": "paid",
+    "text": "$2.00 per the City of Rochester's RV dump page"
+  },
+  "access": "public",
+  "potable_water": "no",
+  "season_hours": "Open 24 hours a day in the spring, summer and fall months; closed during the winter months. Exact opening and closing dates are not posted.",
+  "status": "closed_for_season",
+  "operator_type": "city wastewater facility (City of Rochester Public Works)",
+  "notes": "The City of Rochester's RV dump page puts the dump at the far southern end of the Water Reclamation Plant property on 37th Street, outside the secured gate so it can be reached when the plant is closed. It charges $2.00, allows only RVs to dump there, and says a non-potable water source is available for rinsing tanks, so bring your own hose. Because the city says it is closed during the winter months, we list it as closed for the season in mid-December.",
+  "source_url": "https://rochestermn.qscend.com/311/knowledgebase/article/10479",
+  "additional_sources": [
+    {
+      "url": "https://www.rochestermn.gov/home-property-utilities/water-services/wastewater/water-reclamation-plant/",
+      "confirms": "City of Rochester Water Reclamation Plant page: the plant is located at 37th Street NW and West River Parkway (the dump itself is not mentioned)"
+    }
+  ],
+  "source_published": null,
+  "last_verified": "2026-12-17",
+  "evidence": [
+    "evidence/rochester-water-reclamation-dump-rochester-mn.txt"
+  ]
+}

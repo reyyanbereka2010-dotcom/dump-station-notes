@@ -153,3 +153,10 @@ lead: City of Deer River dump station, 105 4th Ave NW, Deer River. Directory lis
 lead: Buffalo Valley Campground, 2590 Guss Rd, Duluth. Directories list a dump; operator's RV park page doesn't mention one. Unverified lead.
 lead: Fond du Lac Campground, 13404 Hwy 23, Duluth. Directories list a dump ($7 in a 2010 listing); operator pages read don't mention one. Unverified lead.
 lead: Circle K (ex-Holiday), 9314 W Skyline Pkwy, Proctor. Campendium lists a free dump; Circle K store page services list none. Unverified lead.
+
+# 2026-12-17 Rochester, MN (raw copies in ../../rochester/)
+lead: Cenex (Greenway Coop), 1740 3rd Ave SE, Rochester. sanidumps/RVing Life and rvdumpstationfinder.com list an RV dump (directory says chsrochester.com). CHS Rochester locations page (https://www.chsrochester.com/locations/, fetched 2026-12-17 23:02 CST, HTTP 200, sha256 fb9a1a65487e6840) lists 1740 3rd Ave SE as main office / refined fuels; 'dump' hits 0. Greenway co-op domains did not respond. Unverified lead.
+lead: Autumn Woods RV Park, 1067 AutumnWoods Circle SW, Rochester. Campendium lists it near the city dump. Own pages (https://www.autumnwoodsrvpark.com/ + /rates, fetched 2026-12-17 23:01 CST, HTTP 200, sha256 5b86770f6b142785 / 072ead507d1eefc6): full hookups water, sewer & electric; season March 1 - November 15; opening March 1st, 2027. No dump station mentioned. Unverified lead.
+lead: Hidden Meadows RV Park & Campground, Pine Island. RVing Life lists a dump free for guests. Own pages (https://www.hiddenmeadowsrvpark.com/ + /Rates--Policies.html, fetched 2026-12-17 23:02 CST, HTTP 200, sha256 d27baf7e765ae74b / 18240339592ae196): 'dump' only in "dumpsters"; "We are closed for the season until 4/15/27." Unverified lead.
+note: Kwik Trip store list (https://www.kwiktrip.com/maps-downloads/store-list, fetched 2026-12-17, sha256 6858e6cae0098abb) lists Rochester stores but has no dump-station column. Not a lead.
+note: Lake Zumbro Park (Olmsted County) page: no camping/dump mentioned. Not a lead.

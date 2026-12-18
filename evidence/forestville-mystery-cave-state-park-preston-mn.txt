@@ -1,0 +1,16 @@
+station: forestville-mystery-cave-state-park-preston-mn (Forestville/Mystery Cave State Park, Minnesota DNR)
+
+url: https://www.dnr.state.mn.us/state-parks/park.html?id=spk00148
+note: the park page renders its content from the DNR data feed below. Excerpts are from that feed.
+
+url: https://maps.dnr.state.mn.us/cgi-bin/compass/feature_detail.cgi?callback=foo&id=spk00148
+fetched: 2026-12-17 23:01 CST (curl); sha256_raw: b1c10e85e164e433
+--- excerpts (verbatim field values)
+  nearest_town: "Wykoff"
+  overnight_facilities.sanitation: type "Dump Station", qualifier "Seasonal"
+  seasonal_update.dump_station: "The dump station is closed for the season."
+  seasonal_update.drinking_water: "Water is available year-round at the ranger station, picnic shelter and cabin area. Water is now off in the campground areas."
+  seasonal_update.campgrounds: "Rustic non-electric campsites are available through November 30. The campground restroom is closed. The equestrian campground season opens May 1st and closes Oct 31st."
+  contact.address: "21071 County 118<br /> Preston, MN 55965"; contact.phone: "Main Park: 507-352-5111<br />Mystery Cave: 507-808-8000"
+
+--- notes: DNR confirms a seasonal dump and says it is closed for the season -> closed_for_season. No fee and no non-camper rule -> fee unknown, access unknown. Year-round water is described at the ranger station/picnic shelter/cabin area, not at the dump -> potable_water unknown. No coordinates used.

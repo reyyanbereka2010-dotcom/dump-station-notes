@@ -1,0 +1,27 @@
+{
+  "id": "oxbow-park-campground-byron-mn",
+  "name": "Oxbow Park campground dump station (Olmsted County)",
+  "city_page": "rochester-mn",
+  "locality": "Byron (Oxbow Park, northwest of Rochester)",
+  "state": "MN",
+  "address": "5731 County Road 105 NW, Byron, MN 55920",
+  "coords": null,
+  "phone": "507-328-7340 (Oxbow Park); 507-328-7070 (Olmsted County park staff)",
+  "fee": {
+    "status": "paid",
+    "text": "Olmsted County's campground rules say unregistered campers may use the dump station for a $15 fee; no separate fee is listed for registered campers"
+  },
+  "access": "public",
+  "potable_water": "unknown",
+  "season_hours": "Regular camping season runs the first weekend in May through the third weekend in October. Oxbow has select campsites and camper cabins year-round except April, and the county says the dump station is not available during the winter camping season.",
+  "status": "closed_for_season",
+  "operator_type": "county park campground (Olmsted County Parks)",
+  "notes": "Olmsted County's camping page describes a dump station at its campgrounds: rinse water can be disposed of there, registered campers may use it, and unregistered campers may use it for $15. Oxbow has select campsites and camper cabins year-round except April, and the county says the dump station is not available during the winter camping season. The page doesn't say whether the water at the dump is drinkable.",
+  "source_url": "https://www.olmstedcounty.gov/residents/parks-recreation/recreation/camping",
+  "additional_sources": [],
+  "source_published": null,
+  "last_verified": "2026-12-17",
+  "evidence": [
+    "evidence/oxbow-park-campground-byron-mn.txt"
+  ]
+}

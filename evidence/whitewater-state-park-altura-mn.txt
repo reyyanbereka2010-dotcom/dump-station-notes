@@ -1,0 +1,16 @@
+station: whitewater-state-park-altura-mn (Whitewater State Park, Minnesota DNR)
+
+url: https://www.dnr.state.mn.us/state-parks/park.html?id=spk00280
+note: the park page renders its content from the DNR data feed below (same page script as other DNR park pages). Excerpts are from that feed.
+
+url: https://maps.dnr.state.mn.us/cgi-bin/compass/feature_detail.cgi?callback=foo&id=spk00280
+fetched: 2026-12-17 23:01 CST (curl); sha256_raw: b988f9c46ad6a279
+--- excerpts (verbatim field values)
+  name: "Whitewater State Park"; nearest_town: "St. Charles"
+  seasonal_update.dump_station: "Dump Station is located on the south end of the Visitor Center Parking Lot. The Dump Station is OFF for the 2026 season."
+  overnight_facilities.sanitation: type "Dump Station", notes "The dump station is available mid-April through mid-October."
+  seasonal_update.drinking_water: "Drinking water spigots in the campgrounds and the day use areas are OFF for the season. Drinking water is available year-round outside the Visitor Center near the flag pole and inside the Visitor Center during regular hours. ..."
+  seasonal_update.campgrounds: "Camping is available year-round, ..."
+  contact.address: "19041 Highway 74<br /> Altura, MN 55910"; contact.phone: "507-312-2300"
+
+--- notes: DNR confirms the dump and says it is off for the 2026 season -> closed_for_season. No fee and no non-camper rule -> fee unknown, access unknown. Drinking water is described at the Visitor Center spigot, not at the dump -> potable_water unknown. No coordinates in the feed excerpts used.

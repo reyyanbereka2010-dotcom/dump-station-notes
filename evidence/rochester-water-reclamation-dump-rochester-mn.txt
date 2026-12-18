@@ -1,0 +1,23 @@
+station: rochester-water-reclamation-dump-rochester-mn (City of Rochester RV dump at the Water Reclamation Plant)
+
+url: https://rochestermn.qscend.com/311/knowledgebase/article/10479 (City of Rochester 311 knowledge base, "RV Dump", category Public Works)
+fetched: 2026-12-17 23:00 CST (curl, HTTP 200); sha256_raw: 70f6e34bc47f995f
+--- excerpts (verbatim)
+  "The RV dump is located at the far southern end of the Water Reclamation Plant property, along 37th Street, outside the secured gate area, to allow access during closed hours."
+  "The RV dump is open 24 hours a day in the spring, summer, and fall months."
+  "The RV dump is closed during the winter months."
+  "A $2.00 fee is charged for using the RV dump facility."
+  "Only RVs are to dump at the dump station."
+  "A non-potable water source is available for rinsing your tank."
+  "A hose for the dump connection must be supplied by the user."
+  "Updated 10/15/2026 1:11 PM"
+  (no phone number and no exact winter start/end dates on the page)
+
+url: https://www.rochestermn.gov/home-property-utilities/water-services/wastewater/water-reclamation-plant/
+(redirected from https://www.rochestermn.gov/departments/public-works/wastewater-management/water-reclamation-plant)
+fetched: 2026-12-17 23:01 CST (curl, HTTP 200); sha256_raw: 8795c4335d95696f
+--- excerpt (verbatim)
+  "The Water Reclamation Plant is located at 37th Street NW and West River Parkway."
+  (page does not mention the RV dump)
+
+--- notes: city page confirms the dump, $2 fee, 24-hour use in spring/summer/fall and closure in winter -> closed_for_season in mid-December. Non-potable rinse water stated -> potable_water "no". Open to RVs generally, no camper restriction -> public. No phone -> unknown. The 301 37th St NW street address appears only on directories -> not used. No coordinates used.

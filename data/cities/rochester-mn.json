@@ -1,0 +1,39 @@
+{
+  "slug": "rochester-mn",
+  "name": "Rochester",
+  "state": "MN",
+  "state_slug": "minnesota",
+  "title": "RV Dump Stations in Rochester, MN – Verified Dec 2026",
+  "description": "RV dump stations in and near Rochester, MN, checked on city, county, KOA, state park and operator pages in December 2026: the city's Water Reclamation Plant dump, Olmsted County's Chester Woods and Oxbow campgrounds, the Marion KOA and more.",
+  "intro": [
+    "Rochester sits where US 52 meets I-90 in southeast Minnesota, and the city itself runs an RV dump at its Water Reclamation Plant on 37th Street NW. The city charges $2 and offers non-potable rinse water, but it also says the dump is closed during the winter months, so it isn't a December option.",
+    "The other dumps we could confirm are at campgrounds: Olmsted County's Chester Woods Park near Eyota and Oxbow Park near Byron, the Rochester / Marion KOA off US 52, and Minnesota DNR's Whitewater and Forestville/Mystery Cave state parks. Each of those sources says its dump is unavailable or closed for the winter. The one exception is Deer Creek Speedway's campground in Spring Valley, which lists a $5 fee for drive-by dumps but posts no season."
+  ],
+  "tips": [
+    "Bring your own sewer hose to the city dump: Rochester says users must supply the hose for the dump connection, and only RVs may dump there.",
+    "At Chester Woods and Oxbow, the county's rules limit the dump station to registered campers, with unregistered campers allowed to use it for $15. The county also says the dump isn't available during winter camping at either park.",
+    "The Marion KOA says local visitors as well as registered guests can use its dump, with details at the camp store and possible extra fees. Its campground is closed for the winter and is listed as open March 15 to October 31.",
+    "Deer Creek Speedway posts no season or winter status for its dump, so call 507-346-2342 before heading south on US 63 in winter."
+  ],
+  "nearby": [
+    "minneapolis-mn"
+  ],
+  "unverified_leads": [
+    {
+      "name": "Cenex (Greenway Coop), 1740 3rd Ave SE, Rochester",
+      "why": "RV dump directories list a dump here, but CHS Rochester, which took over Greenway Cooperative, lists 1740 3rd Ave SE as its main office and doesn't mention a dump.",
+      "official_url": "https://www.chsrochester.com/locations/"
+    },
+    {
+      "name": "Autumn Woods RV Park, 1067 AutumnWoods Circle SW, Rochester",
+      "why": "Campendium lists it among places near the city dump, but the park's own pages mention full hookups (water, sewer and electric) and no dump station.",
+      "official_url": "https://www.autumnwoodsrvpark.com/"
+    },
+    {
+      "name": "Hidden Meadows RV Park & Campground, Pine Island",
+      "why": "An RV dump directory lists a dump for guests, but the park's own pages don't mention one. The park says it is closed for the season until 4/15/27.",
+      "official_url": "https://www.hiddenmeadowsrvpark.com/"
+    }
+  ],
+  "leads_checked": "2026-12-17"
+}

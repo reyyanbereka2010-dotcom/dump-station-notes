@@ -1,0 +1,14 @@
+station: rochester-marion-koa-rochester-mn (Rochester / Marion KOA Journey)
+
+url: https://koa.com/campgrounds/rochester/general-information/
+fetched: 2026-12-17 23:01 CST (curl, HTTP 200); sha256_raw: d90407bb38c90fd3
+--- excerpts (verbatim)
+  "We're closed for the winter, but booking for 2027 is OPEN! Reserve online or call us today!"
+  Directions: "On US 52: 1/4 mile south of I-90 (off I-90 Exit 218)."
+  "GPS: N43.94466, W92.34813"
+  "Dump Station — We offer a convenient dump station for use by all registered guests and local visitors. Stop by the camp store for details and access. Additional fees may apply."
+  "Rochester / Marion KOA Journey / Open March 15 to October 31"
+  "Reserve: 1-507-288-0785"
+  "5232 65th Avenue SE / Rochester, MN 55904-6313"
+
+--- notes: KOA page confirms the dump for registered guests and local visitors -> access public. "Additional fees may apply" gives no amount -> fee unknown. Campground closed for the winter (season March 15 to October 31) -> closed_for_season. No statement about drinking water at the dump -> potable_water unknown. GPS is published by KOA for the campground -> coords recorded.
